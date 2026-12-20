@@ -16,6 +16,7 @@ exportar/
 # Configuración e instrucciones de Claude (se quedan solo en la computadora)
 .claude/
 CLAUDE.md
+PROGRESO.md
 
 # Temporales
 reportes/investigacion/

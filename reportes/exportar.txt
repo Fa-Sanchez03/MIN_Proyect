@@ -1,5 +1,5 @@
 == Sala ==
-sala.glb: 35.4 MB, 9 mallas, 9 materiales (7 sin luz), 7 imágenes, 140 objetos de sala + 65 de vidrio
+sala.glb: 38.3 MB, 10 mallas, 10 materiales (8 sin luz), 8 imágenes, 140 objetos de sala + 65 de vidrio
 == Piezas ==
   botella_hierro_1             baja:   0.63 MB, 1 materiales, 2 imágenes, tangentes
   botella_hierro_1             alta:   8.23 MB, 1 materiales, 2 imágenes, tangentes

@@ -1,9 +1,7 @@
 GPU: OPTIX -> NVIDIA GeForce RTX 5070 Ti Laptop GPU
 Ocultos del render durante el horneado: 109 objetos (vidrio + excluidos)
-[pieza_cuadro_crucifixion__Cuadro_Crucifixion] 4096px 28 s: color, rugosidad, metalico (un solo valor)
-[pieza_mitra_solideo__Infula_Der] 1024px 6 s: color, rugosidad (un solo valor), metalico (un solo valor)
-[pieza_mitra_solideo__Infula_Izq] 1024px 6 s: color, rugosidad (un solo valor), metalico (un solo valor)
-[pieza_mitra_solideo__Mitra] 4096px 28 s: color, rugosidad, metalico (un solo valor)
-[pieza_vasija_estribo__Vasija_Estribo] 4096px 42 s: color, rugosidad, metalico (un solo valor), normal
-Resumen de piezas: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\horneado\piezas\resumen.json
-Tiempo total: 109 s
+[muros] 31 objetos, 4096px, 1024 muestras, pasada COMBINED ['DIRECT', 'INDIRECT', 'DIFFUSE', 'GLOSSY', 'TRANSMISSION', 'EMIT']
+  horneado 418 s + denoise 3 s -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\horneado\muros.png
+[poster] 1 objetos, 2048px, 1024 muestras, pasada COMBINED ['DIRECT', 'INDIRECT', 'DIFFUSE', 'GLOSSY', 'TRANSMISSION', 'EMIT']
+  horneado 36 s + denoise 1 s -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\horneado\poster.png
+Tiempo total: 461 s

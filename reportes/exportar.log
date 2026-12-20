@@ -1,636 +1,647 @@
-00:03.860  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+﻿00:04.109  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
 == Sala ==
-C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:78: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+blender.exe : C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:79: 
+DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+At line:1 char:656
++ ... ender.exe"; & $bl -b museo_parte16.blend --python scripts/exportar.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\fasan\... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
   m.use_nodes = True
-C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:95: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:96: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
   m.use_nodes = True
 INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
 INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
-15:42:34 | INFO: Starting glTF 2.0 export
-15:42:34 | INFO: Extracting primitive: Sala_azulejos
-15:42:34 | INFO: Primitives created: 1
-15:42:34 | INFO: Extracting primitive: Sala_fichas
-15:42:35 | INFO: Primitives created: 1
-15:42:35 | INFO: Extracting primitive: Sala_murales
-15:42:35 | INFO: Primitives created: 1
-15:42:35 | INFO: Extracting primitive: Sala_muros
-15:42:35 | INFO: Primitives created: 1
-15:42:35 | INFO: Extracting primitive: Sala_piso
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Extracting primitive: Sala_techo
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Extracting primitive: Sala_vitrinas
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Extracting primitive: V_Leon_Vidrio
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Extracting primitive: Vidrio
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Finished glTF 2.0 export in 2.0521559715270996 s
+16:40:02 | INFO: Starting glTF 2.0 export
+16:40:02 | INFO: Extracting primitive: Sala_azulejos
+16:40:02 | INFO: Primitives created: 1
+16:40:02 | INFO: Extracting primitive: Sala_fichas
+16:40:02 | INFO: Primitives created: 1
+16:40:02 | INFO: Extracting primitive: Sala_murales
+16:40:03 | INFO: Primitives created: 1
+16:40:03 | INFO: Extracting primitive: Sala_muros
+16:40:03 | INFO: Primitives created: 1
+16:40:03 | INFO: Extracting primitive: Sala_piso
+16:40:03 | INFO: Primitives created: 1
+16:40:03 | INFO: Extracting primitive: Sala_poster
+16:40:03 | INFO: Primitives created: 1
+16:40:03 | INFO: Extracting primitive: Sala_techo
+16:40:03 | INFO: Primitives created: 1
+16:40:03 | INFO: Extracting primitive: Sala_vitrinas
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Extracting primitive: V_Leon_Vidrio
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Extracting primitive: Vidrio
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Finished glTF 2.0 export in 2.0333499908447266 s
 
-sala.glb: 35.4 MB, 9 mallas, 9 materiales (7 sin luz), 7 imágenes, 140 objetos de sala + 65 de vidrio
+sala.glb: 38.3 MB, 10 mallas, 10 materiales (8 sin luz), 8 imágenes, 140 objetos de sala + 65 de vidrio
 == Piezas ==
-C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:105: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\exportar.py:106: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
   m.use_nodes = True
-15:42:36 | INFO: Starting glTF 2.0 export
-15:42:36 | INFO: Extracting primitive: botella_hierro_1
-15:42:36 | INFO: Primitives created: 1
-15:42:36 | INFO: Finished glTF 2.0 export in 0.045105695724487305 s
+16:40:04 | INFO: Starting glTF 2.0 export
+16:40:04 | INFO: Extracting primitive: botella_hierro_1
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Finished glTF 2.0 export in 0.04188132286071777 s
 
   botella_hierro_1             baja:   0.63 MB, 1 materiales, 2 imágenes, tangentes
-15:42:36 | INFO: Starting glTF 2.0 export
-15:42:36 | INFO: Extracting primitive: botella_hierro_1.001
-15:42:37 | INFO: Primitives created: 1
-15:42:37 | INFO: Finished glTF 2.0 export in 0.21928048133850098 s
+16:40:04 | INFO: Starting glTF 2.0 export
+16:40:04 | INFO: Extracting primitive: botella_hierro_1.001
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Finished glTF 2.0 export in 0.23119044303894043 s
 
   botella_hierro_1             alta:   8.23 MB, 1 materiales, 2 imágenes, tangentes
-15:42:37 | INFO: Starting glTF 2.0 export
-15:42:37 | INFO: Extracting primitive: botella_hierro_2
-15:42:37 | INFO: Primitives created: 1
-15:42:37 | INFO: Finished glTF 2.0 export in 0.04481172561645508 s
+16:40:04 | INFO: Starting glTF 2.0 export
+16:40:04 | INFO: Extracting primitive: botella_hierro_2
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Finished glTF 2.0 export in 0.04451632499694824 s
 
   botella_hierro_2             baja:   0.63 MB, 1 materiales, 2 imágenes, tangentes
-15:42:37 | INFO: Starting glTF 2.0 export
-15:42:37 | INFO: Extracting primitive: botella_hierro_2.001
-15:42:37 | INFO: Primitives created: 1
-15:42:37 | INFO: Finished glTF 2.0 export in 0.21188569068908691 s
+16:40:04 | INFO: Starting glTF 2.0 export
+16:40:04 | INFO: Extracting primitive: botella_hierro_2.001
+16:40:04 | INFO: Primitives created: 1
+16:40:04 | INFO: Finished glTF 2.0 export in 0.24074029922485352 s
 
   botella_hierro_2             alta:   8.23 MB, 1 materiales, 2 imágenes, tangentes
-15:42:37 | INFO: Starting glTF 2.0 export
-15:42:37 | INFO: Extracting primitive: caliz_plata
-15:42:37 | INFO: Primitives created: 1
-15:42:37 | INFO: Finished glTF 2.0 export in 0.041404008865356445 s
+16:40:05 | INFO: Starting glTF 2.0 export
+16:40:05 | INFO: Extracting primitive: caliz_plata
+16:40:05 | INFO: Primitives created: 1
+16:40:05 | INFO: Finished glTF 2.0 export in 0.04800677299499512 s
 
   caliz_plata                  baja:   0.71 MB, 1 materiales, 2 imágenes, tangentes
-15:42:37 | INFO: Starting glTF 2.0 export
-15:42:37 | INFO: Extracting primitive: caliz_plata.001
-15:42:37 | INFO: Primitives created: 1
-15:42:37 | INFO: Finished glTF 2.0 export in 0.26498889923095703 s
+16:40:05 | INFO: Starting glTF 2.0 export
+16:40:05 | INFO: Extracting primitive: caliz_plata.001
+16:40:05 | INFO: Primitives created: 1
+16:40:05 | INFO: Finished glTF 2.0 export in 0.2920494079589844 s
 
   caliz_plata                  alta:   9.08 MB, 1 materiales, 2 imágenes, tangentes
-15:42:38 | INFO: Starting glTF 2.0 export
-15:42:38 | INFO: Extracting primitive: caliz_oro
-15:42:38 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:38 | INFO: Primitives created: 1
-15:42:38 | INFO: Finished glTF 2.0 export in 0.04790902137756348 s
+16:40:05 | INFO: Starting glTF 2.0 export
+16:40:05 | INFO: Extracting primitive: caliz_oro
+16:40:05 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:05 | INFO: Primitives created: 1
+16:40:05 | INFO: Finished glTF 2.0 export in 0.0547022819519043 s
 
   caliz_oro                    baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
-15:42:38 | INFO: Starting glTF 2.0 export
-15:42:38 | INFO: Extracting primitive: caliz_oro.001
-15:42:38 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:38 | INFO: Primitives created: 1
-15:42:38 | INFO: Finished glTF 2.0 export in 0.2895066738128662 s
+16:40:05 | INFO: Starting glTF 2.0 export
+16:40:05 | INFO: Extracting primitive: caliz_oro.001
+16:40:05 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:05 | INFO: Primitives created: 1
+16:40:05 | INFO: Finished glTF 2.0 export in 0.31028008460998535 s
 
   caliz_oro                    alta:   8.02 MB, 1 materiales, 3 imágenes, tangentes
-15:42:38 | INFO: Starting glTF 2.0 export
-15:42:38 | INFO: Extracting primitive: candelero_1
-15:42:38 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:38 | INFO: Primitives created: 1
-15:42:38 | INFO: Finished glTF 2.0 export in 0.051451683044433594 s
+16:40:05 | INFO: Starting glTF 2.0 export
+16:40:05 | INFO: Extracting primitive: candelero_1
+16:40:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:06 | INFO: Primitives created: 1
+16:40:06 | INFO: Finished glTF 2.0 export in 0.05282711982727051 s
 
   candelero_1                  baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
-15:42:38 | INFO: Starting glTF 2.0 export
-15:42:38 | INFO: Extracting primitive: candelero_1.001
-15:42:38 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:38 | INFO: Primitives created: 1
-15:42:38 | INFO: Finished glTF 2.0 export in 0.27920079231262207 s
+16:40:06 | INFO: Starting glTF 2.0 export
+16:40:06 | INFO: Extracting primitive: candelero_1.001
+16:40:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:06 | INFO: Primitives created: 1
+16:40:06 | INFO: Finished glTF 2.0 export in 0.28441715240478516 s
 
   candelero_1                  alta:   7.12 MB, 1 materiales, 3 imágenes, tangentes
-15:42:38 | INFO: Starting glTF 2.0 export
-15:42:38 | INFO: Extracting primitive: candelero_2
-15:42:38 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:38 | INFO: Primitives created: 1
-15:42:38 | INFO: Finished glTF 2.0 export in 0.05165863037109375 s
+16:40:06 | INFO: Starting glTF 2.0 export
+16:40:06 | INFO: Extracting primitive: candelero_2
+16:40:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:06 | INFO: Primitives created: 1
+16:40:06 | INFO: Finished glTF 2.0 export in 0.053899526596069336 s
 
   candelero_2                  baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
-15:42:39 | INFO: Starting glTF 2.0 export
-15:42:39 | INFO: Extracting primitive: candelero_2.001
-15:42:39 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:39 | INFO: Primitives created: 1
-15:42:39 | INFO: Finished glTF 2.0 export in 0.2731609344482422 s
+16:40:06 | INFO: Starting glTF 2.0 export
+16:40:06 | INFO: Extracting primitive: candelero_2.001
+16:40:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:06 | INFO: Primitives created: 1
+16:40:06 | INFO: Finished glTF 2.0 export in 0.28926610946655273 s
 
   candelero_2                  alta:   7.12 MB, 1 materiales, 3 imágenes, tangentes
-15:42:39 | INFO: Starting glTF 2.0 export
-15:42:39 | INFO: Extracting primitive: capitel_arriba
-15:42:39 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:39 | INFO: Primitives created: 1
-15:42:39 | INFO: Finished glTF 2.0 export in 0.07065200805664062 s
+16:40:06 | INFO: Starting glTF 2.0 export
+16:40:06 | INFO: Extracting primitive: capitel_arriba
+16:40:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:06 | INFO: Primitives created: 1
+16:40:06 | INFO: Finished glTF 2.0 export in 0.07604360580444336 s
 
   capitel_arriba               baja:   0.98 MB, 1 materiales, 2 imágenes
-15:42:39 | INFO: Starting glTF 2.0 export
-15:42:39 | INFO: Extracting primitive: capitel_arriba.001
-15:42:39 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:39 | INFO: Primitives created: 1
-15:42:39 | INFO: Finished glTF 2.0 export in 0.1810321807861328 s
+16:40:07 | INFO: Starting glTF 2.0 export
+16:40:07 | INFO: Extracting primitive: capitel_arriba.001
+16:40:07 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:07 | INFO: Primitives created: 1
+16:40:07 | INFO: Finished glTF 2.0 export in 0.19869422912597656 s
 
   capitel_arriba               alta:   2.74 MB, 1 materiales, 2 imágenes
-15:42:39 | INFO: Starting glTF 2.0 export
-15:42:39 | INFO: Extracting primitive: capitel_abajo
-15:42:39 | WARNING: capitel_abajo: Could not calculate tangents. Please try to triangulate the mesh first.
-15:42:39 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:39 | INFO: Primitives created: 1
-15:42:39 | INFO: Finished glTF 2.0 export in 0.07331609725952148 s
+16:40:07 | INFO: Starting glTF 2.0 export
+16:40:07 | INFO: Extracting primitive: capitel_abajo
+16:40:07 | WARNING: capitel_abajo: Could not calculate tangents. Please try to triangulate the mesh first.
+16:40:07 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:07 | INFO: Primitives created: 1
+16:40:07 | INFO: Finished glTF 2.0 export in 0.08168888092041016 s
 
 Warning: capitel_abajo: Could not calculate tangents. Please try to triangulate the mesh first.
   capitel_abajo                baja:   1.10 MB, 1 materiales, 3 imágenes, tangentes
-15:42:39 | INFO: Starting glTF 2.0 export
-15:42:39 | INFO: Extracting primitive: capitel_abajo.001
-15:42:39 | WARNING: capitel_abajo.001: Could not calculate tangents. Please try to triangulate the mesh first.
-15:42:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:40 | INFO: Primitives created: 1
-15:42:40 | INFO: Finished glTF 2.0 export in 0.2563817501068115 s
+16:40:07 | INFO: Starting glTF 2.0 export
+16:40:07 | INFO: Extracting primitive: capitel_abajo.001
+16:40:07 | WARNING: capitel_abajo.001: Could not calculate tangents. Please try to triangulate the mesh first.
+16:40:07 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:07 | INFO: Primitives created: 1
+16:40:07 | INFO: Finished glTF 2.0 export in 0.2694263458251953 s
 
 Warning: capitel_abajo.001: Could not calculate tangents. Please try to triangulate the mesh first.
   capitel_abajo                alta:   4.52 MB, 1 materiales, 3 imágenes, tangentes
-15:42:40 | INFO: Starting glTF 2.0 export
-15:42:40 | INFO: Extracting primitive: casco_minero_1
-15:42:40 | INFO: Primitives created: 1
-15:42:40 | INFO: Finished glTF 2.0 export in 0.0380098819732666 s
+16:40:07 | INFO: Starting glTF 2.0 export
+16:40:07 | INFO: Extracting primitive: casco_minero_1
+16:40:07 | INFO: Primitives created: 1
+16:40:07 | INFO: Finished glTF 2.0 export in 0.05015707015991211 s
 
   casco_minero_1               baja:   0.55 MB, 1 materiales, 2 imágenes, tangentes
-15:42:40 | INFO: Starting glTF 2.0 export
-15:42:40 | INFO: Extracting primitive: casco_minero_1.001
-15:42:40 | INFO: Primitives created: 1
-15:42:40 | INFO: Finished glTF 2.0 export in 0.2349851131439209 s
+16:40:07 | INFO: Starting glTF 2.0 export
+16:40:07 | INFO: Extracting primitive: casco_minero_1.001
+16:40:08 | INFO: Primitives created: 1
+16:40:08 | INFO: Finished glTF 2.0 export in 0.22651934623718262 s
 
   casco_minero_1               alta:   6.72 MB, 1 materiales, 2 imágenes, tangentes
-15:42:40 | INFO: Starting glTF 2.0 export
-15:42:40 | INFO: Extracting primitive: casco_minero_2
-15:42:40 | INFO: Primitives created: 1
-15:42:40 | INFO: Finished glTF 2.0 export in 0.04196310043334961 s
+16:40:08 | INFO: Starting glTF 2.0 export
+16:40:08 | INFO: Extracting primitive: casco_minero_2
+16:40:08 | INFO: Primitives created: 1
+16:40:08 | INFO: Finished glTF 2.0 export in 0.04099392890930176 s
 
   casco_minero_2               baja:   0.54 MB, 1 materiales, 2 imágenes, tangentes
-15:42:40 | INFO: Starting glTF 2.0 export
-15:42:40 | INFO: Extracting primitive: casco_minero_2.001
-15:42:40 | INFO: Primitives created: 1
-15:42:40 | INFO: Finished glTF 2.0 export in 0.20635533332824707 s
+16:40:08 | INFO: Starting glTF 2.0 export
+16:40:08 | INFO: Extracting primitive: casco_minero_2.001
+16:40:08 | INFO: Primitives created: 1
+16:40:08 | INFO: Finished glTF 2.0 export in 0.21959280967712402 s
 
   casco_minero_2               alta:   6.55 MB, 1 materiales, 2 imágenes, tangentes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: columna_1
-15:42:41 | INFO: Primitives created: 1
-15:42:41 | INFO: Finished glTF 2.0 export in 0.05275130271911621 s
+16:40:08 | INFO: Starting glTF 2.0 export
+16:40:08 | INFO: Extracting primitive: columna_1
+16:40:08 | INFO: Primitives created: 1
+16:40:08 | INFO: Finished glTF 2.0 export in 0.060479164123535156 s
 
   columna_1                    baja:   0.75 MB, 1 materiales, 1 imágenes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: columna_1.001
-15:42:41 | INFO: Primitives created: 1
-15:42:41 | INFO: Finished glTF 2.0 export in 0.15856671333312988 s
+16:40:08 | INFO: Starting glTF 2.0 export
+16:40:08 | INFO: Extracting primitive: columna_1.001
+16:40:08 | INFO: Primitives created: 1
+16:40:08 | INFO: Finished glTF 2.0 export in 0.17582488059997559 s
 
   columna_1                    alta:   3.74 MB, 1 materiales, 1 imágenes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: columna_2
-15:42:41 | INFO: Primitives created: 1
-15:42:41 | INFO: Finished glTF 2.0 export in 0.055731773376464844 s
+16:40:09 | INFO: Starting glTF 2.0 export
+16:40:09 | INFO: Extracting primitive: columna_2
+16:40:09 | INFO: Primitives created: 1
+16:40:09 | INFO: Finished glTF 2.0 export in 0.055843353271484375 s
 
   columna_2                    baja:   0.76 MB, 1 materiales, 1 imágenes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: columna_2.001
-15:42:41 | INFO: Primitives created: 1
-15:42:41 | INFO: Finished glTF 2.0 export in 0.1585369110107422 s
+16:40:09 | INFO: Starting glTF 2.0 export
+16:40:09 | INFO: Extracting primitive: columna_2.001
+16:40:09 | INFO: Primitives created: 1
+16:40:09 | INFO: Finished glTF 2.0 export in 0.17470264434814453 s
 
   columna_2                    alta:   3.71 MB, 1 materiales, 1 imágenes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: copon
-15:42:41 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:41 | INFO: Primitives created: 1
-15:42:41 | INFO: Finished glTF 2.0 export in 0.0819854736328125 s
+16:40:09 | INFO: Starting glTF 2.0 export
+16:40:09 | INFO: Extracting primitive: copon
+16:40:09 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:09 | INFO: Primitives created: 1
+16:40:09 | INFO: Finished glTF 2.0 export in 0.07210206985473633 s
 
   copon                        baja:   0.83 MB, 1 materiales, 3 imágenes, tangentes
-15:42:41 | INFO: Starting glTF 2.0 export
-15:42:41 | INFO: Extracting primitive: copon.001
-15:42:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.3045225143432617 s
+16:40:09 | INFO: Starting glTF 2.0 export
+16:40:09 | INFO: Extracting primitive: copon.001
+16:40:09 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:09 | INFO: Primitives created: 1
+16:40:09 | INFO: Finished glTF 2.0 export in 0.33522486686706543 s
 
   copon                        alta:   8.92 MB, 1 materiales, 3 imágenes, tangentes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: crisol
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.03420376777648926 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: crisol
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.037099599838256836 s
 
   crisol                       baja:   0.31 MB, 1 materiales, 2 imágenes, tangentes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: crisol.001
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.1746821403503418 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: crisol.001
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.20264720916748047 s
 
   crisol                       alta:   3.20 MB, 1 materiales, 2 imágenes, tangentes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: crucifijo
-15:42:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.031085491180419922 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: crucifijo
+16:40:10 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.0332643985748291 s
 
   crucifijo                    baja:   0.22 MB, 1 materiales, 3 imágenes, tangentes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: crucifijo.001
-15:42:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.1061410903930664 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: crucifijo.001
+16:40:10 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.10876774787902832 s
 
   crucifijo                    alta:   2.51 MB, 1 materiales, 3 imágenes, tangentes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: cuadro_crucifixion
-15:42:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:42 | INFO: Primitives created: 1
-15:42:42 | INFO: Finished glTF 2.0 export in 0.025294780731201172 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: cuadro_crucifixion
+16:40:10 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.028763532638549805 s
 
   cuadro_crucifixion           baja:   0.10 MB, 1 materiales, 2 imágenes
-15:42:42 | INFO: Starting glTF 2.0 export
-15:42:42 | INFO: Extracting primitive: cuadro_crucifixion.001
-15:42:42 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:42 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.10371875762939453 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: cuadro_crucifixion.001
+16:40:10 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.11028337478637695 s
 
   cuadro_crucifixion           alta:   1.05 MB, 1 materiales, 2 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:43 | INFO: Extracting primitive: cuenco_tripode_zoomorfo
-15:42:43 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:43 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.06472635269165039 s
+16:40:10 | INFO: Starting glTF 2.0 export
+16:40:10 | INFO: Extracting primitive: cuenco_tripode_zoomorfo
+16:40:10 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:10 | INFO: Primitives created: 1
+16:40:10 | INFO: Finished glTF 2.0 export in 0.06093764305114746 s
 
   cuenco_tripode_zoomorfo      baja:   0.63 MB, 1 materiales, 1 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:43 | INFO: Extracting primitive: cuenco_tripode_zoomorfo.001
-15:42:43 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:43 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.11235713958740234 s
+16:40:11 | INFO: Starting glTF 2.0 export
+16:40:11 | INFO: Extracting primitive: cuenco_tripode_zoomorfo.001
+16:40:11 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:11 | INFO: Primitives created: 1
+16:40:11 | INFO: Finished glTF 2.0 export in 0.11155343055725098 s
 
   cuenco_tripode_zoomorfo      alta:   1.35 MB, 1 materiales, 1 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:43 | INFO: Extracting primitive: cuenco_efigie_policromo
-15:42:43 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:43 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.0938868522644043 s
+16:40:11 | INFO: Starting glTF 2.0 export
+16:40:11 | INFO: Extracting primitive: cuenco_efigie_policromo
+16:40:11 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:11 | INFO: Primitives created: 1
+16:40:11 | INFO: Finished glTF 2.0 export in 0.08490109443664551 s
 
   cuenco_efigie_policromo      baja:   0.92 MB, 1 materiales, 1 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:43 | INFO: Extracting primitive: cuenco_efigie_policromo.001
-15:42:43 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:43 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.15805315971374512 s
+16:40:11 | INFO: Starting glTF 2.0 export
+16:40:11 | INFO: Extracting primitive: cuenco_efigie_policromo.001
+16:40:11 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:11 | INFO: Primitives created: 1
+16:40:11 | INFO: Finished glTF 2.0 export in 0.16778945922851562 s
 
   cuenco_efigie_policromo      alta:   2.23 MB, 1 materiales, 1 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:43 | WARNING: Mesh cabeza_piedra_felino is not valid, and may be exported wrongly
-15:42:43 | INFO: Extracting primitive: cabeza_piedra_felino
-15:42:43 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:43 | INFO: Primitives created: 1
-15:42:43 | INFO: Finished glTF 2.0 export in 0.08836698532104492 s
+16:40:11 | INFO: Starting glTF 2.0 export
+16:40:11 | WARNING: Mesh cabeza_piedra_felino is not valid, and may be exported wrongly
+16:40:11 | INFO: Extracting primitive: cabeza_piedra_felino
+16:40:11 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:11 | INFO: Primitives created: 1
+16:40:11 | INFO: Finished glTF 2.0 export in 0.09731698036193848 s
 
   cabeza_piedra_felino         baja:   1.28 MB, 1 materiales, 1 imágenes
-15:42:43 | INFO: Starting glTF 2.0 export
-15:42:44 | WARNING: Mesh cabeza_piedra_felino.001 is not valid, and may be exported wrongly
-15:42:44 | INFO: Extracting primitive: cabeza_piedra_felino.001
-15:42:44 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:44 | INFO: Primitives created: 1
-15:42:44 | INFO: Finished glTF 2.0 export in 0.15605783462524414 s
+16:40:11 | INFO: Starting glTF 2.0 export
+16:40:11 | WARNING: Mesh cabeza_piedra_felino.001 is not valid, and may be exported wrongly
+16:40:11 | INFO: Extracting primitive: cabeza_piedra_felino.001
+16:40:11 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:11 | INFO: Primitives created: 1
+16:40:11 | INFO: Finished glTF 2.0 export in 0.16734766960144043 s
 
   cabeza_piedra_felino         alta:   3.00 MB, 1 materiales, 1 imágenes
-15:42:44 | INFO: Starting glTF 2.0 export
-15:42:44 | INFO: Extracting primitive: figurilla_turbante
-15:42:44 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:44 | INFO: Primitives created: 1
-15:42:44 | INFO: Finished glTF 2.0 export in 0.07678914070129395 s
+16:40:12 | INFO: Starting glTF 2.0 export
+16:40:12 | INFO: Extracting primitive: figurilla_turbante
+16:40:12 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:12 | INFO: Primitives created: 1
+16:40:12 | INFO: Finished glTF 2.0 export in 0.07987332344055176 s
 
   figurilla_turbante           baja:   0.87 MB, 1 materiales, 1 imágenes
-15:42:44 | INFO: Starting glTF 2.0 export
-15:42:44 | INFO: Extracting primitive: figurilla_turbante.001
-15:42:44 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:44 | INFO: Primitives created: 1
-15:42:44 | INFO: Finished glTF 2.0 export in 0.1175084114074707 s
+16:40:12 | INFO: Starting glTF 2.0 export
+16:40:12 | INFO: Extracting primitive: figurilla_turbante.001
+16:40:12 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:12 | INFO: Primitives created: 1
+16:40:12 | INFO: Finished glTF 2.0 export in 0.13926982879638672 s
 
   figurilla_turbante           alta:   1.80 MB, 1 materiales, 1 imágenes
-15:42:44 | INFO: Starting glTF 2.0 export
-15:42:44 | INFO: Extracting primitive: mantel_altar
-15:42:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:44 | INFO: Primitives created: 1
-15:42:44 | INFO: Finished glTF 2.0 export in 0.03696608543395996 s
+16:40:12 | INFO: Starting glTF 2.0 export
+16:40:12 | INFO: Extracting primitive: mantel_altar
+16:40:12 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:12 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:12 | INFO: Primitives created: 1
+16:40:12 | INFO: Finished glTF 2.0 export in 0.0400700569152832 s
 
   mantel_altar                 baja:   0.36 MB, 1 materiales, 3 imágenes, tangentes
-15:42:44 | INFO: Starting glTF 2.0 export
-15:42:44 | INFO: Extracting primitive: mantel_altar.001
-15:42:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:44 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:44 | INFO: Primitives created: 1
-15:42:44 | INFO: Finished glTF 2.0 export in 0.2170109748840332 s
+16:40:12 | INFO: Starting glTF 2.0 export
+16:40:12 | INFO: Extracting primitive: mantel_altar.001
+16:40:12 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:12 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:12 | INFO: Primitives created: 1
+16:40:12 | INFO: Finished glTF 2.0 export in 0.2390131950378418 s
 
   mantel_altar                 alta:   4.55 MB, 1 materiales, 3 imágenes, tangentes
-15:42:44 | INFO: Starting glTF 2.0 export
-15:42:44 | WARNING: Mesh incensario_piedra_ave is not valid, and may be exported wrongly
-15:42:44 | INFO: Extracting primitive: incensario_piedra_ave
-15:42:44 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:45 | INFO: Primitives created: 1
-15:42:45 | INFO: Finished glTF 2.0 export in 0.08958745002746582 s
+16:40:12 | INFO: Starting glTF 2.0 export
+16:40:12 | WARNING: Mesh incensario_piedra_ave is not valid, and may be exported wrongly
+16:40:12 | INFO: Extracting primitive: incensario_piedra_ave
+16:40:12 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:12 | INFO: Primitives created: 1
+16:40:12 | INFO: Finished glTF 2.0 export in 0.1194758415222168 s
 
   incensario_piedra_ave        baja:   1.38 MB, 1 materiales, 1 imágenes
-15:42:45 | INFO: Starting glTF 2.0 export
-15:42:45 | WARNING: Mesh incensario_piedra_ave.001 is not valid, and may be exported wrongly
-15:42:45 | INFO: Extracting primitive: incensario_piedra_ave.001
-15:42:45 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:45 | INFO: Primitives created: 1
-15:42:45 | INFO: Finished glTF 2.0 export in 0.16207313537597656 s
+16:40:13 | INFO: Starting glTF 2.0 export
+16:40:13 | WARNING: Mesh incensario_piedra_ave.001 is not valid, and may be exported wrongly
+16:40:13 | INFO: Extracting primitive: incensario_piedra_ave.001
+16:40:13 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:13 | INFO: Primitives created: 1
+16:40:13 | INFO: Finished glTF 2.0 export in 0.20149946212768555 s
 
   incensario_piedra_ave        alta:   3.42 MB, 1 materiales, 1 imágenes
-15:42:45 | INFO: Starting glTF 2.0 export
-15:42:45 | INFO: Extracting primitive: lampara_carburo
-15:42:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:45 | INFO: Primitives created: 1
-15:42:45 | INFO: Finished glTF 2.0 export in 0.04867911338806152 s
+16:40:13 | INFO: Starting glTF 2.0 export
+16:40:13 | INFO: Extracting primitive: lampara_carburo
+16:40:13 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:13 | INFO: Primitives created: 1
+16:40:13 | INFO: Finished glTF 2.0 export in 0.06328248977661133 s
 
   lampara_carburo              baja:   0.84 MB, 1 materiales, 3 imágenes, tangentes
-15:42:45 | INFO: Starting glTF 2.0 export
-15:42:45 | INFO: Extracting primitive: lampara_carburo.001
-15:42:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:45 | INFO: Primitives created: 1
-15:42:45 | INFO: Finished glTF 2.0 export in 0.3162417411804199 s
+16:40:13 | INFO: Starting glTF 2.0 export
+16:40:13 | INFO: Extracting primitive: lampara_carburo.001
+16:40:13 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:13 | INFO: Primitives created: 1
+16:40:13 | INFO: Finished glTF 2.0 export in 0.3682577610015869 s
 
   lampara_carburo              alta:  10.71 MB, 1 materiales, 3 imágenes, tangentes
-15:42:45 | INFO: Starting glTF 2.0 export
-15:42:45 | INFO: Extracting primitive: libro_canon_missae
-15:42:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:45 | INFO: Primitives created: 1
-15:42:45 | INFO: Finished glTF 2.0 export in 0.03321576118469238 s
+16:40:13 | INFO: Starting glTF 2.0 export
+16:40:13 | INFO: Extracting primitive: libro_canon_missae
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 1
+16:40:14 | INFO: Finished glTF 2.0 export in 0.04071784019470215 s
 
   libro_canon_missae           baja:   0.23 MB, 1 materiales, 2 imágenes
-15:42:45 | INFO: Starting glTF 2.0 export
-15:42:45 | INFO: Extracting primitive: libro_canon_missae.001
-15:42:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:46 | INFO: Primitives created: 1
-15:42:46 | INFO: Finished glTF 2.0 export in 0.15117716789245605 s
+16:40:14 | INFO: Starting glTF 2.0 export
+16:40:14 | INFO: Extracting primitive: libro_canon_missae.001
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 1
+16:40:14 | INFO: Finished glTF 2.0 export in 0.1733870506286621 s
 
   libro_canon_missae           alta:   2.54 MB, 1 materiales, 2 imágenes
-15:42:46 | INFO: Starting glTF 2.0 export
-15:42:46 | INFO: Extracting primitive: libro_missale_romanum
-15:42:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:46 | INFO: Primitives created: 2
-15:42:46 | INFO: Finished glTF 2.0 export in 0.037032365798950195 s
+16:40:14 | INFO: Starting glTF 2.0 export
+16:40:14 | INFO: Extracting primitive: libro_missale_romanum
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 2
+16:40:14 | INFO: Finished glTF 2.0 export in 0.04159832000732422 s
 
   libro_missale_romanum        baja:   0.22 MB, 2 materiales, 3 imágenes
-15:42:46 | INFO: Starting glTF 2.0 export
-15:42:46 | INFO: Extracting primitive: libro_missale_romanum.001
-15:42:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:46 | INFO: Primitives created: 2
-15:42:46 | INFO: Finished glTF 2.0 export in 0.16655182838439941 s
+16:40:14 | INFO: Starting glTF 2.0 export
+16:40:14 | INFO: Extracting primitive: libro_missale_romanum.001
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 2
+16:40:14 | INFO: Finished glTF 2.0 export in 0.1636216640472412 s
 
   libro_missale_romanum        alta:   2.43 MB, 2 materiales, 3 imágenes
-15:42:46 | INFO: Starting glTF 2.0 export
-15:42:46 | INFO: Extracting primitive: libro_pontificale_romanum
-15:42:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:46 | INFO: Primitives created: 1
-15:42:46 | INFO: Finished glTF 2.0 export in 0.031150102615356445 s
+16:40:14 | INFO: Starting glTF 2.0 export
+16:40:14 | INFO: Extracting primitive: libro_pontificale_romanum
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 1
+16:40:14 | INFO: Finished glTF 2.0 export in 0.03749489784240723 s
 
   libro_pontificale_romanum    baja:   0.22 MB, 1 materiales, 2 imágenes
-15:42:46 | INFO: Starting glTF 2.0 export
-15:42:46 | INFO: Extracting primitive: libro_pontificale_romanum.001
-15:42:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:46 | INFO: Primitives created: 1
-15:42:46 | INFO: Finished glTF 2.0 export in 0.13808107376098633 s
+16:40:14 | INFO: Starting glTF 2.0 export
+16:40:14 | INFO: Extracting primitive: libro_pontificale_romanum.001
+16:40:14 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:14 | INFO: Primitives created: 1
+16:40:15 | INFO: Finished glTF 2.0 export in 0.14994096755981445 s
 
   libro_pontificale_romanum    alta:   2.51 MB, 1 materiales, 2 imágenes
-15:42:46 | INFO: Starting glTF 2.0 export
-15:42:46 | INFO: Extracting primitive: mitra_solideo
-15:42:47 | INFO: Primitives created: 4
-15:42:47 | INFO: Finished glTF 2.0 export in 0.05975151062011719 s
+16:40:15 | INFO: Starting glTF 2.0 export
+16:40:15 | INFO: Extracting primitive: mitra_solideo
+16:40:15 | INFO: Primitives created: 4
+16:40:15 | INFO: Finished glTF 2.0 export in 0.06408309936523438 s
 
   mitra_solideo                baja:   0.50 MB, 4 materiales, 4 imágenes
-15:42:47 | INFO: Starting glTF 2.0 export
-15:42:47 | INFO: Extracting primitive: mitra_solideo.001
-15:42:47 | INFO: Primitives created: 4
-15:42:47 | INFO: Finished glTF 2.0 export in 0.21209263801574707 s
+16:40:15 | INFO: Starting glTF 2.0 export
+16:40:15 | INFO: Extracting primitive: mitra_solideo.001
+16:40:15 | INFO: Primitives created: 4
+16:40:15 | INFO: Finished glTF 2.0 export in 0.20519280433654785 s
 
   mitra_solideo                alta:   3.10 MB, 4 materiales, 4 imágenes
-15:42:47 | INFO: Starting glTF 2.0 export
-15:42:47 | INFO: Extracting primitive: naveta
-15:42:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:47 | INFO: Primitives created: 1
-15:42:47 | INFO: Finished glTF 2.0 export in 0.033063650131225586 s
+16:40:15 | INFO: Starting glTF 2.0 export
+16:40:15 | INFO: Extracting primitive: naveta
+16:40:15 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:15 | INFO: Primitives created: 1
+16:40:15 | INFO: Finished glTF 2.0 export in 0.037603139877319336 s
 
   naveta                       baja:   0.25 MB, 1 materiales, 3 imágenes, tangentes
-15:42:47 | INFO: Starting glTF 2.0 export
-15:42:47 | INFO: Extracting primitive: naveta.001
-15:42:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:47 | INFO: Primitives created: 1
-15:42:47 | INFO: Finished glTF 2.0 export in 0.1076807975769043 s
+16:40:15 | INFO: Starting glTF 2.0 export
+16:40:15 | INFO: Extracting primitive: naveta.001
+16:40:15 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:15 | INFO: Primitives created: 1
+16:40:15 | INFO: Finished glTF 2.0 export in 0.11894631385803223 s
 
   naveta                       alta:   2.74 MB, 1 materiales, 3 imágenes, tangentes
-15:42:47 | INFO: Starting glTF 2.0 export
-15:42:47 | INFO: Extracting primitive: pixide
-15:42:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:47 | INFO: Primitives created: 1
-15:42:47 | INFO: Finished glTF 2.0 export in 0.0534214973449707 s
+16:40:15 | INFO: Starting glTF 2.0 export
+16:40:16 | INFO: Extracting primitive: pixide
+16:40:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:16 | INFO: Primitives created: 1
+16:40:16 | INFO: Finished glTF 2.0 export in 0.05155658721923828 s
 
   pixide                       baja:   0.67 MB, 1 materiales, 3 imágenes, tangentes
-15:42:47 | INFO: Starting glTF 2.0 export
-15:42:47 | INFO: Extracting primitive: pixide.001
-15:42:48 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.29706358909606934 s
+16:40:16 | INFO: Starting glTF 2.0 export
+16:40:16 | INFO: Extracting primitive: pixide.001
+16:40:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:16 | INFO: Primitives created: 1
+16:40:16 | INFO: Finished glTF 2.0 export in 0.33533143997192383 s
 
   pixide                       alta:   8.28 MB, 1 materiales, 3 imágenes, tangentes
-15:42:48 | INFO: Starting glTF 2.0 export
-15:42:48 | INFO: Extracting primitive: cuenco_oscuro_lazos
-15:42:48 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.0659170150756836 s
+16:40:16 | INFO: Starting glTF 2.0 export
+16:40:16 | INFO: Extracting primitive: cuenco_oscuro_lazos
+16:40:16 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:16 | INFO: Primitives created: 1
+16:40:16 | INFO: Finished glTF 2.0 export in 0.06652283668518066 s
 
   cuenco_oscuro_lazos          baja:   0.62 MB, 1 materiales, 1 imágenes
-15:42:48 | INFO: Starting glTF 2.0 export
-15:42:48 | INFO: Extracting primitive: cuenco_oscuro_lazos.001
-15:42:48 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.10865545272827148 s
+16:40:16 | INFO: Starting glTF 2.0 export
+16:40:16 | INFO: Extracting primitive: cuenco_oscuro_lazos.001
+16:40:16 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:16 | INFO: Primitives created: 1
+16:40:16 | INFO: Finished glTF 2.0 export in 0.11351633071899414 s
 
   cuenco_oscuro_lazos          alta:   1.28 MB, 1 materiales, 1 imágenes
-15:42:48 | INFO: Starting glTF 2.0 export
-15:42:48 | INFO: Extracting primitive: plato_tripode_grande
-15:42:48 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.08759903907775879 s
+16:40:16 | INFO: Starting glTF 2.0 export
+16:40:16 | INFO: Extracting primitive: plato_tripode_grande
+16:40:16 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:16 | INFO: Primitives created: 1
+16:40:16 | INFO: Finished glTF 2.0 export in 0.08075284957885742 s
 
   plato_tripode_grande         baja:   0.82 MB, 1 materiales, 1 imágenes
-15:42:48 | INFO: Starting glTF 2.0 export
-15:42:48 | INFO: Extracting primitive: plato_tripode_grande.001
-15:42:48 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.13579797744750977 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: plato_tripode_grande.001
+16:40:17 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.13905906677246094 s
 
   plato_tripode_grande         alta:   1.68 MB, 1 materiales, 1 imágenes
-15:42:48 | INFO: Starting glTF 2.0 export
-15:42:48 | INFO: Extracting primitive: porta_lampara
-15:42:48 | INFO: Primitives created: 1
-15:42:48 | INFO: Finished glTF 2.0 export in 0.03147387504577637 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: porta_lampara
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.028735876083374023 s
 
   porta_lampara                baja:   0.12 MB, 1 materiales, 2 imágenes, tangentes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: porta_lampara.001
-15:42:49 | INFO: Primitives created: 1
-15:42:49 | INFO: Finished glTF 2.0 export in 0.06127572059631348 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: porta_lampara.001
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.06244015693664551 s
 
   porta_lampara                alta:   0.59 MB, 1 materiales, 2 imágenes, tangentes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: efigie_vasija
-15:42:49 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:49 | INFO: Primitives created: 1
-15:42:49 | INFO: Finished glTF 2.0 export in 0.06050848960876465 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: efigie_vasija
+16:40:17 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.06254792213439941 s
 
   efigie_vasija                baja:   0.60 MB, 1 materiales, 1 imágenes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: efigie_vasija.001
-15:42:49 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:49 | INFO: Primitives created: 1
-15:42:49 | INFO: Finished glTF 2.0 export in 0.09976983070373535 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: efigie_vasija.001
+16:40:17 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.14743590354919434 s
 
   efigie_vasija                alta:   1.21 MB, 1 materiales, 1 imágenes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: vasija_estribo
-15:42:49 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:49 | INFO: Primitives created: 1
-15:42:49 | INFO: Finished glTF 2.0 export in 0.07531046867370605 s
+16:40:17 | INFO: Starting glTF 2.0 export
+16:40:17 | INFO: Extracting primitive: vasija_estribo
+16:40:17 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:17 | INFO: Primitives created: 1
+16:40:17 | INFO: Finished glTF 2.0 export in 0.07880902290344238 s
 
   vasija_estribo               baja:   1.23 MB, 1 materiales, 3 imágenes, tangentes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: vasija_estribo.001
-15:42:49 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:49 | INFO: Primitives created: 1
-15:42:49 | INFO: Finished glTF 2.0 export in 0.3149292469024658 s
+16:40:18 | INFO: Starting glTF 2.0 export
+16:40:18 | INFO: Extracting primitive: vasija_estribo.001
+16:40:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:18 | INFO: Primitives created: 1
+16:40:18 | INFO: Finished glTF 2.0 export in 0.33756589889526367 s
 
   vasija_estribo               alta:   8.73 MB, 1 materiales, 3 imágenes, tangentes
-15:42:49 | INFO: Starting glTF 2.0 export
-15:42:49 | INFO: Extracting primitive: vaso_cintura
-15:42:50 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.09438204765319824 s
+16:40:18 | INFO: Starting glTF 2.0 export
+16:40:18 | INFO: Extracting primitive: vaso_cintura
+16:40:18 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:18 | INFO: Primitives created: 1
+16:40:18 | INFO: Finished glTF 2.0 export in 0.09192490577697754 s
 
   vaso_cintura                 baja:   1.16 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | INFO: Extracting primitive: vaso_cintura.001
-15:42:50 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.14659953117370605 s
+16:40:18 | INFO: Starting glTF 2.0 export
+16:40:18 | INFO: Extracting primitive: vaso_cintura.001
+16:40:18 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:18 | INFO: Primitives created: 1
+16:40:18 | INFO: Finished glTF 2.0 export in 0.13514232635498047 s
 
   vaso_cintura                 alta:   2.08 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | INFO: Extracting primitive: vestido_morado
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.03313159942626953 s
+16:40:18 | INFO: Starting glTF 2.0 export
+16:40:18 | INFO: Extracting primitive: vestido_morado
+16:40:18 | INFO: Primitives created: 1
+16:40:18 | INFO: Finished glTF 2.0 export in 0.03293657302856445 s
 
   vestido_morado               baja:   0.24 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | INFO: Extracting primitive: vestido_morado.001
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.08556747436523438 s
+16:40:18 | INFO: Starting glTF 2.0 export
+16:40:18 | INFO: Extracting primitive: vestido_morado.001
+16:40:19 | INFO: Primitives created: 1
+16:40:19 | INFO: Finished glTF 2.0 export in 0.09763598442077637 s
 
   vestido_morado               alta:   1.12 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | INFO: Extracting primitive: vestido_crema
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.033148765563964844 s
+16:40:19 | INFO: Starting glTF 2.0 export
+16:40:19 | INFO: Extracting primitive: vestido_crema
+16:40:19 | INFO: Primitives created: 1
+16:40:19 | INFO: Finished glTF 2.0 export in 0.03264927864074707 s
 
   vestido_crema                baja:   0.23 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | INFO: Extracting primitive: vestido_crema.001
-15:42:50 | INFO: Primitives created: 1
-15:42:50 | INFO: Finished glTF 2.0 export in 0.08881950378417969 s
+16:40:19 | INFO: Starting glTF 2.0 export
+16:40:19 | INFO: Extracting primitive: vestido_crema.001
+16:40:19 | INFO: Primitives created: 1
+16:40:19 | INFO: Finished glTF 2.0 export in 0.09361147880554199 s
 
   vestido_crema                alta:   0.95 MB, 1 materiales, 1 imágenes
-15:42:50 | INFO: Starting glTF 2.0 export
-15:42:50 | WARNING: Mesh leon_coronado is not valid, and may be exported wrongly
-15:42:50 | INFO: Extracting primitive: leon_coronado
-15:42:51 | INFO: Primitives created: 3
-15:42:51 | INFO: Finished glTF 2.0 export in 0.09591794013977051 s
+16:40:19 | INFO: Starting glTF 2.0 export
+16:40:19 | WARNING: Mesh leon_coronado is not valid, and may be exported wrongly
+16:40:19 | INFO: Extracting primitive: leon_coronado
+16:40:19 | INFO: Primitives created: 3
+16:40:19 | INFO: Finished glTF 2.0 export in 0.09576129913330078 s
 
   leon_coronado                baja:   1.13 MB, 3 materiales, 3 imágenes
-15:42:51 | INFO: Starting glTF 2.0 export
-15:42:51 | WARNING: Mesh leon_coronado.001 is not valid, and may be exported wrongly
-15:42:51 | INFO: Extracting primitive: leon_coronado.001
-15:42:51 | INFO: Primitives created: 3
-15:42:51 | INFO: Finished glTF 2.0 export in 0.23151016235351562 s
+16:40:19 | INFO: Starting glTF 2.0 export
+16:40:19 | WARNING: Mesh leon_coronado.001 is not valid, and may be exported wrongly
+16:40:19 | INFO: Extracting primitive: leon_coronado.001
+16:40:19 | INFO: Primitives created: 3
+16:40:19 | INFO: Finished glTF 2.0 export in 0.23059701919555664 s
 
   leon_coronado                alta:   2.84 MB, 3 materiales, 3 imágenes
-15:42:51 | INFO: Starting glTF 2.0 export
-15:42:51 | INFO: Extracting primitive: cofre
-15:42:51 | WARNING: cofre: Could not calculate tangents. Please try to triangulate the mesh first.
-15:42:51 | INFO: Primitives created: 5
-15:42:51 | INFO: Finished glTF 2.0 export in 0.10132431983947754 s
+16:40:20 | INFO: Starting glTF 2.0 export
+16:40:20 | INFO: Extracting primitive: cofre
+16:40:20 | WARNING: cofre: Could not calculate tangents. Please try to triangulate the mesh first.
+16:40:20 | INFO: Primitives created: 5
+16:40:20 | INFO: Finished glTF 2.0 export in 0.11060738563537598 s
 
 Warning: cofre: Could not calculate tangents. Please try to triangulate the mesh first.
   cofre                        baja:   1.41 MB, 5 materiales, 8 imágenes, tangentes
-15:42:51 | INFO: Starting glTF 2.0 export
-15:42:51 | INFO: Extracting primitive: cofre.001
-15:42:51 | WARNING: cofre.001: Could not calculate tangents. Please try to triangulate the mesh first.
-15:42:52 | INFO: Primitives created: 5
-15:42:52 | INFO: Finished glTF 2.0 export in 0.39350318908691406 s
+16:40:20 | INFO: Starting glTF 2.0 export
+16:40:20 | INFO: Extracting primitive: cofre.001
+16:40:20 | WARNING: cofre.001: Could not calculate tangents. Please try to triangulate the mesh first.
+16:40:20 | INFO: Primitives created: 5
+16:40:20 | INFO: Finished glTF 2.0 export in 0.44535017013549805 s
 
 Warning: cofre.001: Could not calculate tangents. Please try to triangulate the mesh first.
   cofre                        alta:   9.97 MB, 5 materiales, 8 imágenes, tangentes
-15:42:52 | INFO: Starting glTF 2.0 export
-15:42:52 | INFO: Extracting primitive: cuenco_naranja_bulboso
-15:42:52 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:52 | INFO: Primitives created: 1
-15:42:52 | INFO: Finished glTF 2.0 export in 0.06323480606079102 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: cuenco_naranja_bulboso
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.06447076797485352 s
 
   cuenco_naranja_bulboso       baja:   0.61 MB, 1 materiales, 1 imágenes
-15:42:52 | INFO: Starting glTF 2.0 export
-15:42:52 | INFO: Extracting primitive: cuenco_naranja_bulboso.001
-15:42:52 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:52 | INFO: Primitives created: 1
-15:42:52 | INFO: Finished glTF 2.0 export in 0.10110116004943848 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: cuenco_naranja_bulboso.001
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.10676026344299316 s
 
   cuenco_naranja_bulboso       alta:   1.23 MB, 1 materiales, 1 imágenes
-15:42:52 | INFO: Starting glTF 2.0 export
-15:42:52 | INFO: Extracting primitive: olla_incisa
-15:42:52 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:52 | INFO: Primitives created: 1
-15:42:52 | INFO: Finished glTF 2.0 export in 0.05651211738586426 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: olla_incisa
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.06067490577697754 s
 
   olla_incisa                  baja:   0.62 MB, 1 materiales, 1 imágenes
-15:42:52 | INFO: Starting glTF 2.0 export
-15:42:52 | INFO: Extracting primitive: olla_incisa.001
-15:42:52 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:52 | INFO: Primitives created: 1
-15:42:52 | INFO: Finished glTF 2.0 export in 0.11592221260070801 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: olla_incisa.001
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.11954474449157715 s
 
   olla_incisa                  alta:   1.47 MB, 1 materiales, 1 imágenes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: olla_asas_pintada
-15:42:53 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.0559535026550293 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: olla_asas_pintada
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.05783271789550781 s
 
   olla_asas_pintada            baja:   0.61 MB, 1 materiales, 1 imágenes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: olla_asas_pintada.001
-15:42:53 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.12723445892333984 s
+16:40:21 | INFO: Starting glTF 2.0 export
+16:40:21 | INFO: Extracting primitive: olla_asas_pintada.001
+16:40:21 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+16:40:21 | INFO: Primitives created: 1
+16:40:21 | INFO: Finished glTF 2.0 export in 0.11607098579406738 s
 
   olla_asas_pintada            alta:   1.37 MB, 1 materiales, 1 imágenes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: corporal
-15:42:53 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.023106098175048828 s
+16:40:22 | INFO: Starting glTF 2.0 export
+16:40:22 | INFO: Extracting primitive: corporal
+16:40:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:22 | INFO: Primitives created: 1
+16:40:22 | INFO: Finished glTF 2.0 export in 0.02237415313720703 s
 
   corporal                     baja:   0.02 MB, 1 materiales, 2 imágenes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: corporal.001
-15:42:53 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.07210469245910645 s
+16:40:22 | INFO: Starting glTF 2.0 export
+16:40:22 | INFO: Extracting primitive: corporal.001
+16:40:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:40:22 | INFO: Primitives created: 1
+16:40:22 | INFO: Finished glTF 2.0 export in 0.07036042213439941 s
 
   corporal                     alta:   0.14 MB, 1 materiales, 2 imágenes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: libro_rojo
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.035227060317993164 s
+16:40:22 | INFO: Starting glTF 2.0 export
+16:40:22 | INFO: Extracting primitive: libro_rojo
+16:40:22 | INFO: Primitives created: 1
+16:40:22 | INFO: Finished glTF 2.0 export in 0.03379940986633301 s
 
   libro_rojo                   baja:   0.37 MB, 1 materiales, 2 imágenes, tangentes
-15:42:53 | INFO: Starting glTF 2.0 export
-15:42:53 | INFO: Extracting primitive: libro_rojo.001
-15:42:53 | INFO: Primitives created: 1
-15:42:53 | INFO: Finished glTF 2.0 export in 0.19696450233459473 s
+16:40:22 | INFO: Starting glTF 2.0 export
+16:40:22 | INFO: Extracting primitive: libro_rojo.001
+16:40:22 | INFO: Primitives created: 1
+16:40:22 | INFO: Finished glTF 2.0 export in 0.20106124877929688 s
 
   libro_rojo                   alta:   6.01 MB, 1 materiales, 2 imágenes, tangentes
 44 piezas exportadas; posiciones en exportar/posiciones.json

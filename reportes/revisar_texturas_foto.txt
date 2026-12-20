@@ -1,0 +1,10 @@
+mitra.png 500x700: se usa el 91 % de la imagen -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\uv_mitra.png
+   usado por: Mitra [P_Mitra, UV 'UV']
+infula_der.png 160x480: se usa el 100 % de la imagen -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\uv_infula_der.png
+   usado por: Infula_Der [P_InfulaDer, UV 'UV']
+infula_izq.png 160x480: se usa el 100 % de la imagen -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\uv_infula_izq.png
+   usado por: Infula_Izq [P_InfulaIzq, UV 'UV']
+vasija_cara.png 370x260: se usa el 100 % de la imagen -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\uv_vasija_cara.png
+   usado por: Vasija_Estribo [P_CaraVasija, UV 'UV']
+cuadro.png 700x1000: se usa el 100 % de la imagen -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\uv_cuadro.png
+   usado por: Cuadro_Crucifixion [P_Cuadro, UV 'UV']

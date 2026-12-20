@@ -1,0 +1,2602 @@
+======================================================================
+ARCHIVO: museo_parte13.blend
+Escena: Scene | Motor: BLENDER_EEVEE | Unidades: METRIC (escala 1.0)
+Cycles dispositivo: CPU | muestras: 4096
+======================================================================
+
+■ Camara_Fondo  [CAMERA]  colección: Luces_Camaras
+    pos=(0.65, 9.9, 2.1) rot=(1.536, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    cámara: lente=27.0mm
+
+■ Camara_Pasillo  [CAMERA]  colección: Luces_Camaras
+    oculto: render=False viewport=True
+    pos=(0.0, 0.0, 1.5) rot=(1.257, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    cámara: lente=27.0mm
+
+■ V_Der_1  [EMPTY]  colección: Lado_Derecho
+    pos=(2.582, 2.266, -0.009) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Der_2  [EMPTY]  colección: Lado_Derecho
+    pos=(2.75, 4.462, 0.0) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Der_2.002  [EMPTY]  colección: Lado_Derecho
+    pos=(2.676, 0.054, 0.107) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Der_3  [EMPTY]  colección: Lado_Derecho
+    pos=(2.75, 6.097, 0.0) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Der_4  [EMPTY]  colección: Lado_Derecho
+    oculto: render=True viewport=True
+    pos=(2.65, 11.6, 0.0) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Der_4.001  [EMPTY]  colección: Lado_Derecho
+    pos=(2.582, 9.28, -0.009) rot=(0.0, 0.0, 4.712) escala=(1.0, 1.0, 1.0)
+
+■ V_Glifos_1  [EMPTY]  colección: Fondo_PopolVuh
+    pos=(3.552, 15.911, 0.0) rot=(0.0, 0.0, 5.725) escala=(1.0, 1.0, 1.0)
+
+■ V_Glifos_2  [EMPTY]  colección: Fondo_PopolVuh
+    pos=(2.661, 16.467, 0.0) rot=(0.0, 0.0, 5.725) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_1  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-2.65, 6.556, 0.0) rot=(0.0, 0.0, 1.571) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_1.001  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-2.65, 4.599, 0.0) rot=(0.0, 0.0, 1.571) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_1.002  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-2.65, 2.523, 0.0) rot=(0.0, 0.0, 1.571) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_2  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-2.953, 9.394, 0.0) rot=(0.0, 0.0, 1.352) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_2.001  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-2.671, 10.634, 0.0) rot=(0.0, 0.0, 1.352) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_3  [EMPTY]  colección: Lado_Izquierdo
+    oculto: render=False viewport=True
+    pos=(-2.713, 10.725, 0.0) rot=(0.0, 0.0, 1.352) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_Leon  [EMPTY]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.388, 0.197, 0.0) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+
+■ V_Izq_Leon.001  [EMPTY]  colección: Lado_Izquierdo
+    pos=(-3.388, 0.197, 0.0) rot=(0.0, 0.0, 0.552) escala=(1.0, 1.0, 1.0)
+
+■ Luz_Fondo  [LIGHT]  colección: Luces_Camaras
+    pos=(0.5, 14.05, 4.8) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=120.0 color=(1.0, 1.0, 1.0)
+
+■ Luz_Pasillo_1  [LIGHT]  colección: Luces_Camaras
+    pos=(0.0, 1.0, 4.9) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=220.0 color=(1.0, 1.0, 1.0)
+
+■ Luz_Pasillo_13  [LIGHT]  colección: Luces_Camaras
+    pos=(0.0, 13.0, 4.9) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=220.0 color=(1.0, 1.0, 1.0)
+
+■ Luz_Pasillo_5  [LIGHT]  colección: Luces_Camaras
+    pos=(0.0, 5.0, 4.9) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=220.0 color=(1.0, 1.0, 1.0)
+
+■ Luz_Pasillo_9  [LIGHT]  colección: Luces_Camaras
+    pos=(0.0, 9.0, 4.9) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=220.0 color=(1.0, 1.0, 1.0)
+
+■ Luz_Vitrina_Leon  [LIGHT]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.388, 0.197, 2.333) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    luz: AREA energía=18.0 color=(1.0, 0.97, 0.92)
+
+■ Azulejo_Cerca  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Azulejo_Cerca (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos | imágenes=azulejos.png 1024x1024 | nodos=3
+
+■ Azulejo_Lejos  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Azulejo_Lejos (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos | imágenes=azulejos.png 1024x1024 | nodos=3
+
+■ Azulejo_Lejos.001  [MESH]  colección: Sala
+    pos=(2.015, 3.97, 0.009) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Azulejo_Lejos.001 (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos.001 | imágenes=azulejos.png.001 1024x1024 | nodos=3
+
+■ Bocina  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(-1.2, 17.65, 1.95) rot=(0.0, 0.0, 0.0) escala=(0.15, 0.125, 0.225)  <-- escala SIN aplicar
+    malla: Cube.010 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Botella_Hierro_1  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(-0.08, 0.061, 1.081) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Botella_Hierro_1 (usuarios=1) | caras=432 tris=768 | tras modificadores: caras=432 tris=768
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_HierroOxidado | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Botella_Hierro_2  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(0.169, 0.061, 1.081) rot=(0.0, -0.0, 0.698) escala=(1.0, 1.0, 1.0)
+    malla: Botella_Hierro_2 (usuarios=1) | caras=432 tris=768 | tras modificadores: caras=432 tris=768
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_HierroOxidado | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cabeza_Piedra_Felino  [MESH]  colección: Piezas
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 1.65) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cabeza_Piedra_Felino (usuarios=1) | caras=24000 tris=24000 | tras modificadores: caras=24000 tris=24000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Caliz_Oro  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.153, -0.045, 1.108) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Caliz_Oro (usuarios=1) | caras=896 tris=1536 | tras modificadores: caras=896 tris=1536
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Oro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Caliz_Plata  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-1.113, -0.057, 1.078) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Caliz_Plata (usuarios=1) | caras=384 tris=656 | tras modificadores: caras=384 tris=656
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_PlataOscura | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Candelero_1  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.921, 0.147, 1.268) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Candelero_1 (usuarios=1) | caras=1625 tris=2564 | tras modificadores: caras=1625 tris=2564
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Cera | nodos=2
+
+■ Candelero_2  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.177, 0.147, 1.268) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Candelero_2 (usuarios=1) | caras=1625 tris=2564 | tras modificadores: caras=1625 tris=2564
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Cera | nodos=2
+
+■ Capitel_Abajo  [MESH]  colección: Piezas
+    padre: V_Der_2
+    pos=(0.0, 0.0, 1.082) rot=(0.0, 0.0, -0.262) escala=(1.0, 1.0, 1.0)
+    malla: Capitel_Abajo (usuarios=1) | caras=10650 tris=20972 | tras modificadores: caras=10650 tris=20972
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_CapitelDoradoGris | procedurales=ShaderNodeTexNoise, ShaderNodeTexCoord | nodos=7
+    material[1] (DATA): P_MaderaOscura | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Capitel_Arriba  [MESH]  colección: Piezas
+    padre: V_Der_2
+    pos=(0.0, 0.0, 1.724) rot=(0.0, -0.0, 0.175) escala=(1.0, 1.0, 1.0)
+    malla: Capitel_Arriba (usuarios=1) | caras=10554 tris=20844 | tras modificadores: caras=10554 tris=20844
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_CapitelDoradoGris | procedurales=ShaderNodeTexNoise, ShaderNodeTexCoord | nodos=7
+
+■ Casco_Minero_1  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(-0.17, 0.0, 1.6) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Casco_Minero_1 (usuarios=1) | caras=640 tris=1152 | tras modificadores: caras=640 tris=1152
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Casco_Minero_2  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(0.26, 0.0, 1.6) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Casco_Minero_2 (usuarios=1) | caras=640 tris=1152 | tras modificadores: caras=640 tris=1152
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_HierroOxidado | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cofre_Asas  [MESH]  colección: Piezas
+    padre: Cofre_Cuero
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cofre_Asas (usuarios=1) | caras=20 tris=40 | tras modificadores: caras=20 tris=40
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cofre_Cuero  [MESH]  colección: Piezas
+    padre: V_Izq_Leon.001
+    pos=(-3.726, 0.06, 0.575) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: Cofre_Cuero (usuarios=1) | caras=108 tris=216 | tras modificadores: caras=108 tris=216
+    mapas UV: ['Float2 (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_CueroCofre | imágenes=cuero.png 1024x1024 | nodos=3
+
+■ Cofre_Escudo  [MESH]  colección: Piezas
+    padre: Cofre_Cuero
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cofre_Escudo (usuarios=1) | caras=54 tris=108 | tras modificadores: caras=54 tris=108
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cofre_Herrajes  [MESH]  colección: Piezas
+    padre: Cofre_Cuero
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cofre_Herrajes (usuarios=1) | caras=136 tris=304 | tras modificadores: caras=136 tris=304
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cofre_Tachuelas  [MESH]  colección: Piezas
+    padre: Cofre_Cuero
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cofre_Tachuelas (usuarios=1) | caras=9920 tris=14880 | tras modificadores: caras=9920 tris=14880
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_Tachuela | nodos=2
+
+■ Columna_1  [MESH]  colección: Piezas
+    padre: V_Der_1
+    pos=(-0.191, -0.015, 1.731) rot=(0.0, -0.0, 0.14) escala=(1.0, 1.0, 1.0)
+    malla: Columna_1 (usuarios=1) | caras=7484 tris=14648 | tras modificadores: caras=7484 tris=14648
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_MaderaColumna | imágenes=madera_columna.png 256x1400 | nodos=3
+    material[1] (DATA): P_RemateColumna | imágenes=remate_columna.png 256x400 | nodos=3
+
+■ Columna_2  [MESH]  colección: Piezas
+    padre: V_Der_1
+    pos=(0.177, -0.015, 1.712) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Columna_2 (usuarios=1) | caras=7664 tris=15008 | tras modificadores: caras=7664 tris=15008
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_MaderaColumna | imágenes=madera_columna.png 256x1400 | nodos=3
+    material[1] (DATA): P_RemateColumna | imágenes=remate_columna.png 256x400 | nodos=3
+
+■ Copon  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(1.059, 0.075, 1.079) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Copon (usuarios=1) | caras=1888 tris=3304 | tras modificadores: caras=1888 tris=3304
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_Oro | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+    material[2] (DATA): P_PlataOscura | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Corporal  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.345, -0.075, 0.998) rot=(0.0, -0.0, 0.07) escala=(1.0, 1.0, 1.0)
+    malla: Corporal (usuarios=1) | caras=60 tris=120 | tras modificadores: caras=60 tris=120
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_TelaVino | nodos=2
+    material[1] (DATA): P_TelaBlanca | nodos=2
+
+■ Crismera  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.195, 0.075, 1.006) rot=(0.0, -0.0, 0.175) escala=(1.0, 1.0, 1.0)
+    malla: Crismera (usuarios=1) | caras=830 tris=860 | tras modificadores: caras=830 tris=860
+    mapas UV: ['UV']
+    modificadores: ninguno
+    material[0] (DATA): P_PlataOscura | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Plata | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Crisol  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(-0.05, -0.11, 1.116) rot=(0.0, 0.0, -0.209) escala=(1.0, 1.0, 1.0)
+    malla: Crisol (usuarios=1) | caras=516 tris=820 | tras modificadores: caras=516 tris=820
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Crucifijo  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.585, 0.045, 1.094) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Crucifijo (usuarios=1) | caras=362 tris=396 | tras modificadores: caras=362 tris=396
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Bronce | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Oro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Cuadro_Crucifixion  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.609, 0.28, 0.978) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cuadro_Crucifixion (usuarios=1) | caras=7 tris=14 | tras modificadores: caras=7 tris=14
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_CantoMadera | nodos=2
+    material[1] (DATA): P_Cuadro | imágenes=cuadro.png 700x1000 | nodos=3
+
+■ Cuenco_Efigie_Policromo  [MESH]  colección: Piezas
+    padre: V_Izq_1
+    pos=(0.0, -0.01, 1.595) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cuenco_Efigie_Policromo (usuarios=1) | caras=20000 tris=20000 | tras modificadores: caras=20000 tris=20000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Cuenco_Naranja_Bulboso  [MESH]  colección: Piezas
+    padre: V_Izq_2
+    pos=(0.0, -0.01, 1.08) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cuenco_Naranja_Bulboso (usuarios=1) | caras=14000 tris=14000 | tras modificadores: caras=14000 tris=14000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Cuenco_Oscuro_Lazos  [MESH]  colección: Piezas
+    padre: V_Izq_2
+    pos=(0.0, -0.01, 1.595) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cuenco_Oscuro_Lazos (usuarios=1) | caras=13998 tris=13998 | tras modificadores: caras=13998 tris=13998
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Cuenco_Tripode_Zoomorfo  [MESH]  colección: Piezas
+    padre: V_Izq_1.002
+    pos=(0.0, -0.01, 1.08) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cuenco_Tripode_Zoomorfo (usuarios=1) | caras=14000 tris=14000 | tras modificadores: caras=14000 tris=14000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Dintel  [MESH]  colección: Fondo_PopolVuh
+    pos=(0.375, 17.425, 3.08) rot=(0.0, 0.0, 0.0) escala=(1.825, 0.375, 0.62)  <-- escala SIN aplicar
+    malla: Cube.009 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Efigie_Vasija  [MESH]  colección: Piezas
+    padre: V_Izq_1.002
+    pos=(0.0, -0.01, 1.595) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Efigie_Vasija (usuarios=1) | caras=14000 tris=14000 | tras modificadores: caras=14000 tris=14000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Ficha_Pared_botella_hierro  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 5.33, 0.921) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_botella_hierro (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_botella_hierro | imágenes=Ficha_botella_hierro.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_caliz_1  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 1.489) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_caliz_1 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_caliz | imágenes=Ficha_caliz.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_caliz_2  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 1.021) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_caliz_2 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_caliz | imágenes=Ficha_caliz.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_caliz_subirana  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 0.865) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_caliz_subirana (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_caliz_subirana | imágenes=Ficha_caliz_subirana.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_candelabros  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 1.645) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_candelabros (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_candelabros | imágenes=Ficha_candelabros.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_capitel_1  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 3.58, 1.545) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_capitel_1 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_capitel | imágenes=Ficha_capitel.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_capitel_2  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 3.58, 1.389) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_capitel_2 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_capitel | imágenes=Ficha_capitel.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_casco_minero  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 5.33, 1.389) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_casco_minero (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_casco_minero | imágenes=Ficha_casco_minero.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_columna_1  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 3.0, 1.545) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_columna_1 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_columna | imágenes=Ficha_columna.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_columna_2  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 3.0, 1.389) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_columna_2 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_columna | imágenes=Ficha_columna.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_copon  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 1.645) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_copon (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_copon | imágenes=Ficha_copon.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_crisol  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 5.33, 1.233) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_crisol (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_crisol | imágenes=Ficha_crisol.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_cristo  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 1.177) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_cristo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_cristo | imágenes=Ficha_cristo.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_cristo_negro  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 7.8, 1.333) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_cristo_negro (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_cristo_negro | imágenes=Ficha_cristo_negro.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_escudilla_danta  [MESH]  colección: Fichas_Pared
+    pos=(-2.899, 3.56, 1.389) rot=(0.0, 0.0, 3.142) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_escudilla_danta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_escudilla_danta | imágenes=Ficha_escudilla_danta.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_escudilla_naranjos  [MESH]  colección: Fichas_Pared
+    pos=(-2.898, 7.45, 1.545) rot=(0.0, 0.0, 3.142) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_escudilla_naranjos (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_escudilla_naranjos | imágenes=Ficha_escudilla_naranjos.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_escultura  [MESH]  colección: Fichas_Pared
+    pos=(3.521, 15.635, 0.947) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_escultura (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_escultura | imágenes=Ficha_escultura.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_figurilla  [MESH]  colección: Fichas_Pared
+    pos=(-2.622, 11.619, 1.585) rot=(0.0, 0.0, 2.448) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_figurilla (usuarios=1) | caras=50 tris=188 | tras modificadores: caras=50 tris=188
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_figurilla | imágenes=Ficha_figurilla.jpg 1024x1024 | nodos=3
+
+■ Ficha_Pared_frontal  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 1.021) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_frontal (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_frontal | imágenes=Ficha_frontal.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_incensario  [MESH]  colección: Fichas_Pared
+    pos=(3.317, 15.762, 0.947) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_incensario (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_incensario | imágenes=Ficha_incensario.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_lampara_minero  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 5.33, 1.077) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_lampara_minero (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_lampara_minero | imágenes=Ficha_lampara_minero.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_libro_canon  [MESH]  colección: Fichas_Pared
+    pos=(2.529, 16.259, 0.954) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_libro_canon (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_libro_canon | imágenes=Ficha_libro_canon.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_libro_missale  [MESH]  colección: Fichas_Pared
+    pos=(2.343, 16.375, 0.954) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_libro_missale (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_libro_missale | imágenes=Ficha_libro_missale.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_libro_pontificale  [MESH]  colección: Fichas_Pared
+    pos=(2.716, 16.142, 0.954) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_libro_pontificale (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_libro_pontificale | imágenes=Ficha_libro_pontificale.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_mitra_solideo  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 1.489) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_mitra_solideo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_mitra_solideo | imágenes=Ficha_mitra_solideo.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_naveta  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 0.865) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_naveta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_naveta | imágenes=Ficha_naveta.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_pixide_1  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 1.333) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_pixide_1 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_pixide | imágenes=Ficha_pixide.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_pixide_2  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 10.84, 1.177) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_pixide_2 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_pixide | imágenes=Ficha_pixide.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_plato_danta  [MESH]  colección: Fichas_Pared
+    pos=(-3.135, 8.201, 1.4) rot=(0.0, 0.0, -2.591) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_plato_danta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_plato_danta | imágenes=Ficha_plato_danta.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_plato_naco  [MESH]  colección: Fichas_Pared
+    pos=(-2.898, 7.45, 1.389) rot=(0.0, 0.0, 3.142) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_plato_naco (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_plato_naco | imágenes=Ficha_plato_naco.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_porta_lampara  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 5.33, 1.545) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_porta_lampara (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_porta_lampara | imágenes=Ficha_porta_lampara.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_vasija_cuyamel  [MESH]  colección: Fichas_Pared
+    pos=(-2.899, 3.56, 1.545) rot=(0.0, 0.0, 3.142) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_vasija_cuyamel (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_vasija_cuyamel | imágenes=Ficha_vasija_cuyamel.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_vasija_palanda  [MESH]  colección: Fichas_Pared
+    pos=(2.999, 1.0, 1.4) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_vasija_palanda (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_vasija_palanda | imágenes=Ficha_vasija_palanda.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_vasija_tripode  [MESH]  colección: Fichas_Pared
+    pos=(-2.622, 11.619, 1.429) rot=(0.0, 0.0, 2.448) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_vasija_tripode (usuarios=1) | caras=50 tris=188 | tras modificadores: caras=50 tris=188
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_vasija_tripode | imágenes=Ficha_vasija_tripode.jpg 1024x1024 | nodos=3
+
+■ Ficha_Pared_vestido_azul  [MESH]  colección: Fichas_Pared
+    pos=(2.319, 16.681, 0.825) rot=(0.0, 0.0, -0.558) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_vestido_azul (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_vestido_azul | imágenes=Ficha_vestido_azul.jpg 1200x900 | nodos=3
+
+■ Ficha_Pared_vestido_dorado  [MESH]  colección: Fichas_Pared
+    pos=(2.319, 16.681, 0.958) rot=(0.0, 0.0, -0.558) escala=(1.0, 1.0, 1.0)
+    malla: Ficha_Pared_vestido_dorado (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Ficha_vestido_dorado | imágenes=Ficha_vestido_dorado.jpg 1200x900 | nodos=3
+
+■ Figurilla_Turbante  [MESH]  colección: Piezas
+    padre: V_Izq_2.001
+    pos=(0.0, -0.01, 1.595) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Figurilla_Turbante (usuarios=1) | caras=20000 tris=20000 | tras modificadores: caras=20000 tris=20000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Foco_-2.2_-1  [MESH]  colección: Sala
+    pos=(-2.2, -1.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.081 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_1  [MESH]  colección: Sala
+    pos=(-2.2, 1.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.082 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_11  [MESH]  colección: Sala
+    pos=(-2.2, 11.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.087 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_13  [MESH]  colección: Sala
+    pos=(-2.2, 13.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.088 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_3  [MESH]  colección: Sala
+    pos=(-2.2, 3.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.083 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_5  [MESH]  colección: Sala
+    pos=(-2.2, 5.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.084 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_7  [MESH]  colección: Sala
+    pos=(-2.2, 7.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.085 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_-2.2_9  [MESH]  colección: Sala
+    pos=(-2.2, 9.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.086 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_-1  [MESH]  colección: Sala
+    pos=(2.4, -1.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.090 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_1  [MESH]  colección: Sala
+    pos=(2.4, 1.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.091 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_11  [MESH]  colección: Sala
+    pos=(2.4, 11.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.096 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_13  [MESH]  colección: Sala
+    pos=(2.4, 13.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.097 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_3  [MESH]  colección: Sala
+    pos=(2.4, 3.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.092 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_5  [MESH]  colección: Sala
+    pos=(2.4, 5.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.093 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_7  [MESH]  colección: Sala
+    pos=(2.4, 7.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.094 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Foco_2.4_9  [MESH]  colección: Sala
+    pos=(2.4, 9.0, 4.73) rot=(0.0, 0.0, 0.0) escala=(0.06, 0.06, 0.025)  <-- escala SIN aplicar
+    malla: Cube.095 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Foco | nodos=2
+
+■ Franja_1  [MESH]  colección: Sala
+    pos=(7.074, 12.684, 0.003) rot=(0.0, -0.0, 1.532) escala=(1.0, 1.0, 1.0)
+    malla: Franja_1 (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos | imágenes=azulejos.png 1024x1024 | nodos=3
+
+■ Franja_1.001  [MESH]  colección: Sala
+    pos=(-0.132, -0.194, 0.002) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Franja_1.001 (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos.002 | imágenes=azulejos.png.002 1024x1024 | nodos=3
+
+■ Franja_2  [MESH]  colección: Sala
+    pos=(-1.984, -1.306, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Franja_2 (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Azulejos | imágenes=azulejos.png 1024x1024 | nodos=3
+
+■ Glifos_Dintel  [MESH]  colección: Fondo_PopolVuh
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Glifos_Dintel (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): GlifosDintel | imágenes=glifos_dintel.png 900x270 | nodos=3
+
+■ Incensario_Piedra_Ave  [MESH]  colección: Piezas
+    padre: V_Glifos_1
+    pos=(0.0, -0.01, 1.03) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Incensario_Piedra_Ave (usuarios=1) | caras=24000 tris=24000 | tras modificadores: caras=24000 tris=24000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Infula_Der  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.677, 0.105, 0.98) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Infula_Der (usuarios=1) | caras=40 tris=80 | tras modificadores: caras=40 tris=80
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_InfulaDer | imágenes=infula_der.png 160x480 | nodos=3
+
+■ Infula_Izq  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.577, 0.105, 0.98) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Infula_Izq (usuarios=1) | caras=40 tris=80 | tras modificadores: caras=40 tris=80
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_InfulaIzq | imágenes=infula_izq.png 160x480 | nodos=3
+
+■ Lampara_Carburo  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(0.02, 0.025, 1.685) rot=(0.0, -0.0, 3.142) escala=(1.0, 1.0, 1.0)
+    malla: Lampara_Carburo (usuarios=1) | caras=838 tris=1540 | tras modificadores: caras=838 tris=1540
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_LatonViejo | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Bronce | procedurales=ShaderNodeTexNoise | nodos=6
+    material[2] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Leon_Base  [MESH]  colección: Piezas
+    padre: V_Izq_Leon.001
+    pos=(-3.147, 0.416, 0.611) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: Leon_Base (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_BaseGrisLeon | nodos=2
+
+■ Leon_Corona  [MESH]  colección: Piezas
+    padre: Leon_Coronado
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Leon_Corona (usuarios=1) | caras=217 tris=466 | tras modificadores: caras=217 tris=466
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_CoronaMadera | nodos=2
+
+■ Leon_Coronado  [MESH]  colección: Piezas
+    padre: Leon_Base
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Leon_Coronado.001 (usuarios=1) | caras=53406 tris=53406 | tras modificadores: caras=53406 tris=53406
+    mapas UV: NINGUNO
+    colores de vértice: ['Pintura']
+    modificadores: ninguno
+    material[0] (DATA): P_LeonMadera | nodos=3
+
+■ Libro_Canon_Missae  [MESH]  colección: Piezas
+    padre: V_Glifos_2
+    pos=(0.015, -0.2, 1.045) rot=(-1.571, -0.0, 0.105) escala=(1.0, 1.0, 1.0)
+    malla: Libro_Canon_Missae (usuarios=1) | caras=18 tris=36 | tras modificadores: caras=18 tris=36
+    mapas UV: ['Float2 (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Libro_Canon_Missae_Tapa | imágenes=libro_canon.png 768x1056 | nodos=3
+    material[1] (DATA): P_Libro_Canon_Missae_Lomo | imágenes=lomo_canon.png 256x1056 | nodos=3
+    material[2] (DATA): P_Paginas | imágenes=paginas.png 512x128 | nodos=3
+
+■ Libro_Missale_Laton  [MESH]  colección: Piezas
+    padre: Libro_Missale_Romanum
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Libro_Missale_Laton (usuarios=1) | caras=60 tris=120 | tras modificadores: caras=60 tris=120
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_LatonLibro | nodos=2
+
+■ Libro_Missale_Romanum  [MESH]  colección: Piezas
+    padre: V_Glifos_2
+    pos=(-0.215, 0.06, 1.03) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Libro_Missale_Romanum (usuarios=1) | caras=18 tris=36 | tras modificadores: caras=18 tris=36
+    mapas UV: ['Float2 (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Libro_Missale_Romanum_Tapa | imágenes=libro_missale.png 768x1056 | nodos=3
+    material[1] (DATA): P_Libro_Missale_Romanum_Lomo | imágenes=lomo_missale.png 256x1056 | nodos=3
+    material[2] (DATA): P_Paginas | imágenes=paginas.png 512x128 | nodos=3
+
+■ Libro_Pontificale_Romanum  [MESH]  colección: Piezas
+    padre: V_Glifos_2
+    pos=(0.255, 0.07, 1.03) rot=(0.0, 0.0, -0.279) escala=(1.0, 1.0, 1.0)
+    malla: Libro_Pontificale_Romanum (usuarios=1) | caras=18 tris=36 | tras modificadores: caras=18 tris=36
+    mapas UV: ['Float2 (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Libro_Pontificale_Romanum_Tapa | imágenes=libro_pontificale.png 768x1056 | nodos=3
+    material[1] (DATA): P_Libro_Pontificale_Romanum_Lomo | imágenes=lomo_pontificale.png 256x1056 | nodos=3
+    material[2] (DATA): P_Paginas | imágenes=paginas.png 512x128 | nodos=3
+
+■ Libro_Rojo  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.873, -0.093, 0.991) rot=(0.0, 0.0, -0.209) escala=(1.0, 1.0, 1.0)
+    malla: Libro_Rojo (usuarios=1) | caras=36 tris=72 | tras modificadores: caras=36 tris=72
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_PielRoja | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_GalonOro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Mantel_Altar  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(-0.669, -0.021, 0.892) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Mantel_Altar (usuarios=1) | caras=25 tris=50 | tras modificadores: caras=25 tris=50
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_TelaCrema | imágenes=damasco.png 400x120 | procedurales=ShaderNodeTexNoise | nodos=5
+    material[1] (DATA): P_GalonOro | procedurales=ShaderNodeTexNoise | nodos=6
+    material[2] (DATA): P_MantelFrente | imágenes=mantel_frente.png 900x180 | TRANSPARENTE/VIDRIO | nodos=3
+
+■ Mitra  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.627, 0.105, 1.15) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Mitra (usuarios=1) | caras=1344 tris=2688 | tras modificadores: caras=1344 tris=2688
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Mitra | imágenes=mitra.png 500x700 | nodos=3
+    material[1] (DATA): P_ForroRojo | nodos=2
+
+■ Mural_Fondo  [MESH]  colección: Scene Collection
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Mural_Fondo (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuralFondo | imágenes=mural_fondo.png 2190x1476 | nodos=3
+
+■ Mural_Glifos  [MESH]  colección: Fondo_PopolVuh
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Mural_Glifos (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): GlifosPared | imágenes=glifos_pared.png 1000x1500 | nodos=3
+
+■ Mural_Serpiente  [MESH]  colección: Fondo_PopolVuh
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Mural_Serpiente (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Serpiente | imágenes=serpiente.png 560x1050 | nodos=3
+
+■ Muro_Atras  [MESH]  colección: Sala
+    pos=(-1.015, -3.138, 1.9) rot=(0.0, 0.0, 0.0) escala=(4.311, 0.15, 1.9)  <-- escala SIN aplicar
+    malla: Cube.004 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris | nodos=2
+
+■ Muro_Der  [MESH]  colección: Lado_Derecho
+    pos=(3.15, 5.15, 1.9) rot=(0.0, 0.0, 1.571) escala=(8.15, 0.15, 1.9)  <-- escala SIN aplicar
+    malla: Cube.003 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris | nodos=2
+
+■ Muro_Der.001  [MESH]  colección: Sala
+    pos=(3.995, 14.78, 1.91) rot=(0.0, -0.0, 1.066) escala=(1.8, 0.144, 1.9)  <-- escala SIN aplicar
+    malla: Cube.098 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris.001 | nodos=2
+
+■ Muro_Izq_A  [MESH]  colección: Lado_Izquierdo
+    pos=(-3.05, 4.395, 1.9) rot=(0.0, 0.0, -1.571) escala=(3.395, 0.15, 1.9)  <-- escala SIN aplicar
+    malla: Cube.001 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris | nodos=2
+
+■ Muro_Izq_A.001  [MESH]  colección: Lado_Izquierdo
+    pos=(-4.136, 0.332, 1.9) rot=(0.0, 0.0, -2.59) escala=(1.4, 0.074, 1.9)  <-- escala SIN aplicar
+    malla: Cube.150 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris.005 | nodos=2
+
+■ Muro_Izq_A.002  [MESH]  colección: Lado_Izquierdo
+    pos=(-5.337, -1.836, 1.9) rot=(0.0, 0.0, -1.571) escala=(1.405, 0.065, 1.9)  <-- escala SIN aplicar
+    malla: Cube.149 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris.004 | nodos=2
+
+■ Muro_Izq_B  [MESH]  colección: Lado_Izquierdo
+    pos=(-3.196, 10.111, 1.9) rot=(0.0, 0.0, -1.789) escala=(1.634, 0.148, 1.9)  <-- escala SIN aplicar
+    malla: Cube.002 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris | nodos=2
+
+■ Muro_Izq_B.001  [MESH]  colección: Lado_Izquierdo
+    pos=(-3.29, 8.116, 1.9) rot=(0.0, 0.0, -1.02) escala=(0.491, 0.175, 1.9)  <-- escala SIN aplicar
+    malla: Cube.123 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris.002 | nodos=2
+
+■ Muro_Izq_B.002  [MESH]  colección: Lado_Izquierdo
+    pos=(-2.563, 11.968, 1.9) rot=(0.0, -0.0, -2.264) escala=(0.491, 0.175, 1.9)  <-- escala SIN aplicar
+    malla: Cube.148 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroGris.003 | nodos=2
+
+■ Nicho_Fondo  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(0.375, 17.95, 1.85) rot=(0.0, 0.0, 3.142) escala=(1.825, 0.15, 1.85)  <-- escala SIN aplicar
+    malla: Cube.008 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ Nicho_Lado_Der  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(2.05, 17.425, 1.85) rot=(0.0, 0.0, -1.571) escala=(0.375, 0.15, 1.85)  <-- escala SIN aplicar
+    malla: Cube.007 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Naranja | nodos=2
+
+■ Nicho_Lado_Izq  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(-1.3, 17.425, 1.85) rot=(0.0, 0.0, 1.571) escala=(0.375, 0.15, 1.85)  <-- escala SIN aplicar
+    malla: Cube.006 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Naranja | nodos=2
+
+■ Olla_Asas_Pintada  [MESH]  colección: Piezas
+    padre: V_Izq_1.001
+    pos=(0.0, -0.01, 1.08) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Olla_Asas_Pintada (usuarios=1) | caras=14000 tris=14000 | tras modificadores: caras=14000 tris=14000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Olla_Incisa  [MESH]  colección: Piezas
+    padre: V_Izq_1.001
+    pos=(0.0, -0.01, 1.595) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Olla_Incisa (usuarios=1) | caras=14000 tris=14000 | tras modificadores: caras=14000 tris=14000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Panel_Info_botella_hierro  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 6.043, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_botella_hierro (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_botella_hierro | imágenes=Panel_botella_hierro.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_caliz  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 10.393, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_caliz (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_caliz | imágenes=Panel_caliz.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_caliz_subirana  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.433, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_caliz_subirana (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_caliz_subirana | imágenes=Panel_caliz_subirana.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_candelabros  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.829, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_candelabros (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_candelabros | imágenes=Panel_candelabros.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_capitel  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 4.462, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_capitel (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_capitel | imágenes=Panel_capitel.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_casco_minero  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 6.052, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_casco_minero (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_casco_minero | imágenes=Panel_casco_minero.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_columna  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 2.275, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_columna (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_columna | imágenes=Panel_columna.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_copon  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 8.221, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_copon (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_copon | imágenes=Panel_copon.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_crisol  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 6.147, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_crisol (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_crisol | imágenes=Panel_crisol.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_cristo  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.865, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_cristo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_cristo | imágenes=Panel_cristo.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_cristo_negro  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.889, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_cristo_negro (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_cristo_negro | imágenes=Panel_cristo_negro.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_escudilla_danta  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.792, 2.523, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_escudilla_danta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_escudilla_danta | imágenes=Panel_escudilla_danta.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_escudilla_naranjos  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.788, 6.556, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_escudilla_naranjos (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_escudilla_naranjos | imágenes=Panel_escudilla_naranjos.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_escultura  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(3.132, 15.238, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_escultura (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_escultura | imágenes=Panel_escultura.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_figurilla  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.803, 10.63, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_figurilla (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_figurilla | imágenes=Panel_figurilla.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_frontal  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.949, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_frontal (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_frontal | imágenes=Panel_frontal.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_incensario  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(3.129, 15.232, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_incensario (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_incensario | imágenes=Panel_incensario.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_lampara_minero  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 6.077, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_lampara_minero (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_lampara_minero | imágenes=Panel_lampara_minero.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_libro_canon  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(2.23, 15.774, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_libro_canon (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_libro_canon | imágenes=Panel_libro_canon.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_libro_missale  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(2.105, 15.979, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_libro_missale (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_libro_missale | imágenes=Panel_libro_missale.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_libro_pontificale  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(2.516, 15.753, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_libro_pontificale (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_libro_pontificale | imágenes=Panel_libro_pontificale.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_mitra_solideo  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 8.756, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_mitra_solideo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_mitra_solideo | imágenes=Panel_mitra_solideo.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_naveta  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 9.085, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_naveta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_naveta | imágenes=Panel_naveta.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_pixide  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 8.389, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_pixide (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_pixide | imágenes=Panel_pixide.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_plato_danta  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-2.092, 9.392, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_plato_danta (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_plato_danta | imágenes=Panel_plato_danta.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_plato_naco  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.789, 6.556, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_plato_naco (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_plato_naco | imágenes=Panel_plato_naco.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_porta_lampara  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 6.427, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_porta_lampara (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_porta_lampara | imágenes=Panel_porta_lampara.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_vasija_cuyamel  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.785, 2.523, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_vasija_cuyamel (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_vasija_cuyamel | imágenes=Panel_vasija_cuyamel.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_vasija_palanda  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(1.8, 0.062, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_vasija_palanda (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_vasija_palanda | imágenes=Panel_vasija_palanda.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_vasija_tripode  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(-1.81, 10.632, 1.55) rot=(0.0, 0.0, -3.142) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_vasija_tripode (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_vasija_tripode | imágenes=Panel_vasija_tripode.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_vestido_azul  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(2.151, 15.895, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_vestido_azul (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_vestido_azul | imágenes=Panel_vestido_azul.jpg 2400x1500 | nodos=3
+
+■ Panel_Info_vestido_dorado  [MESH]  colección: Paneles_Info_XR
+    oculto: render=True viewport=True
+    pos=(2.4, 15.764, 1.55) rot=(0.0, 0.0, 1.013) escala=(1.0, 1.0, 1.0)
+    malla: Panel_Info_vestido_dorado (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Panel_vestido_dorado | imágenes=Panel_vestido_dorado.jpg 2400x1500 | nodos=3
+
+■ Panel_Serpiente  [MESH]  colección: Fondo_PopolVuh
+    pos=(-2.525, 17.2, 1.85) rot=(0.0, 0.0, 3.142) escala=(1.075, 0.15, 1.85)  <-- escala SIN aplicar
+    malla: Cube.005 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Pantalla_PopolVuh  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Pantalla_PopolVuh (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Pantalla | imágenes=pantalla.png 1000x780 | nodos=3
+
+■ Pared_Fondo_Lisa  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Cube.108 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Pared_Glifos  [MESH]  colección: Fondo_PopolVuh
+    pos=(3.34, 16.515, 1.85) rot=(0.0, 0.0, 2.583) escala=(1.35, 0.15, 1.85)  <-- escala SIN aplicar
+    malla: Cube.013 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Piso  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.414, 1.0)  <-- escala SIN aplicar
+    malla: Piso (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): Duela | procedurales=ShaderNodeTexCoord, ShaderNodeTexBrick | nodos=4
+
+■ Pixide  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.891, 0.075, 1.007) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Pixide (usuarios=1) | caras=480 tris=744 | tras modificadores: caras=480 tris=744
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Plata | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_PlataOscura | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Plato_Atril  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.003, 0.105, 1.037) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Plato_Atril (usuarios=1) | caras=252 tris=408 | tras modificadores: caras=252 tris=408
+    mapas UV: ['UV (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_PlataOscura | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_Acrilico | TRANSPARENTE/VIDRIO | nodos=2
+
+■ Plato_Tripode_Grande  [MESH]  colección: Piezas
+    padre: V_Izq_1
+    pos=(0.0, -0.01, 1.08) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Plato_Tripode_Grande (usuarios=1) | caras=20000 tris=20000 | tras modificadores: caras=20000 tris=20000
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Porta_Lampara  [MESH]  colección: Piezas
+    padre: V_Der_3
+    pos=(-0.33, -0.075, 1.626) rot=(0.0, 0.0, -0.175) escala=(1.0, 1.0, 1.0)
+    malla: Porta_Lampara (usuarios=1) | caras=700 tris=1360 | tras modificadores: caras=700 tris=1360
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): P_Hierro | procedurales=ShaderNodeTexNoise | nodos=6
+
+■ Poster_PopolVuh  [MESH]  colección: Lado_Derecho
+    pos=(3.0, 12.15, 1.55) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Poster_PopolVuh (usuarios=1) | caras=1 tris=2 | tras modificadores: caras=1 tris=2
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MAT_Poster_PopolVuh | imágenes=Poster_PopolVuh.jpg 2200x2380 | nodos=3
+
+■ Proyector  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(0.375, 14.55, 3.8) rot=(0.0, 0.0, 0.0) escala=(0.25, 0.2, 0.1)  <-- escala SIN aplicar
+    malla: Cube.011 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ Riel_-2.2  [MESH]  colección: Sala
+    pos=(-2.2, 6.0, 4.8) rot=(0.0, 0.0, 0.0) escala=(0.06, 8.0, 0.04)  <-- escala SIN aplicar
+    malla: Cube.080 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Riel_2.4  [MESH]  colección: Sala
+    pos=(2.4, 6.0, 4.8) rot=(0.0, 0.0, 0.0) escala=(0.06, 8.0, 0.04)  <-- escala SIN aplicar
+    malla: Cube.089 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ Solideo  [MESH]  colección: Piezas
+    padre: V_Der_4.001
+    pos=(0.387, 0.045, 1.008) rot=(0.0, 0.0, -0.087) escala=(1.0, 1.0, 1.0)
+    malla: Solideo (usuarios=1) | caras=1210 tris=1980 | tras modificadores: caras=1210 tris=1980
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_TelaRosa | nodos=2
+    material[1] (DATA): P_FlecoRosa | nodos=2
+
+■ Soporte_Cabeza  [MESH]  colección: Piezas
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 1.6) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Soporte_Cabeza (usuarios=1) | caras=44 tris=152 | tras modificadores: caras=44 tris=152
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): P_SoporteMetal | nodos=2
+
+■ Techo  [MESH]  colección: Sala
+    oculto: render=False viewport=True
+    pos=(0.0, 9.5, 5.25) rot=(0.0, 0.0, 0.0) escala=(8.0, 12.5, 0.05)  <-- escala SIN aplicar
+    malla: Cube (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Techo | nodos=2
+
+■ Techo_Faldon  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Techo_Faldon (usuarios=1) | caras=120 tris=240 | tras modificadores: caras=120 tris=240
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): Techo_Negro | nodos=2
+
+■ Techo_Sala  [MESH]  colección: Sala
+    pos=(0.0, 0.0, 0.0) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Techo_Sala (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): Techo_Negro | nodos=2
+
+■ Tubo_Proyector  [MESH]  colección: Quitado_Nicho_Pantalla
+    pos=(0.375, 14.55, 4.55) rot=(0.0, 0.0, 0.0) escala=(0.025, 0.025, 0.75)  <-- escala SIN aplicar
+    malla: Cube.012 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): MuroNegro | nodos=2
+
+■ V_Der_1_Atras.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(2.979, 3.044, 1.64) rot=(0.0, 0.0, -1.571) escala=(0.45, 0.02, 0.9)  <-- escala SIN aplicar
+    malla: Cube.109 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.005 | nodos=2
+
+■ V_Der_1_Atras.002  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(2.979, 3.044, 1.64) rot=(0.0, 0.0, -1.571) escala=(1.2, 0.02, 0.9)  <-- escala SIN aplicar
+    malla: Cube.114 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.010 | nodos=2
+
+■ V_Der_1_Pedestal  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(0.0, 0.0, 0.475) rot=(0.0, 0.0, 0.0) escala=(0.45, 0.45, 0.275)  <-- escala SIN aplicar
+    malla: Cube.038 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_1_Pedestal.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(2.612, 3.041, 3.183) rot=(0.0, 0.0, -1.571) escala=(0.45, 0.45, 0.65)  <-- escala SIN aplicar
+    malla: Cube.110 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.006 | nodos=2
+
+■ V_Der_1_Pedestal.002  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(2.695, 3.041, 3.146) rot=(0.0, 0.0, -1.571) escala=(1.2, 0.3, 0.65)  <-- escala SIN aplicar
+    malla: Cube.113 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.009 | nodos=2
+
+■ V_Der_1_Pedestal.003  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(0.0, 0.018, 0.475) rot=(0.0, 0.0, 0.0) escala=(1.2, 0.4, 0.275)  <-- escala SIN aplicar
+    malla: Cube.120 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.012 | nodos=2
+
+■ V_Der_1_VF  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(0.003, -0.427, 1.656) rot=(0.0, 0.0, 0.0) escala=(0.45, 0.005, 0.9)  <-- escala SIN aplicar
+    malla: Cube.039 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VF.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(0.004, -0.192, 1.656) rot=(0.0, 0.0, 0.0) escala=(1.2, 0.005, 0.87)  <-- escala SIN aplicar
+    malla: Cube.119 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.002 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VL  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(-0.441, -0.018, 1.647) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.4, 0.9)  <-- escala SIN aplicar
+    malla: Cube.040 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VL.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(-1.19, 0.11, 1.647) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.3, 0.87)  <-- escala SIN aplicar
+    malla: Cube.118 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.002 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VR  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(0.443, -0.013, 1.643) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.4, 0.9)  <-- escala SIN aplicar
+    malla: Cube.041 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VR.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(1.194, 0.115, 1.643) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.3, 0.87)  <-- escala SIN aplicar
+    malla: Cube.117 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.002 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VT  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(-0.007, 0.026, 2.555) rot=(0.0, 0.0, 0.0) escala=(0.45, 0.45, 0.005)  <-- escala SIN aplicar
+    malla: Cube.042 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_1_VT.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(0.002, 0.102, 2.555) rot=(0.0, 0.0, 0.0) escala=(1.2, 0.3, 0.005)  <-- escala SIN aplicar
+    malla: Cube.116 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.002 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_Base  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.043 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_2_Base.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.105 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.001 | nodos=2
+
+■ V_Der_2_Base.002  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(2.637, 0.062, 1.331) rot=(0.0, 0.0, -1.571) escala=(0.12, 0.12, 0.14)  <-- escala SIN aplicar
+    malla: Cube.106 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.002 | nodos=2
+
+■ V_Der_2_Base.003  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(2.567, 3.047, 0.867) rot=(0.0, 0.0, -1.571) escala=(0.4, 0.4, 0.12)  <-- escala SIN aplicar
+    malla: Cube.107 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.003 | nodos=2
+
+■ V_Der_2_Base.004  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(2.606, 3.043, 0.069) rot=(0.0, 0.0, -1.571) escala=(0.45, 0.4, 0.12)  <-- escala SIN aplicar
+    malla: Cube.111 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.007 | nodos=2
+
+■ V_Der_2_Base.005  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(2.606, 3.043, 0.069) rot=(0.0, 0.0, -1.571) escala=(1.2, 0.4, 0.12)  <-- escala SIN aplicar
+    malla: Cube.112 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.008 | nodos=2
+
+■ V_Der_2_Base.006  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(2.657, 3.048, 0.849) rot=(0.0, 0.0, -1.571) escala=(1.2, 0.3, 0.12)  <-- escala SIN aplicar
+    malla: Cube.115 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.011 | nodos=2
+
+■ V_Der_2_Cornisa  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.044 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_2_Cornisa.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.104 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.001 | nodos=2
+
+■ V_Der_2_Estante  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.050 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_Fondo  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.045 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_Fondo.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.103 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.001 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_Luz  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.55, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.046 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Der_2_Luz.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.55, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.102 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.001 | nodos=2
+
+■ V_Der_2_Luz.002  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4.001
+    pos=(2.676, 9.287, 2.488) rot=(0.0, 0.0, -1.571) escala=(1.1, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.121 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.002 | nodos=2
+
+■ V_Der_2_Luz.003  [MESH]  colección: Lado_Derecho
+    padre: V_Der_1
+    pos=(2.556, 2.266, 2.522) rot=(0.0, 0.0, -1.571) escala=(0.36, 0.36, 0.01)  <-- escala SIN aplicar
+    malla: Cube.122 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.003 | nodos=2
+
+■ V_Der_2_VF  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.047 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_VF.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.6, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.101 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.001 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_VL  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(-0.6, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.048 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_VL.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(-0.6, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.100 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.001 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_VR  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2
+    pos=(0.6, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.049 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_2_VR.001  [MESH]  colección: Lado_Derecho
+    padre: V_Der_2.002
+    pos=(0.6, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.099 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.001 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_3_Base  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.5, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.051 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_3_Cornisa  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.5, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.052 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_3_Estante  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.5, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.058 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_3_Fondo  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.5, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.053 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_3_Luz  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.45, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.054 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Der_3_VF  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.5, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.055 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_3_VL  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(-0.5, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.056 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_3_VR  [MESH]  colección: Lado_Derecho
+    padre: V_Der_3
+    pos=(0.5, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.057 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_4_Pedestal  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4
+    oculto: render=True viewport=True
+    pos=(0.0, 0.0, 0.475) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.35, 0.475)  <-- escala SIN aplicar
+    malla: Cube.059 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Der_4_VF  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4
+    oculto: render=True viewport=True
+    pos=(0.0, -0.35, 1.525) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.005, 0.575)  <-- escala SIN aplicar
+    malla: Cube.060 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_4_VL  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4
+    oculto: render=True viewport=True
+    pos=(-0.4, 0.0, 1.525) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.35, 0.575)  <-- escala SIN aplicar
+    malla: Cube.061 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_4_VR  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4
+    oculto: render=True viewport=True
+    pos=(0.4, 0.0, 1.525) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.35, 0.575)  <-- escala SIN aplicar
+    malla: Cube.062 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Der_4_VT  [MESH]  colección: Lado_Derecho
+    padre: V_Der_4
+    oculto: render=True viewport=True
+    pos=(0.0, 0.0, 2.1) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.35, 0.005)  <-- escala SIN aplicar
+    malla: Cube.063 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_1_Base  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 0.89) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.064 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Glifos_1_Cornisa  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 2.25) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.065 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Glifos_1_Estante  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.071 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_1_Fondo  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.005, 0.56)  <-- escala SIN aplicar
+    malla: Cube.066 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_1_Luz  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, 0.0, 2.14) rot=(0.0, 0.0, 0.0) escala=(0.375, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.067 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Glifos_1_VF  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.005, 0.56)  <-- escala SIN aplicar
+    malla: Cube.068 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_1_VL  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(-0.425, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.56)  <-- escala SIN aplicar
+    malla: Cube.069 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_1_VR  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_1
+    pos=(0.425, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.56)  <-- escala SIN aplicar
+    malla: Cube.070 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_2_Base  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, 0.0, 0.89) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.072 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Glifos_2_Cornisa  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, 0.0, 2.25) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.073 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Glifos_2_Estante  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.079 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_2_Fondo  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.005, 0.56)  <-- escala SIN aplicar
+    malla: Cube.074 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_2_Luz  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, 0.0, 2.14) rot=(0.0, 0.0, 0.0) escala=(0.35, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.075 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Glifos_2_VF  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.4, 0.005, 0.56)  <-- escala SIN aplicar
+    malla: Cube.076 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_2_VL  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(-0.4, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.56)  <-- escala SIN aplicar
+    malla: Cube.077 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Glifos_2_VR  [MESH]  colección: Fondo_PopolVuh
+    padre: V_Glifos_2
+    pos=(0.4, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.56)  <-- escala SIN aplicar
+    malla: Cube.078 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Base  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.014 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_1_Base.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.139 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.013 | nodos=2
+
+■ V_Izq_1_Base.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.147 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.014 | nodos=2
+
+■ V_Izq_1_Cornisa  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.015 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_1_Cornisa.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.138 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.013 | nodos=2
+
+■ V_Izq_1_Cornisa.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.146 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.014 | nodos=2
+
+■ V_Izq_1_Estante  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.021 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Estante.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.132 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.004 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Estante.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.140 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.005 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Fondo  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.016 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Fondo.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.137 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.004 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Fondo.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.145 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.005 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_Luz  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.017 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Izq_1_Luz.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.136 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.005 | nodos=2
+
+■ V_Izq_1_Luz.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.144 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.006 | nodos=2
+
+■ V_Izq_1_VF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.018 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VF.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.135 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.004 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VF.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.575, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.143 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.005 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VL  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(-0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.019 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VL.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(-0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.134 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.004 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VL.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(-0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.142 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.005 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VR  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1
+    pos=(0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.020 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VR.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.001
+    pos=(0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.133 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.004 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_1_VR.002  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_1.002
+    pos=(0.575, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.141 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.005 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_Base  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.022 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_2_Base.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.131 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.004 | nodos=2
+
+■ V_Izq_2_Cornisa  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.023 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_2_Cornisa.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.130 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco.004 | nodos=2
+
+■ V_Izq_2_Estante  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.029 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_Estante.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.124 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.003 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_Fondo  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.024 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_Fondo.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.129 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.003 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_Luz  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.025 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Izq_2_Luz.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.128 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina.004 | nodos=2
+
+■ V_Izq_2_VF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.026 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_VF.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.525, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.127 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.003 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_VL  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(-0.525, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.027 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_VL.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(-0.525, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.126 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.003 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_VR  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2
+    pos=(0.525, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.028 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_2_VR.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_2.001
+    pos=(0.525, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.125 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio.003 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_3_Base  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, 0.0, 0.94) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.25, 0.14)  <-- escala SIN aplicar
+    malla: Cube.030 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_3_Cornisa  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, 0.0, 2.2) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.25, 0.1)  <-- escala SIN aplicar
+    malla: Cube.031 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Blanco | nodos=2
+
+■ V_Izq_3_Estante  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.25, 0.005)  <-- escala SIN aplicar
+    malla: Cube.037 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_3_Fondo  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, 0.24, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.032 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_3_Luz  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, 0.0, 2.09) rot=(0.0, 0.0, 0.0) escala=(0.425, 0.2, 0.01)  <-- escala SIN aplicar
+    malla: Cube.033 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Izq_3_VF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.0, -0.25, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.475, 0.005, 0.51)  <-- escala SIN aplicar
+    malla: Cube.034 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_3_VL  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(-0.475, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.035 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_3_VR  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_3
+    oculto: render=False viewport=True
+    pos=(0.475, 0.0, 1.59) rot=(0.0, 0.0, 0.0) escala=(0.005, 0.25, 0.51)  <-- escala SIN aplicar
+    malla: Cube.036 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['UVMap (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_Leon_Luz  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.246, -0.069, -0.013) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.6, 1.0)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_Luz (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): LuzVitrina | nodos=2
+
+■ V_Izq_Leon_Marco_DF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.123, -0.307, -0.524) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_Marco_DF (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_MarcoNegro | nodos=2
+
+■ V_Izq_Leon_Marco_IF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.112, -0.308, -0.526) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_Marco_IF (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_MarcoNegro | nodos=2
+
+■ V_Izq_Leon_Marco_InfF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.107, -0.305, -0.366) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: V_Izq_Leon_Marco_InfF (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_MarcoNegro | nodos=2
+
+■ V_Izq_Leon_Marco_SupF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.116, -0.319, -0.02) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: V_Izq_Leon_Marco_SupF (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_MarcoNegro | nodos=2
+
+■ V_Izq_Leon_Mueble  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.27, -0.061, 0.057) rot=(0.0, -0.0, 0.552) escala=(0.998, 1.7, 0.5)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_Mueble (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: ['Float2 (activo render)']
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Nogal | imágenes=nogal.png 2048x512 | nodos=3
+
+■ V_Izq_Leon_Peana_Cofre  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.388, 0.197, -0.361) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: V_Izq_Leon_Peana_Cofre (usuarios=1) | caras=54 tris=108 | tras modificadores: caras=54 tris=108
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Peana | nodos=2
+
+■ V_Izq_Leon_Peana_Leon  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.388, 0.197, -0.359) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: V_Izq_Leon_Peana_Leon (usuarios=1) | caras=54 tris=108 | tras modificadores: caras=54 tris=108
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Peana | nodos=2
+
+■ V_Izq_Leon_Techo  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.269, -0.05, -0.526) rot=(0.0, -0.0, 0.552) escala=(0.998, 1.7, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_Techo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_FondoGris | nodos=2
+
+■ V_Izq_Leon_VF  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.107, -0.309, -0.523) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_VF (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_Leon_VR  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.273, -0.048, -0.529) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.7, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_VR (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Vidrio | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_Leon_VR.001  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-1.576, -0.277, -0.53) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.7, 1.192)  <-- escala SIN aplicar
+    malla: V_Izq_Leon_VR.001 (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Vidrio.001 | TRANSPARENTE/VIDRIO | nodos=2
+
+■ V_Izq_Leon_Zocalo  [MESH]  colección: Lado_Izquierdo
+    padre: V_Izq_Leon.001
+    pos=(-3.279, -0.021, 0.0) rot=(0.0, -0.0, 0.552) escala=(1.0, 1.0, 1.0)
+    malla: V_Izq_Leon_Zocalo (usuarios=1) | caras=6 tris=12 | tras modificadores: caras=6 tris=12
+    mapas UV: NINGUNO
+    modificadores: ninguno
+    material[0] (DATA): V_Leon_Zocalo | nodos=2
+
+■ Vasija_Estribo  [MESH]  colección: Piezas
+    padre: V_Der_2.002
+    pos=(-0.008, -0.039, 1.569) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Vasija_Estribo (usuarios=1) | caras=7024 tris=8140 | tras modificadores: caras=7024 tris=8140
+    mapas UV: ['UV (activo render)', 'UVMap']
+    modificadores: ninguno
+    material[0] (DATA): P_CeramicaNegra | procedurales=ShaderNodeTexNoise | nodos=6
+    material[1] (DATA): P_CaraVasija | imágenes=vasija_cara.png 370x260 | nodos=3
+
+■ Vaso_Cintura  [MESH]  colección: Piezas
+    padre: V_Izq_2.001
+    pos=(0.0, -0.01, 1.08) rot=(0.0, 0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Vaso_Cintura (usuarios=1) | caras=23998 tris=23998 | tras modificadores: caras=23998 tris=23998
+    mapas UV: NINGUNO
+    colores de vértice: ['Color']
+    modificadores: ninguno
+    material[0] (DATA): P_Ceramica | nodos=3
+
+■ Vestido_Crema  [MESH]  colección: Piezas
+    padre: V_Glifos_2
+    pos=(0.15, 0.02, 1.6) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Vestido_Crema (usuarios=1) | caras=1153 tris=2374 | tras modificadores: caras=2378 tris=4892
+    mapas UV: ['Float2 (activo render)']
+    modificador: Grosor (SOLIDIFY) render=True
+    material[0] (DATA): P_Vestido_Crema | imágenes=vestido_crema.png 2048x512 | nodos=3
+
+■ Vestido_Morado  [MESH]  colección: Piezas
+    padre: V_Glifos_2
+    pos=(-0.13, 0.0, 1.6) rot=(0.0, -0.0, 0.0) escala=(1.0, 1.0, 1.0)
+    malla: Vestido_Morado (usuarios=1) | caras=1153 tris=2374 | tras modificadores: caras=2378 tris=4892
+    mapas UV: ['Float2 (activo render)']
+    modificador: Grosor (SOLIDIFY) render=True
+    material[0] (DATA): P_Vestido_Morado | imágenes=vestido_morado.png 2048x512 | nodos=3
+
+======================================================================
+RESUMEN
+Objetos por tipo: {'CAMERA': 2, 'EMPTY': 16, 'LIGHT': 6, 'MESH': 303}
+Triángulos totales (base): 399,450
+Triángulos totales (tras modificadores): 404,486
+Materiales: 166 | Imágenes: 97 | Mallas: 303 | Colecciones: 10
+
+Imágenes cargadas:
+  - azulejos.png: 1024x1024 | empaquetada=True | //..\..\..\texturas\azulejos.png
+  - azulejos.png.001: 1024x1024 | empaquetada=True | //..\..\..\texturas\azulejos.png
+  - azulejos.png.002: 1024x1024 | empaquetada=True | //..\..\..\texturas\azulejos.png
+  - cuadro.png: 700x1000 | empaquetada=True | /home\claude\tex_piezas\cuadro.png
+  - cuero.png: 1024x1024 | empaquetada=True | tex_leon\cuero.png
+  - damasco.png: 400x120 | empaquetada=True | /home\claude\tex_piezas\damasco.png
+  - Ficha_botella_hierro.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_botella_hierro.jpg
+  - Ficha_caliz.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_caliz.jpg
+  - Ficha_caliz_subirana.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_caliz_subirana.jpg
+  - Ficha_candelabros.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_candelabros.jpg
+  - Ficha_capitel.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_capitel.jpg
+  - Ficha_casco_minero.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_casco_minero.jpg
+  - Ficha_columna.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_columna.jpg
+  - Ficha_copon.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_copon.jpg
+  - Ficha_crisol.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_crisol.jpg
+  - Ficha_cristo.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_cristo.jpg
+  - Ficha_cristo_negro.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_cristo_negro.jpg
+  - Ficha_escudilla_danta.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_escudilla_danta.jpg
+  - Ficha_escudilla_naranjos.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_escudilla_naranjos.jpg
+  - Ficha_escultura.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_escultura.jpg
+  - Ficha_figurilla.jpg: 1024x1024 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_figurilla.jpg
+  - Ficha_frontal.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_frontal.jpg
+  - Ficha_incensario.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_incensario.jpg
+  - Ficha_lampara_minero.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_lampara_minero.jpg
+  - Ficha_libro_canon.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_libro_canon.jpg
+  - Ficha_libro_missale.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_libro_missale.jpg
+  - Ficha_libro_pontificale.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_libro_pontificale.jpg
+  - Ficha_mitra_solideo.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_mitra_solideo.jpg
+  - Ficha_naveta.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_naveta.jpg
+  - Ficha_pixide.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_pixide.jpg
+  - Ficha_plato_danta.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_plato_danta.jpg
+  - Ficha_plato_naco.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_plato_naco.jpg
+  - Ficha_porta_lampara.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_porta_lampara.jpg
+  - Ficha_vasija_cuyamel.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_vasija_cuyamel.jpg
+  - Ficha_vasija_palanda.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_vasija_palanda.jpg
+  - Ficha_vasija_tripode.jpg: 1024x1024 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_vasija_tripode.jpg
+  - Ficha_vestido_azul.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_vestido_azul.jpg
+  - Ficha_vestido_dorado.jpg: 1200x900 | empaquetada=True | /home\claude\work\tex_jpg\Ficha_vestido_dorado.jpg
+  - fondo.png: 1600x1200 | empaquetada=True | //..\..\..\fotos\fondo.png
+  - glifos_dintel.png: 900x270 | empaquetada=True | //..\..\..\texturas\glifos_dintel.png
+  - glifos_pared.png: 1000x1500 | empaquetada=True | //..\..\..\texturas\glifos_pared.png
+  - infula_der.png: 160x480 | empaquetada=True | /home\claude\tex_piezas\infula_der.png
+  - infula_izq.png: 160x480 | empaquetada=True | /home\claude\tex_piezas\infula_izq.png
+  - libro_canon.png: 768x1056 | empaquetada=True | tex_libros\libro_canon.png
+  - libro_missale.png: 768x1056 | empaquetada=True | tex_libros\libro_missale.png
+  - libro_pontificale.png: 768x1056 | empaquetada=True | tex_libros\libro_pontificale.png
+  - lomo_canon.png: 256x1056 | empaquetada=True | tex_libros\lomo_canon.png
+  - lomo_missale.png: 256x1056 | empaquetada=True | tex_libros\lomo_missale.png
+  - lomo_pontificale.png: 256x1056 | empaquetada=True | tex_libros\lomo_pontificale.png
+  - madera_columna.png: 256x1400 | empaquetada=True | /home\claude\tex_piezas\madera_columna.png
+  - mantel_frente.png: 900x180 | empaquetada=True | /home\claude\tex_piezas\mantel_frente.png
+  - mitra.png: 500x700 | empaquetada=True | /home\claude\tex_piezas\mitra.png
+  - mural_fondo.png: 2190x1476 | empaquetada=True | mural_fondo.png
+  - nogal.png: 2048x512 | empaquetada=True | tex_leon\nogal.png
+  - paginas.png: 512x128 | empaquetada=True | tex_libros\paginas.png
+  - Panel_botella_hierro.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_botella_hierro.jpg
+  - Panel_caliz.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_caliz.jpg
+  - Panel_caliz_subirana.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_caliz_subirana.jpg
+  - Panel_candelabros.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_candelabros.jpg
+  - Panel_capitel.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_capitel.jpg
+  - Panel_casco_minero.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_casco_minero.jpg
+  - Panel_columna.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_columna.jpg
+  - Panel_copon.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_copon.jpg
+  - Panel_crisol.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_crisol.jpg
+  - Panel_cristo.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_cristo.jpg
+  - Panel_cristo_negro.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_cristo_negro.jpg
+  - Panel_escudilla_danta.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_escudilla_danta.jpg
+  - Panel_escudilla_naranjos.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_escudilla_naranjos.jpg
+  - Panel_escultura.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_escultura.jpg
+  - Panel_figurilla.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_figurilla.jpg
+  - Panel_frontal.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_frontal.jpg
+  - Panel_incensario.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_incensario.jpg
+  - Panel_lampara_minero.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_lampara_minero.jpg
+  - Panel_libro_canon.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_libro_canon.jpg
+  - Panel_libro_missale.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_libro_missale.jpg
+  - Panel_libro_pontificale.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_libro_pontificale.jpg
+  - Panel_mitra_solideo.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_mitra_solideo.jpg
+  - Panel_naveta.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_naveta.jpg
+  - Panel_pixide.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_pixide.jpg
+  - Panel_plato_danta.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_plato_danta.jpg
+  - Panel_plato_naco.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_plato_naco.jpg
+  - Panel_porta_lampara.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_porta_lampara.jpg
+  - Panel_vasija_cuyamel.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_vasija_cuyamel.jpg
+  - Panel_vasija_palanda.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_vasija_palanda.jpg
+  - Panel_vasija_tripode.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_vasija_tripode.jpg
+  - Panel_vestido_azul.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_vestido_azul.jpg
+  - Panel_vestido_dorado.jpg: 2400x1500 | empaquetada=True | /home\claude\work\tex_jpg\Panel_vestido_dorado.jpg
+  - pantalla.png: 1000x780 | empaquetada=True | //..\..\..\texturas\pantalla.png
+  - pasillo.png: 1200x1600 | empaquetada=True | //..\..\..\fotos\pasillo.png
+  - Poster_PopolVuh.jpg: 2200x2380 | empaquetada=True | /home\claude\work\poster\Poster_PopolVuh.jpg
+  - remate_columna.png: 256x400 | empaquetada=True | /home\claude\tex_piezas\remate_columna.png
+  - Render Result: 0x0 | empaquetada=False | (generada/interna)
+  - serpiente.png: 560x1050 | empaquetada=True | //..\..\..\texturas\serpiente.png
+  - vasija_cara.png: 370x260 | empaquetada=True | /home\claude\tex_piezas\vasija_cara.png
+  - vestido_crema.png: 2048x512 | empaquetada=True | tex_libros\vestido_crema.png
+  - vestido_morado.png: 2048x512 | empaquetada=True | tex_libros\vestido_morado.png
+  - Viewer Node: 256x256 | empaquetada=False | (generada/interna)
+
+Mundo (fondo):
+  World: nodos=['ShaderNodeOutputWorld', 'ShaderNodeBackground']
+
+Colecciones:
+  Scene Collection (1 objetos)
+    Sala (31 objetos)
+    Lado_Izquierdo (76 objetos)
+    Lado_Derecho (57 objetos)
+    Fondo_PopolVuh (24 objetos)
+    Luces_Camaras (7 objetos)
+    Piezas (56 objetos)
+    Quitado_Nicho_Pantalla (7 objetos)
+    Fichas_Informacion (0 objetos)
+      Fichas_Pared (36 objetos)
+      Paneles_Info_XR (32 objetos)

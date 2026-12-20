@@ -1,0 +1,91 @@
+/* Colores y letra generales: se pueden cambiar aquí */
+:root {
+  --fondo-panel: rgba(18, 14, 10, 0.88);
+  --texto: #f3ead6;
+  --texto-suave: #c9b993;
+  --acento: #d8a64a;
+  --letra: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; color: var(--texto); font-family: var(--letra); }
+[hidden] { display: none !important; }
+
+#sala { display: block; width: 100vw; height: 100vh; touch-action: none; }
+
+/* Título y ayuda */
+#encabezado { position: fixed; top: 16px; left: 20px; pointer-events: none; text-shadow: 0 1px 4px #000; }
+#encabezado h1 { margin: 0; font-size: 1.4rem; font-weight: 600; letter-spacing: 0.02em; }
+#encabezado p { margin: 2px 0 0; font-size: 0.85rem; color: var(--texto-suave); }
+#ayuda {
+  position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); margin: 0;
+  padding: 8px 14px; border-radius: 8px; background: var(--fondo-panel);
+  font-size: 0.85rem; color: var(--texto-suave); text-align: center; pointer-events: none; max-width: 90vw;
+}
+.solo-tactil { display: none; }
+body.tactil .solo-tactil { display: inline; }
+body.tactil .solo-mouse { display: none; }
+body.tactil #ayuda { bottom: auto; top: 70px; font-size: 0.78rem; }
+
+/* Nombre de la pieza al pasar el mouse */
+#etiqueta {
+  position: fixed; transform: translate(14px, 14px); padding: 4px 10px; border-radius: 6px;
+  background: var(--fondo-panel); font-size: 0.9rem; pointer-events: none; white-space: nowrap;
+}
+
+/* Control táctil para caminar */
+#palanca {
+  display: none; position: fixed; left: 24px; bottom: 70px; width: 120px; height: 120px;
+  border-radius: 50%; background: rgba(255, 255, 255, 0.12); border: 2px solid rgba(255, 255, 255, 0.3);
+  touch-action: none;
+}
+#palanca div {
+  position: absolute; left: 35px; top: 35px; width: 50px; height: 50px; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55); pointer-events: none;
+}
+body.tactil #palanca { display: block; }
+
+/* Pantalla de carga */
+#carga {
+  position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 14px; background: #0d0a07;
+}
+#carga-texto { margin: 0; color: var(--texto-suave); }
+.carga-fondo { width: min(320px, 70vw); height: 6px; border-radius: 3px; background: #2c241a; overflow: hidden; }
+#carga-barra { width: 0; height: 100%; background: var(--acento); transition: width 0.2s; }
+
+/* Visor aparte */
+#detalle {
+  position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, 0.7); padding: 3vh 3vw;
+}
+.detalle-caja {
+  display: flex; width: 100%; max-width: 1300px; height: 100%; max-height: 820px;
+  border-radius: 12px; overflow: hidden; background: #15110c;
+}
+.detalle-visor { position: relative; flex: 1 1 62%; min-width: 0; background: radial-gradient(circle at 50% 40%, #3a3127, #120e0a 75%); }
+#detalle-lienzo { display: block; width: 100%; height: 100%; touch-action: none; }
+#detalle-cargando { position: absolute; inset: 0; margin: auto; height: 1.5em; text-align: center; color: var(--texto-suave); }
+.detalle-pista { position: absolute; bottom: 10px; width: 100%; margin: 0; text-align: center; font-size: 0.8rem; color: var(--texto-suave); pointer-events: none; }
+.ficha { flex: 0 0 38%; max-width: 460px; padding: 18px 26px 26px; overflow-y: auto; background: var(--fondo-panel); }
+.ficha-barra { display: flex; justify-content: space-between; align-items: center; }
+.ficha button {
+  font: inherit; color: var(--texto); background: transparent; border: 1px solid #5a4a35;
+  border-radius: 6px; padding: 4px 10px; cursor: pointer;
+}
+.ficha button:hover { border-color: var(--acento); }
+.ficha button.activo { background: var(--acento); border-color: var(--acento); color: #1a130a; }
+#detalle-cerrar { font-size: 1.1rem; border: none; }
+#ficha-titulo { margin: 18px 0 12px; font-size: 1.6rem; line-height: 1.2; color: var(--acento); }
+#ficha-datos { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0 0 16px; font-size: 0.92rem; }
+#ficha-datos dt { color: var(--texto-suave); }
+#ficha-datos dd { margin: 0; }
+#ficha-descripcion { margin: 0; line-height: 1.55; }
+
+/* Celulares: el visor arriba y la ficha abajo */
+@media (max-width: 760px), (orientation: portrait) and (max-width: 1000px) {
+  #detalle { padding: 0; }
+  .detalle-caja { flex-direction: column; max-height: none; border-radius: 0; }
+  .detalle-visor { flex: 1 1 55%; }
+  .ficha { flex: 1 1 45%; max-width: none; }
+}

@@ -1,0 +1,30 @@
+00:04.343  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+GPU: OPTIX -> NVIDIA GeForce RTX 5070 Ti Laptop GPU
+Ocultos del render durante el horneado: 109 objetos (vidrio + excluidos)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[pieza_cuadro_crucifixion__Cuadro_Crucifixion] 4096px 28 s: color, rugosidad, metalico (un solo valor)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[pieza_mitra_solideo__Infula_Der] 1024px 6 s: color, rugosidad (un solo valor), metalico (un solo valor)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[pieza_mitra_solideo__Infula_Izq] 1024px 6 s: color, rugosidad (un solo valor), metalico (un solo valor)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[pieza_mitra_solideo__Mitra] 4096px 28 s: color, rugosidad, metalico (un solo valor)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[pieza_vasija_estribo__Vasija_Estribo] 4096px 42 s: color, rugosidad, metalico (un solo valor), normal
+Resumen de piezas: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\horneado\piezas\resumen.json
+Tiempo total: 109 s
+Reporte: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\horneado.txt
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

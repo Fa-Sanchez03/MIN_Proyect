@@ -1,0 +1,4 @@
+Píxeles del atlas en pantalla: 87.7%
+Diferencia media en esos píxeles: 0.0371 (0–1)  |  percentil 95: 0.0824
+Brillo medio original: 0.2540  horneado: 0.2742  (razón 1.080)
+Imagen: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\comparar_sala_Camara_Fondo.png

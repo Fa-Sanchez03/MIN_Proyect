@@ -1,0 +1,25 @@
+# Archivos de Blender (muy grandes; se respaldan aparte, no en git)
+*.blend
+*.blend1
+*.blend2
+*.blend@
+
+# Texturas horneadas (se regeneran con los scripts)
+horneado/
+
+# Exportaciones crudas sin comprimir (GLB grandes, se regeneran).
+# Los GLB finales comprimidos (Draco + KTX2) van en web/ y SÍ se suben,
+# porque GitHub Pages los necesita para mostrar la sala.
+exportar/
+*.blend.glb
+
+# Configuración e instrucciones de Claude (se quedan solo en la computadora)
+.claude/
+CLAUDE.md
+
+# Temporales
+reportes/investigacion/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

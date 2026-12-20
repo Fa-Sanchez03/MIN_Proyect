@@ -1,0 +1,92 @@
+== Sala ==
+sala.glb: 35.4 MB, 9 mallas, 9 materiales (7 sin luz), 7 imágenes, 140 objetos de sala + 65 de vidrio
+== Piezas ==
+  botella_hierro_1             baja:   0.63 MB, 1 materiales, 2 imágenes, tangentes
+  botella_hierro_1             alta:   8.23 MB, 1 materiales, 2 imágenes, tangentes
+  botella_hierro_2             baja:   0.63 MB, 1 materiales, 2 imágenes, tangentes
+  botella_hierro_2             alta:   8.23 MB, 1 materiales, 2 imágenes, tangentes
+  caliz_plata                  baja:   0.71 MB, 1 materiales, 2 imágenes, tangentes
+  caliz_plata                  alta:   9.08 MB, 1 materiales, 2 imágenes, tangentes
+  caliz_oro                    baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
+  caliz_oro                    alta:   8.02 MB, 1 materiales, 3 imágenes, tangentes
+  candelero_1                  baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
+  candelero_1                  alta:   7.12 MB, 1 materiales, 3 imágenes, tangentes
+  candelero_2                  baja:   0.69 MB, 1 materiales, 3 imágenes, tangentes
+  candelero_2                  alta:   7.12 MB, 1 materiales, 3 imágenes, tangentes
+  capitel_arriba               baja:   0.98 MB, 1 materiales, 2 imágenes
+  capitel_arriba               alta:   2.74 MB, 1 materiales, 2 imágenes
+  capitel_abajo                baja:   1.10 MB, 1 materiales, 3 imágenes, tangentes
+  capitel_abajo                alta:   4.52 MB, 1 materiales, 3 imágenes, tangentes
+  casco_minero_1               baja:   0.55 MB, 1 materiales, 2 imágenes, tangentes
+  casco_minero_1               alta:   6.72 MB, 1 materiales, 2 imágenes, tangentes
+  casco_minero_2               baja:   0.54 MB, 1 materiales, 2 imágenes, tangentes
+  casco_minero_2               alta:   6.55 MB, 1 materiales, 2 imágenes, tangentes
+  columna_1                    baja:   0.75 MB, 1 materiales, 1 imágenes
+  columna_1                    alta:   3.74 MB, 1 materiales, 1 imágenes
+  columna_2                    baja:   0.76 MB, 1 materiales, 1 imágenes
+  columna_2                    alta:   3.71 MB, 1 materiales, 1 imágenes
+  copon                        baja:   0.83 MB, 1 materiales, 3 imágenes, tangentes
+  copon                        alta:   8.92 MB, 1 materiales, 3 imágenes, tangentes
+  crisol                       baja:   0.31 MB, 1 materiales, 2 imágenes, tangentes
+  crisol                       alta:   3.20 MB, 1 materiales, 2 imágenes, tangentes
+  crucifijo                    baja:   0.22 MB, 1 materiales, 3 imágenes, tangentes
+  crucifijo                    alta:   2.51 MB, 1 materiales, 3 imágenes, tangentes
+  cuadro_crucifixion           baja:   0.10 MB, 1 materiales, 2 imágenes
+  cuadro_crucifixion           alta:   1.05 MB, 1 materiales, 2 imágenes
+  cuenco_tripode_zoomorfo      baja:   0.63 MB, 1 materiales, 1 imágenes
+  cuenco_tripode_zoomorfo      alta:   1.35 MB, 1 materiales, 1 imágenes
+  cuenco_efigie_policromo      baja:   0.92 MB, 1 materiales, 1 imágenes
+  cuenco_efigie_policromo      alta:   2.23 MB, 1 materiales, 1 imágenes
+  cabeza_piedra_felino         baja:   1.28 MB, 1 materiales, 1 imágenes
+  cabeza_piedra_felino         alta:   3.00 MB, 1 materiales, 1 imágenes
+  figurilla_turbante           baja:   0.87 MB, 1 materiales, 1 imágenes
+  figurilla_turbante           alta:   1.80 MB, 1 materiales, 1 imágenes
+  mantel_altar                 baja:   0.36 MB, 1 materiales, 3 imágenes, tangentes
+  mantel_altar                 alta:   4.55 MB, 1 materiales, 3 imágenes, tangentes
+  incensario_piedra_ave        baja:   1.38 MB, 1 materiales, 1 imágenes
+  incensario_piedra_ave        alta:   3.42 MB, 1 materiales, 1 imágenes
+  lampara_carburo              baja:   0.84 MB, 1 materiales, 3 imágenes, tangentes
+  lampara_carburo              alta:  10.71 MB, 1 materiales, 3 imágenes, tangentes
+  libro_canon_missae           baja:   0.23 MB, 1 materiales, 2 imágenes
+  libro_canon_missae           alta:   2.54 MB, 1 materiales, 2 imágenes
+  libro_missale_romanum        baja:   0.22 MB, 2 materiales, 3 imágenes
+  libro_missale_romanum        alta:   2.43 MB, 2 materiales, 3 imágenes
+  libro_pontificale_romanum    baja:   0.22 MB, 1 materiales, 2 imágenes
+  libro_pontificale_romanum    alta:   2.51 MB, 1 materiales, 2 imágenes
+  mitra_solideo                baja:   0.50 MB, 4 materiales, 4 imágenes
+  mitra_solideo                alta:   3.10 MB, 4 materiales, 4 imágenes
+  naveta                       baja:   0.25 MB, 1 materiales, 3 imágenes, tangentes
+  naveta                       alta:   2.74 MB, 1 materiales, 3 imágenes, tangentes
+  pixide                       baja:   0.67 MB, 1 materiales, 3 imágenes, tangentes
+  pixide                       alta:   8.28 MB, 1 materiales, 3 imágenes, tangentes
+  cuenco_oscuro_lazos          baja:   0.62 MB, 1 materiales, 1 imágenes
+  cuenco_oscuro_lazos          alta:   1.28 MB, 1 materiales, 1 imágenes
+  plato_tripode_grande         baja:   0.82 MB, 1 materiales, 1 imágenes
+  plato_tripode_grande         alta:   1.68 MB, 1 materiales, 1 imágenes
+  porta_lampara                baja:   0.12 MB, 1 materiales, 2 imágenes, tangentes
+  porta_lampara                alta:   0.59 MB, 1 materiales, 2 imágenes, tangentes
+  efigie_vasija                baja:   0.60 MB, 1 materiales, 1 imágenes
+  efigie_vasija                alta:   1.21 MB, 1 materiales, 1 imágenes
+  vasija_estribo               baja:   1.23 MB, 1 materiales, 3 imágenes, tangentes
+  vasija_estribo               alta:   8.73 MB, 1 materiales, 3 imágenes, tangentes
+  vaso_cintura                 baja:   1.16 MB, 1 materiales, 1 imágenes
+  vaso_cintura                 alta:   2.08 MB, 1 materiales, 1 imágenes
+  vestido_morado               baja:   0.24 MB, 1 materiales, 1 imágenes
+  vestido_morado               alta:   1.12 MB, 1 materiales, 1 imágenes
+  vestido_crema                baja:   0.23 MB, 1 materiales, 1 imágenes
+  vestido_crema                alta:   0.95 MB, 1 materiales, 1 imágenes
+  leon_coronado                baja:   1.13 MB, 3 materiales, 3 imágenes
+  leon_coronado                alta:   2.84 MB, 3 materiales, 3 imágenes
+  cofre                        baja:   1.41 MB, 5 materiales, 8 imágenes, tangentes
+  cofre                        alta:   9.97 MB, 5 materiales, 8 imágenes, tangentes
+  cuenco_naranja_bulboso       baja:   0.61 MB, 1 materiales, 1 imágenes
+  cuenco_naranja_bulboso       alta:   1.23 MB, 1 materiales, 1 imágenes
+  olla_incisa                  baja:   0.62 MB, 1 materiales, 1 imágenes
+  olla_incisa                  alta:   1.47 MB, 1 materiales, 1 imágenes
+  olla_asas_pintada            baja:   0.61 MB, 1 materiales, 1 imágenes
+  olla_asas_pintada            alta:   1.37 MB, 1 materiales, 1 imágenes
+  corporal                     baja:   0.02 MB, 1 materiales, 2 imágenes
+  corporal                     alta:   0.14 MB, 1 materiales, 2 imágenes
+  libro_rojo                   baja:   0.37 MB, 1 materiales, 2 imágenes, tangentes
+  libro_rojo                   alta:   6.01 MB, 1 materiales, 2 imágenes, tangentes
+44 piezas exportadas; posiciones en exportar/posiciones.json

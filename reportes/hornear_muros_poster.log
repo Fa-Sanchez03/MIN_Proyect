@@ -1,0 +1,4 @@
+﻿00:04.437  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+GPU: OPTIX -> NVIDIA GeForce RTX 5070 Ti Laptop GPU
+Ocultos del render durante el horneado: 109 objetos (vidrio + excluidos)
+[muros] 31 objetos, 4096px, 1024 muestras, pasada COMBINED ['DIRECT', 'INDIRECT', 'DIFFUSE', 'GLOSSY', 'TRANSMISSION', 'EMIT']

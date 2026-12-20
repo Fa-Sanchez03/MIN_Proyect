@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Sala Popol Vuh — Museo para la Identidad Nacional</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <!-- three.js desde un CDN gratuito. La versión debe coincidir con js/config.js -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/sala.js"></script>
+</head>
+<body>
+  <!-- La sala en 3D -->
+  <canvas id="sala"></canvas>
+
+  <!-- Título y ayuda -->
+  <header id="encabezado">
+    <h1>Sala Popol Vuh</h1>
+    <p>Museo para la Identidad Nacional · Tegucigalpa</p>
+  </header>
+  <p id="ayuda">
+    <span class="solo-mouse">Arrastre para mirar · W A S D o flechas para caminar · Clic en el piso para ir ahí · Clic en una pieza para verla de cerca</span>
+    <span class="solo-tactil">Arrastre para mirar · Use el control para caminar · Toque el piso para ir ahí · Toque una pieza para verla de cerca</span>
+  </p>
+  <div id="etiqueta" hidden></div>
+  <div id="palanca" aria-label="Control para caminar"><div></div></div>
+
+  <!-- Pantalla de carga -->
+  <div id="carga">
+    <p id="carga-texto">Cargando…</p>
+    <div class="carga-fondo"><div id="carga-barra"></div></div>
+  </div>
+
+  <!-- Visor aparte de una pieza -->
+  <div id="detalle" hidden>
+    <div class="detalle-caja" role="dialog" aria-modal="true" aria-labelledby="ficha-titulo">
+      <div class="detalle-visor">
+        <canvas id="detalle-lienzo"></canvas>
+        <p id="detalle-cargando">Cargando…</p>
+        <p class="detalle-pista">Arrastre para girar · Rueda o pellizco para acercar</p>
+      </div>
+      <aside class="ficha">
+        <div class="ficha-barra">
+          <div class="idiomas">
+            <button type="button" data-idioma="es">ES</button>
+            <button type="button" data-idioma="en">EN</button>
+          </div>
+          <button type="button" id="detalle-cerrar" aria-label="Cerrar">✕</button>
+        </div>
+        <h2 id="ficha-titulo"></h2>
+        <dl id="ficha-datos"></dl>
+        <p id="ficha-descripcion"></p>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1377 @@
+{
+ "_nota": "Generado por scripts/generar_piezas_json.py. Posición en metros, punto de abajo al centro de la pieza; rotación en grados (X, Y, Z).",
+ "piezas": [
+  {
+   "id": "botella_hierro_1",
+   "archivo": "piezas/baja/botella_hierro_1.glb",
+   "archivo_detalle": "piezas/alta/botella_hierro_1.glb",
+   "posicion": [
+    2.81,
+    1.081,
+    -6.1774
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.095,
+    0.3,
+    0.096
+   ],
+   "nombre": "Botella de hierro",
+   "ficha": {
+    "titulo": "Botella de hierro",
+    "title_en": "Iron bottle",
+    "procedencia": "Yuscarán",
+    "origin_en": "Yuscarán",
+    "descripcion": "Botellas de hierro usadas en el transporte del mercurio para el proceso de amalgamación de la plata, como las que se usaban para enviar a América desde las minas de mercurio de Almadén en España.",
+    "coleccion": "Museo Casa Fortín, Yuscarán"
+   }
+  },
+  {
+   "id": "botella_hierro_2",
+   "archivo": "piezas/baja/botella_hierro_2.glb",
+   "archivo_detalle": "piezas/alta/botella_hierro_2.glb",
+   "posicion": [
+    2.812,
+    1.081,
+    -5.928
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.095,
+    0.3,
+    0.095
+   ],
+   "nombre": "Botella de hierro",
+   "ficha": {
+    "titulo": "Botella de hierro",
+    "title_en": "Iron bottle",
+    "procedencia": "Yuscarán",
+    "origin_en": "Yuscarán",
+    "descripcion": "Botellas de hierro usadas en el transporte del mercurio para el proceso de amalgamación de la plata, como las que se usaban para enviar a América desde las minas de mercurio de Almadén en España.",
+    "coleccion": "Museo Casa Fortín, Yuscarán"
+   }
+  },
+  {
+   "id": "caliz_plata",
+   "archivo": "piezas/baja/caliz_plata.glb",
+   "archivo_detalle": "piezas/alta/caliz_plata.glb",
+   "posicion": [
+    2.5246,
+    0.9733,
+    -10.3925
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.1,
+    0.19,
+    0.1
+   ],
+   "nombre": "Cáliz",
+   "ficha": {
+    "titulo": "Cáliz",
+    "title_en": "Chalice",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "material": "Plata",
+    "material_en": "Silver",
+    "descripcion": "Original en plata (dorada) repujada.",
+    "description_en": "Original repoussé (gilded) silver chalice.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "caliz_oro",
+   "archivo": "piezas/baja/caliz_oro.glb",
+   "archivo_detalle": "piezas/alta/caliz_oro.glb",
+   "posicion": [
+    2.5366,
+    0.9733,
+    -9.4325
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.124,
+    0.25,
+    0.124
+   ],
+   "nombre": "Cáliz",
+   "ficha": {
+    "titulo": "Cáliz",
+    "title_en": "Chalice",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "material": "Plata",
+    "material_en": "Silver",
+    "descripcion": "Original en plata (dorada) repujada pertenece al Padre Manuel de Jesús Subirana.",
+    "description_en": "Original repoussé (gilded) silver chalice.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "candelero_1",
+   "archivo": "piezas/baja/candelero_1.glb",
+   "archivo_detalle": "piezas/alta/candelero_1.glb",
+   "posicion": [
+    2.7286,
+    0.9733,
+    -10.2005
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.133,
+    0.572,
+    0.148
+   ],
+   "nombre": "Candelabros",
+   "ficha": {
+    "titulo": "Candelabros",
+    "title_en": "Candelabra",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "Siglo XIX",
+    "period_en": "19th Century",
+    "material": "Bronce con plata",
+    "material_en": "Bronze with silver",
+    "descripcion": "Candelabros en bronce con plata, presentan 3 leones en sus bases trípodes.",
+    "description_en": "Bronze candelabra with silver. Each features 3 lions on tripod bases.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "candelero_2",
+   "archivo": "piezas/baja/candelero_2.glb",
+   "archivo_detalle": "piezas/alta/candelero_2.glb",
+   "posicion": [
+    2.7286,
+    0.9733,
+    -9.4565
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.133,
+    0.572,
+    0.148
+   ],
+   "nombre": "Candelabros",
+   "ficha": {
+    "titulo": "Candelabros",
+    "title_en": "Candelabra",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "Siglo XIX",
+    "period_en": "19th Century",
+    "material": "Bronce con plata",
+    "material_en": "Bronze with silver",
+    "descripcion": "Candelabros en bronce con plata, presentan 3 leones en sus bases trípodes.",
+    "description_en": "Bronze candelabra with silver. Each features 3 lions on tripod bases.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "capitel_arriba",
+   "archivo": "piezas/baja/capitel_arriba.glb",
+   "archivo_detalle": "piezas/alta/capitel_arriba.glb",
+   "posicion": [
+    2.75,
+    1.596,
+    -4.4616
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.416,
+    0.255,
+    0.416
+   ],
+   "nombre": "Capitel",
+   "ficha": {
+    "titulo": "Capitel",
+    "title_en": "Capital",
+    "tecnica": "Talla en madera",
+    "technique_en": "Wood carving",
+    "descripcion": "Decora la sección de fuste: Conchas. El conjunto es rematado por cuatro volutas formadas en cada ángulo del cuadrado que corona el conjunto.",
+    "description_en": "Decorates the shaft section: shells. The whole is topped with four volutes formed at each corner of the square that crowns the piece.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "capitel_abajo",
+   "archivo": "piezas/baja/capitel_abajo.glb",
+   "archivo_detalle": "piezas/alta/capitel_abajo.glb",
+   "posicion": [
+    2.75,
+    1.081,
+    -4.4616
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.44,
+    0.256,
+    0.44
+   ],
+   "nombre": "Capitel",
+   "ficha": {
+    "titulo": "Capitel",
+    "title_en": "Capital",
+    "tecnica": "Talla en madera",
+    "technique_en": "Wood carving",
+    "descripcion": "Decora la sección de fuste: Conchas. El conjunto es rematado por cuatro volutas formadas en cada ángulo del cuadrado que corona el conjunto.",
+    "description_en": "Decorates the shaft section: shells. The whole is topped with four volutes formed at each corner of the square that crowns the piece.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "casco_minero_1",
+   "archivo": "piezas/baja/casco_minero_1.glb",
+   "archivo_detalle": "piezas/alta/casco_minero_1.glb",
+   "posicion": [
+    2.75,
+    1.596,
+    -6.2674
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.32,
+    0.114,
+    0.32
+   ],
+   "nombre": "Casco minero",
+   "ficha": {
+    "titulo": "Casco minero",
+    "title_en": "Miner's helmet",
+    "procedencia": "Yuscarán",
+    "origin_en": "Yuscarán",
+    "coleccion": "Museo Casa Fortín, Yuscarán"
+   }
+  },
+  {
+   "id": "casco_minero_2",
+   "archivo": "piezas/baja/casco_minero_2.glb",
+   "archivo_detalle": "piezas/alta/casco_minero_2.glb",
+   "posicion": [
+    2.75,
+    1.596,
+    -5.8374
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.32,
+    0.114,
+    0.32
+   ],
+   "nombre": "Casco minero",
+   "ficha": {
+    "titulo": "Casco minero",
+    "title_en": "Miner's helmet",
+    "procedencia": "Yuscarán",
+    "origin_en": "Yuscarán",
+    "coleccion": "Museo Casa Fortín, Yuscarán"
+   }
+  },
+  {
+   "id": "columna_1",
+   "archivo": "piezas/baja/columna_1.glb",
+   "archivo_detalle": "piezas/alta/columna_1.glb",
+   "posicion": [
+    2.567,
+    0.9875,
+    -2.4567
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.232,
+    1.468,
+    0.232
+   ],
+   "nombre": "Columna",
+   "ficha": {
+    "titulo": "Columna",
+    "title_en": "Column",
+    "tecnica": "Talla en madera",
+    "technique_en": "Wood carving",
+    "descripcion": "Columna de fuste acanalado, color verde.",
+    "description_en": "Column with fluted shaft, green color.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "columna_2",
+   "archivo": "piezas/baja/columna_2.glb",
+   "archivo_detalle": "piezas/alta/columna_2.glb",
+   "posicion": [
+    2.567,
+    0.9875,
+    -2.0887
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.254,
+    1.43,
+    0.254
+   ],
+   "nombre": "Columna",
+   "ficha": {
+    "titulo": "Columna",
+    "title_en": "Column",
+    "tecnica": "Talla en madera",
+    "technique_en": "Wood carving",
+    "descripcion": "Columna de fuste acanalado, color verde.",
+    "description_en": "Column with fluted shaft, green color.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "copon",
+   "archivo": "piezas/baja/copon.glb",
+   "archivo_detalle": "piezas/alta/copon.glb",
+   "posicion": [
+    2.6566,
+    0.9703,
+    -8.2205
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.1,
+    0.198,
+    0.1
+   ],
+   "nombre": "Copón",
+   "ficha": {
+    "titulo": "Copón",
+    "title_en": "Ciborium",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "S. XVII",
+    "period_en": "17th Century",
+    "material": "Plata",
+    "material_en": "Silver",
+    "descripcion": "Copón con tapadera es en plata repujada (dorada) es original, con una base en forma de granada.",
+    "description_en": "Original gilded repoussé silver ciborium with a pomegranate-shaped base and lid.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "crisol",
+   "archivo": "piezas/baja/crisol.glb",
+   "archivo_detalle": "piezas/alta/crisol.glb",
+   "posicion": [
+    2.6551,
+    1.081,
+    -6.1477
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.176,
+    0.069,
+    0.646
+   ],
+   "nombre": "Crisol",
+   "ficha": {
+    "titulo": "Crisol",
+    "title_en": "Crucible",
+    "tecnica": "Fundición",
+    "technique_en": "Casting",
+    "descripcion": "Crisol de hierro con mango.",
+    "description_en": "Iron crucible with handle.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "crucifijo",
+   "archivo": "piezas/baja/crucifijo.glb",
+   "archivo_detalle": "piezas/alta/crucifijo.glb",
+   "posicion": [
+    2.6266,
+    0.9733,
+    -9.8645
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.049,
+    0.222,
+    0.123
+   ],
+   "nombre": "Cristo",
+   "ficha": {
+    "titulo": "Cristo",
+    "title_en": "Christ",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "material": "Bronce",
+    "material_en": "Bronze",
+    "descripcion": "Original en bronce, pertenece a Monseñor Agustín Hombach.",
+    "description_en": "Original bronze piece belonging to Monsignor Agustín Hombach.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "cuadro_crucifixion",
+   "archivo": "piezas/baja/cuadro_crucifixion.glb",
+   "archivo_detalle": "piezas/alta/cuadro_crucifixion.glb",
+   "posicion": [
+    2.8726,
+    0.9703,
+    -9.8885
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.116,
+    0.596,
+    0.42
+   ],
+   "nombre": "Cristo Negro",
+   "ficha": {
+    "titulo": "Cristo Negro",
+    "title_en": "Black Christ",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "tecnica": "Óleo sobre lienzo",
+    "technique_en": "Oil on canvas",
+    "descripcion": "Cristo Negro con la Virgen Dolorosa, óleo sobre lienzo.",
+    "description_en": "Black Christ with the Sorrowful Virgin, oil on canvas.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "cuenco_tripode_zoomorfo",
+   "archivo": "piezas/baja/cuenco_tripode_zoomorfo.glb",
+   "archivo_detalle": "piezas/alta/cuenco_tripode_zoomorfo.glb",
+   "posicion": [
+    -2.6431,
+    1.081,
+    -2.5232
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.196,
+    0.121,
+    0.19
+   ],
+   "nombre": "Escudilla",
+   "ficha": {
+    "titulo": "Escudilla",
+    "title_en": "Bowl",
+    "procedencia": "La Danta, Choluteca",
+    "origin_en": "La Danta, Choluteca",
+    "epoca": "Posible Clásico Tardío 600-800 DC",
+    "period_en": "Possibly Late Classic 600–800 AD",
+    "material": "Cerámica",
+    "material_en": "Ceramic",
+    "descripcion": "Escudilla trípode dos soportes huecos zoomorfos, uno con asa, paredes divergentes.",
+    "description_en": "Tripod bowl with two hollow zoomorphic supports, one with a handle, divergent walls.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "cuenco_efigie_policromo",
+   "archivo": "piezas/baja/cuenco_efigie_policromo.glb",
+   "archivo_detalle": "piezas/alta/cuenco_efigie_policromo.glb",
+   "posicion": [
+    -2.64,
+    1.595,
+    -6.5557
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.221,
+    0.165,
+    0.221
+   ],
+   "nombre": "Escudilla",
+   "ficha": {
+    "titulo": "Escudilla",
+    "title_en": "Bowl",
+    "procedencia": "Los Naranjos, Lago de Yojoa",
+    "origin_en": "Los Naranjos, Lake Yojoa",
+    "epoca": "1000 - 1500 DC Post Clásico",
+    "period_en": "Postclassic 1000–1500 AD",
+    "material": "Cerámica",
+    "material_en": "Ceramic",
+    "descripcion": "Escudilla trípode, patas zoomorfo, paredes divergentes, policromo.",
+    "description_en": "Tripod bowl with zoomorphic legs, divergent walls, polychrome.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "cabeza_piedra_felino",
+   "archivo": "piezas/baja/cabeza_piedra_felino.glb",
+   "archivo_detalle": "piezas/alta/cabeza_piedra_felino.glb",
+   "posicion": [
+    3.5513,
+    1.6478,
+    -15.9013
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.259,
+    0.245,
+    0.247
+   ],
+   "nombre": "Escultura",
+   "ficha": {
+    "titulo": "Escultura",
+    "title_en": "Sculpture",
+    "procedencia": "Copán Ruinas",
+    "origin_en": "Copán Ruins",
+    "epoca": "Posible Clásico Tardío 700-850 DC",
+    "period_en": "Possibly Late Classic 700–850 AD",
+    "material": "Piedra",
+    "material_en": "Stone",
+    "descripcion": "Fragmento de escultura en piedra de toba volcánica color verde tierno representando en alto relieve la cara de un murciélago.",
+    "description_en": "Fragment of a sculpture in greenish volcanic tuff stone, in high relief representing the face of a bat.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "figurilla_turbante",
+   "archivo": "piezas/baja/figurilla_turbante.glb",
+   "archivo_detalle": "piezas/alta/figurilla_turbante.glb",
+   "posicion": [
+    -2.6499,
+    1.5948,
+    -10.6277
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.104,
+    0.221,
+    0.174
+   ],
+   "nombre": "Figurilla",
+   "ficha": {
+    "titulo": "Figurilla",
+    "medidas": "Alto 19.7 cm · Ancho 14 cm · PF. 9.3 cm · Esp. 0.4 cm",
+    "descripcion": "Figurilla antropomorfa femenina, monocroma.",
+    "coleccion": "Colección IHAH/MIN"
+   }
+  },
+  {
+   "id": "mantel_altar",
+   "archivo": "piezas/baja/mantel_altar.glb",
+   "archivo_detalle": "piezas/alta/mantel_altar.glb",
+   "posicion": [
+    2.5606,
+    0.7908,
+    -9.9485
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.424,
+    0.184,
+    0.98
+   ],
+   "nombre": "Frontal",
+   "ficha": {
+    "titulo": "Frontal",
+    "title_en": "Frontal cloth",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "material": "Seda",
+    "material_en": "Silk",
+    "descripcion": "Original de seda beige, de tres cuerpos con adornos dorados.",
+    "description_en": "Original beige silk in three sections, with golden decorations.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "incensario_piedra_ave",
+   "archivo": "piezas/baja/incensario_piedra_ave.glb",
+   "archivo_detalle": "piezas/alta/incensario_piedra_ave.glb",
+   "posicion": [
+    3.5343,
+    1.0254,
+    -15.8874
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.341,
+    0.251,
+    0.326
+   ],
+   "nombre": "Incensario",
+   "ficha": {
+    "titulo": "Incensario",
+    "title_en": "Incense burner",
+    "procedencia": "Copán Ruinas",
+    "origin_en": "Copán Ruins",
+    "epoca": "Clásico Tardío 700-800DC",
+    "period_en": "Late Classic 700–800 AD",
+    "material": "Piedra",
+    "material_en": "Stone",
+    "descripcion": "Escultura zoomorfa, representada en guajolote.",
+    "description_en": "Zoomorphic sculpture represented as a turkey.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "lampara_carburo",
+   "archivo": "piezas/baja/lampara_carburo.glb",
+   "archivo_detalle": "piezas/alta/lampara_carburo.glb",
+   "posicion": [
+    2.775,
+    1.596,
+    -6.0774
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.066,
+    0.178,
+    0.072
+   ],
+   "nombre": "Lámpara de minero",
+   "ficha": {
+    "titulo": "Lámpara de minero",
+    "title_en": "Lamp",
+    "tecnica": "Fundición",
+    "technique_en": "Casting",
+    "descripcion": "Lámpara de carburo.",
+    "description_en": "Carbide lamp.",
+    "coleccion": "Museo Casa Fortín, Yuscarán · Col. Carlos Lezama"
+   }
+  },
+  {
+   "id": "libro_canon_missae",
+   "archivo": "piezas/baja/libro_canon_missae.glb",
+   "archivo_detalle": "piezas/alta/libro_canon_missae.glb",
+   "posicion": [
+    2.6282,
+    1.03,
+    -16.4131
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.3,
+    0.03,
+    0.335
+   ],
+   "nombre": "Libro Canon Missae",
+   "ficha": {
+    "titulo": "Libro Canon Missae",
+    "title_en": "Canon Missae book",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "1958",
+    "period_en": "1958",
+    "descripcion": "Original perteneciente a Monseñor Héctor Enrique Santos, 1958 es la 5ta. edición.",
+    "description_en": "Original belonging to Monsignor Héctor Enrique Santos. 5th edition, 1958.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "libro_missale_romanum",
+   "archivo": "piezas/baja/libro_missale_romanum.glb",
+   "archivo_detalle": "piezas/alta/libro_missale_romanum.glb",
+   "posicion": [
+    2.5097,
+    1.03,
+    -16.6295
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.25,
+    0.33,
+    0.204
+   ],
+   "nombre": "Libro Missale Romanum",
+   "ficha": {
+    "titulo": "Libro Missale Romanum",
+    "title_en": "Missale Romanum book",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "1922",
+    "period_en": "1922",
+    "descripcion": "Original pertenece a Monseñor Agustino Hombach, 1922, con adornos de bronce y dorado las orillas de las páginas.",
+    "description_en": "Original belonging to Monsignor Agustín Hombach. Bronze and gold trim along page edges.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "libro_pontificale_romanum",
+   "archivo": "piezas/baja/libro_pontificale_romanum.glb",
+   "archivo_detalle": "piezas/alta/libro_pontificale_romanum.glb",
+   "posicion": [
+    2.9145,
+    1.03,
+    -16.3913
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.212,
+    0.34,
+    0.226
+   ],
+   "nombre": "Libro Pontificale Romanum",
+   "ficha": {
+    "titulo": "Libro Pontificale Romanum",
+    "title_en": "Pontificale Romanum book",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "1848",
+    "period_en": "1848",
+    "descripcion": "Original de 1848, su procedencia es del Palacio Arzobispal de Tegucigalpa.",
+    "description_en": "Original from 1848.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "mitra_solideo",
+   "archivo": "piezas/baja/mitra_solideo.glb",
+   "archivo_detalle": "piezas/alta/mitra_solideo.glb",
+   "posicion": [
+    2.5401,
+    0.7723,
+    -8.7551
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.383,
+    0.538,
+    0.445
+   ],
+   "nombre": "Mitra y solideo",
+   "ficha": {
+    "titulo": "Mitra y solideo",
+    "title_en": "Mitre and zucchetto",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "descripcion": "Originales utilizadas por Monseñor Héctor Enrique Santos.",
+    "description_en": "Original items used by Monsignor Héctor Enrique Santos.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "naveta",
+   "archivo": "piezas/baja/naveta.glb",
+   "archivo_detalle": "piezas/alta/naveta.glb",
+   "posicion": [
+    2.6566,
+    0.9703,
+    -9.0845
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.066,
+    0.052,
+    0.11
+   ],
+   "nombre": "Naveta",
+   "ficha": {
+    "titulo": "Naveta",
+    "title_en": "Naveta (incense boat)",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "material": "Plata",
+    "material_en": "Silver",
+    "descripcion": "Original en plata con dos lóbulos superiores y cuenta con el sello de la corona real.",
+    "description_en": "Original silver piece with two upper lobes and bearing the royal crown seal.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "pixide",
+   "archivo": "piezas/baja/pixide.glb",
+   "archivo_detalle": "piezas/alta/pixide.glb",
+   "posicion": [
+    2.6566,
+    0.9703,
+    -8.3885
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.1,
+    0.055,
+    0.1
+   ],
+   "nombre": "Píxide",
+   "ficha": {
+    "titulo": "Píxide",
+    "title_en": "Pyx",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "epoca": "S. XVIII",
+    "period_en": "18th Century",
+    "material": "Plata",
+    "material_en": "Silver",
+    "descripcion": "Original en plata con una tapadera.",
+    "description_en": "Original silver piece with a lid.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "cuenco_oscuro_lazos",
+   "archivo": "piezas/baja/cuenco_oscuro_lazos.glb",
+   "archivo_detalle": "piezas/alta/cuenco_oscuro_lazos.glb",
+   "posicion": [
+    -2.9432,
+    1.5964,
+    -9.3922
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.262,
+    0.156,
+    0.313
+   ],
+   "nombre": "Plato",
+   "ficha": {
+    "titulo": "Plato",
+    "title_en": "Plate",
+    "procedencia": "La Danta, Choluteca",
+    "origin_en": "La Danta, Choluteca",
+    "epoca": "Posible Clásico Tardío 600-800 DC",
+    "period_en": "Possibly Late Classic 600–800 AD",
+    "material": "Cerámica",
+    "material_en": "Ceramic",
+    "descripcion": "Plato trípode, soportes zoomorfos, paredes divergentes, bicroma.",
+    "description_en": "Tripod plate with zoomorphic supports, divergent walls, bichrome.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "plato_tripode_grande",
+   "archivo": "piezas/baja/plato_tripode_grande.glb",
+   "archivo_detalle": "piezas/alta/plato_tripode_grande.glb",
+   "posicion": [
+    -2.64,
+    1.0797,
+    -6.5558
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.384,
+    0.288,
+    0.384
+   ],
+   "nombre": "Plato",
+   "ficha": {
+    "titulo": "Plato",
+    "title_en": "Plate",
+    "procedencia": "Posible Valle de Naco",
+    "origin_en": "Possibly Naco Valley",
+    "epoca": "Clásico Tardío 600-800 DC",
+    "period_en": "Late Classic 600–800 AD",
+    "material": "Cerámica",
+    "material_en": "Ceramic",
+    "descripcion": "Plato trípode, soportes huecos, paredes divergentes, policromo.",
+    "description_en": "Tripod plate with hollow supports, divergent walls, polychrome.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "porta_lampara",
+   "archivo": "piezas/baja/porta_lampara.glb",
+   "archivo_detalle": "piezas/alta/porta_lampara.glb",
+   "posicion": [
+    2.6753,
+    1.596,
+    -6.4277
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.04,
+    0.059,
+    0.191
+   ],
+   "nombre": "Porta lámpara",
+   "ficha": {
+    "titulo": "Porta lámpara",
+    "title_en": "Lamp holder",
+    "procedencia": "Yuscarán",
+    "origin_en": "Yuscarán",
+    "material": "Hierro",
+    "material_en": "Iron",
+    "coleccion": "Museo Casa Fortín, Yuscarán"
+   }
+  },
+  {
+   "id": "efigie_vasija",
+   "archivo": "piezas/baja/efigie_vasija.glb",
+   "archivo_detalle": "piezas/alta/efigie_vasija.glb",
+   "posicion": [
+    -2.636,
+    1.5947,
+    -2.5232
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.104,
+    0.161,
+    0.144
+   ],
+   "nombre": "Vasija",
+   "ficha": {
+    "titulo": "Vasija",
+    "title_en": "Vessel",
+    "procedencia": "Cuyamel, Trujillo, Colón",
+    "origin_en": "Cuyamel, Trujillo, Colón",
+    "epoca": "Preclásico 1000-200 AC",
+    "period_en": "Preclassic 1000–200 BC",
+    "material": "Cerámica",
+    "material_en": "Ceramic",
+    "descripcion": "Botella zoomorfa, cuello recto, monocroma, decoración al pastillaje en el rostro y cola, cuello paredes divergentes.",
+    "description_en": "Zoomorphic bottle, straight neck, monochrome, applied decoration on face and tail, neck and walls are divergent.",
+    "coleccion": "IHAH/MIN"
+   }
+  },
+  {
+   "id": "vasija_estribo",
+   "archivo": "piezas/baja/vasija_estribo.glb",
+   "archivo_detalle": "piezas/alta/vasija_estribo.glb",
+   "posicion": [
+    2.6365,
+    1.4715,
+    -0.062
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.198,
+    0.408,
+    0.199
+   ],
+   "nombre": "Réplica vasija Palanda",
+   "ficha": {
+    "titulo": "Réplica vasija Palanda",
+    "title_en": "Replica vessel – Palanda",
+    "procedencia": "Ecuador",
+    "origin_en": "Ecuador",
+    "descripcion": "5,500 años de antigüedad, Cultura Mayo Chinchipe - Alta Amazonía ecuatoriana.",
+    "description_en": "5,500 years old, Mayo Chinchipe Culture – Upper Ecuadorian Amazon.",
+    "coleccion": "MIN"
+   }
+  },
+  {
+   "id": "vaso_cintura",
+   "archivo": "piezas/baja/vaso_cintura.glb",
+   "archivo_detalle": "piezas/alta/vaso_cintura.glb",
+   "posicion": [
+    -2.6616,
+    1.0801,
+    -10.6316
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.187,
+    0.303,
+    0.233
+   ],
+   "nombre": "Vasija",
+   "ficha": {
+    "titulo": "Vasija",
+    "medidas": "Alto 23.5 cm · Esp. 0.6 cm",
+    "descripcion": "Vasija trípode dos asas zoomorfas, decoración incisa monocroma.",
+    "coleccion": "Colección IHAH/MIN"
+   }
+  },
+  {
+   "id": "vestido_morado",
+   "archivo": "piezas/baja/vestido_morado.glb",
+   "archivo_detalle": "piezas/alta/vestido_morado.glb",
+   "posicion": [
+    2.5497,
+    1.5991,
+    -16.5372
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.185,
+    0.151,
+    0.185
+   ],
+   "nombre": "Vestido",
+   "ficha": {
+    "titulo": "Vestido",
+    "title_en": "Dress",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "descripcion": "Vestido original y perteneciente a la Virgen de Suyapa, manto azul con frontal blanco bordado con flores.",
+    "description_en": "Original dress belonging to the Virgin of Suyapa.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "vestido_crema",
+   "archivo": "piezas/baja/vestido_crema.glb",
+   "archivo_detalle": "piezas/alta/vestido_crema.glb",
+   "posicion": [
+    2.7978,
+    1.5991,
+    -16.4057
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.181,
+    0.146,
+    0.181
+   ],
+   "nombre": "Vestido",
+   "ficha": {
+    "titulo": "Vestido",
+    "title_en": "Dress",
+    "procedencia": "Palacio Arzobispal de Tegucigalpa",
+    "origin_en": "Archbishop's Palace of Tegucigalpa",
+    "descripcion": "Vestido original y perteneciente a la Virgen de Suyapa, manto dorado con frontal blanco bordado con flores.",
+    "description_en": "Original dress belonging to the Virgin of Suyapa. Gold mantle with white front embroidered with flowers.",
+    "coleccion": "Arzobispado de Tegucigalpa"
+   }
+  },
+  {
+   "id": "leon_coronado",
+   "archivo": "piezas/baja/leon_coronado.glb",
+   "archivo_detalle": "piezas/alta/leon_coronado.glb",
+   "posicion": [
+    -3.1215,
+    0.5805,
+    -0.4321
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.696,
+    0.979,
+    0.598
+   ],
+   "nombre": "León coronado",
+   "ficha": {
+    "titulo": "León coronado"
+   }
+  },
+  {
+   "id": "cofre",
+   "archivo": "piezas/baja/cofre.glb",
+   "archivo_detalle": "piezas/alta/cofre.glb",
+   "posicion": [
+    -3.726,
+    0.5749,
+    -0.0597
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.638,
+    0.3,
+    0.566
+   ],
+   "nombre": "Cofre",
+   "ficha": {
+    "titulo": "Cofre"
+   }
+  },
+  {
+   "id": "cuenco_naranja_bulboso",
+   "archivo": "piezas/baja/cuenco_naranja_bulboso.glb",
+   "archivo_detalle": "piezas/alta/cuenco_naranja_bulboso.glb",
+   "posicion": [
+    -2.9432,
+    1.0795,
+    -9.3922
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.315,
+    0.144,
+    0.315
+   ],
+   "nombre": "Cuenco naranja",
+   "ficha": {
+    "titulo": "Cuenco naranja"
+   }
+  },
+  {
+   "id": "olla_incisa",
+   "archivo": "piezas/baja/olla_incisa.glb",
+   "archivo_detalle": "piezas/alta/olla_incisa.glb",
+   "posicion": [
+    -2.64,
+    1.5949,
+    -4.5995
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.131,
+    0.086,
+    0.131
+   ],
+   "nombre": "Olla incisa",
+   "ficha": {
+    "titulo": "Olla incisa"
+   }
+  },
+  {
+   "id": "olla_asas_pintada",
+   "archivo": "piezas/baja/olla_asas_pintada.glb",
+   "archivo_detalle": "piezas/alta/olla_asas_pintada.glb",
+   "posicion": [
+    -2.64,
+    1.0796,
+    -4.5995
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.111,
+    0.095,
+    0.143
+   ],
+   "nombre": "Olla con asas",
+   "ficha": {
+    "titulo": "Olla con asas"
+   }
+  },
+  {
+   "id": "corporal",
+   "archivo": "piezas/baja/corporal.glb",
+   "archivo_detalle": "piezas/alta/corporal.glb",
+   "posicion": [
+    2.5066,
+    0.9733,
+    -9.6245
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.168,
+    0.03,
+    0.2
+   ],
+   "nombre": "Corporal",
+   "ficha": {
+    "titulo": "Corporal"
+   }
+  },
+  {
+   "id": "libro_rojo",
+   "archivo": "piezas/baja/libro_rojo.glb",
+   "archivo_detalle": "piezas/alta/libro_rojo.glb",
+   "posicion": [
+    2.4886,
+    0.9733,
+    -10.1525
+   ],
+   "rotacion": [
+    0,
+    0,
+    0
+   ],
+   "escala": 1,
+   "tamano_m": [
+    0.237,
+    0.017,
+    0.283
+   ],
+   "nombre": "Libro rojo",
+   "ficha": {
+    "titulo": "Libro rojo"
+   }
+  }
+ ]
+}

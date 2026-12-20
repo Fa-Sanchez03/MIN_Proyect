@@ -1,0 +1,4 @@
+Píxeles del atlas en pantalla: 82.6%
+Diferencia media en esos píxeles: 0.0782 (0–1)  |  percentil 95: 0.2327
+Brillo medio original: 0.2724  horneado: 0.1945  (razón 0.714)
+Imagen: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\comparar_murales.png

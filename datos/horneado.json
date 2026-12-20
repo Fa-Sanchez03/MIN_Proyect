@@ -1,0 +1,2375 @@
+{
+ "_nota": "Generado por scripts/etapa3_config_horneado.py. Lo lee el script de horneado.",
+ "atlas": [
+  {
+   "atlas": "azulejos",
+   "tipo": "sala",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_azulejos",
+   "uv": "Horneado",
+   "objetos": [
+    "Azulejo_Cerca",
+    "Azulejo_Lejos",
+    "Azulejo_Lejos.001",
+    "Franja_1",
+    "Franja_1.001",
+    "Franja_2"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "fichas",
+   "tipo": "sala",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_fichas",
+   "uv": "Horneado",
+   "objetos": [
+    "Ficha_Pared_botella_hierro",
+    "Ficha_Pared_caliz_1",
+    "Ficha_Pared_caliz_2",
+    "Ficha_Pared_caliz_subirana",
+    "Ficha_Pared_candelabros",
+    "Ficha_Pared_capitel_1",
+    "Ficha_Pared_capitel_2",
+    "Ficha_Pared_casco_minero",
+    "Ficha_Pared_columna_1",
+    "Ficha_Pared_columna_2",
+    "Ficha_Pared_copon",
+    "Ficha_Pared_crisol",
+    "Ficha_Pared_cristo",
+    "Ficha_Pared_cristo_negro",
+    "Ficha_Pared_escudilla_danta",
+    "Ficha_Pared_escudilla_naranjos",
+    "Ficha_Pared_escultura",
+    "Ficha_Pared_figurilla",
+    "Ficha_Pared_frontal",
+    "Ficha_Pared_incensario",
+    "Ficha_Pared_lampara_minero",
+    "Ficha_Pared_libro_canon",
+    "Ficha_Pared_libro_missale",
+    "Ficha_Pared_libro_pontificale",
+    "Ficha_Pared_mitra_solideo",
+    "Ficha_Pared_naveta",
+    "Ficha_Pared_pixide_1",
+    "Ficha_Pared_pixide_2",
+    "Ficha_Pared_plato_danta",
+    "Ficha_Pared_plato_naco",
+    "Ficha_Pared_porta_lampara",
+    "Ficha_Pared_vasija_cuyamel",
+    "Ficha_Pared_vasija_palanda",
+    "Ficha_Pared_vasija_tripode",
+    "Ficha_Pared_vestido_azul",
+    "Ficha_Pared_vestido_dorado"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "murales",
+   "tipo": "sala",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_murales",
+   "uv": "Horneado",
+   "objetos": [
+    "Glifos_Dintel",
+    "Mural_Fondo",
+    "Mural_Glifos",
+    "Mural_Serpiente"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "muros",
+   "tipo": "sala",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_muros",
+   "uv": "Horneado",
+   "objetos": [
+    "Dintel",
+    "Foco_-2.2_-1",
+    "Foco_-2.2_1",
+    "Foco_-2.2_11",
+    "Foco_-2.2_13",
+    "Foco_-2.2_3",
+    "Foco_-2.2_5",
+    "Foco_-2.2_7",
+    "Foco_-2.2_9",
+    "Foco_2.4_-1",
+    "Foco_2.4_1",
+    "Foco_2.4_11",
+    "Foco_2.4_13",
+    "Foco_2.4_3",
+    "Foco_2.4_5",
+    "Foco_2.4_7",
+    "Foco_2.4_9",
+    "Muro_Atras",
+    "Muro_Der",
+    "Muro_Der.001",
+    "Muro_Izq_A",
+    "Muro_Izq_A.001",
+    "Muro_Izq_A.002",
+    "Muro_Izq_B",
+    "Muro_Izq_B.001",
+    "Muro_Izq_B.002",
+    "Panel_Serpiente",
+    "Pared_Fondo_Lisa",
+    "Pared_Glifos",
+    "Riel_-2.2",
+    "Riel_2.4"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_botella_hierro_1__Botella_Hierro_1",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_botella_hierro_1__Botella_Hierro_1",
+   "uv": "Horneado",
+   "objetos": [
+    "Botella_Hierro_1"
+   ],
+   "pieza_id": "botella_hierro_1",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_botella_hierro_2__Botella_Hierro_2",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_botella_hierro_2__Botella_Hierro_2",
+   "uv": "Horneado",
+   "objetos": [
+    "Botella_Hierro_2"
+   ],
+   "pieza_id": "botella_hierro_2",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cabeza_piedra_felino__Cabeza_Piedra_Felino",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_cabeza_piedra_felino__Cabeza_Piedra_Felino",
+   "uv": "Horneado",
+   "objetos": [
+    "Cabeza_Piedra_Felino"
+   ],
+   "pieza_id": "cabeza_piedra_felino",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_caliz_oro__Caliz_Oro",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_caliz_oro__Caliz_Oro",
+   "uv": "Horneado",
+   "objetos": [
+    "Caliz_Oro"
+   ],
+   "pieza_id": "caliz_oro",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_caliz_plata__Caliz_Plata",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_caliz_plata__Caliz_Plata",
+   "uv": "Horneado",
+   "objetos": [
+    "Caliz_Plata"
+   ],
+   "pieza_id": "caliz_plata",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_candelero_1__Candelero_1",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_candelero_1__Candelero_1",
+   "uv": "Horneado",
+   "objetos": [
+    "Candelero_1"
+   ],
+   "pieza_id": "candelero_1",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_candelero_2__Candelero_2",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_candelero_2__Candelero_2",
+   "uv": "Horneado",
+   "objetos": [
+    "Candelero_2"
+   ],
+   "pieza_id": "candelero_2",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_capitel_abajo__Capitel_Abajo",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_capitel_abajo__Capitel_Abajo",
+   "uv": "Horneado",
+   "objetos": [
+    "Capitel_Abajo"
+   ],
+   "pieza_id": "capitel_abajo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_capitel_arriba__Capitel_Arriba",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_capitel_arriba__Capitel_Arriba",
+   "uv": "Horneado",
+   "objetos": [
+    "Capitel_Arriba"
+   ],
+   "pieza_id": "capitel_arriba",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_casco_minero_1__Casco_Minero_1",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_casco_minero_1__Casco_Minero_1",
+   "uv": "Horneado",
+   "objetos": [
+    "Casco_Minero_1"
+   ],
+   "pieza_id": "casco_minero_1",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_casco_minero_2__Casco_Minero_2",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_casco_minero_2__Casco_Minero_2",
+   "uv": "Horneado",
+   "objetos": [
+    "Casco_Minero_2"
+   ],
+   "pieza_id": "casco_minero_2",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cofre__Cofre_Asas",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_cofre__Cofre_Asas",
+   "uv": "Horneado",
+   "objetos": [
+    "Cofre_Asas"
+   ],
+   "pieza_id": "cofre",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cofre__Cofre_Cuero",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_cofre__Cofre_Cuero",
+   "uv": "Horneado",
+   "objetos": [
+    "Cofre_Cuero"
+   ],
+   "pieza_id": "cofre",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cofre__Cofre_Escudo",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_cofre__Cofre_Escudo",
+   "uv": "Horneado",
+   "objetos": [
+    "Cofre_Escudo"
+   ],
+   "pieza_id": "cofre",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cofre__Cofre_Herrajes",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_cofre__Cofre_Herrajes",
+   "uv": "Horneado",
+   "objetos": [
+    "Cofre_Herrajes"
+   ],
+   "pieza_id": "cofre",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cofre__Cofre_Tachuelas",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_cofre__Cofre_Tachuelas",
+   "uv": "Horneado",
+   "objetos": [
+    "Cofre_Tachuelas"
+   ],
+   "pieza_id": "cofre",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_columna_1__Columna_1",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_columna_1__Columna_1",
+   "uv": "Horneado",
+   "objetos": [
+    "Columna_1"
+   ],
+   "pieza_id": "columna_1",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_columna_2__Columna_2",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_columna_2__Columna_2",
+   "uv": "Horneado",
+   "objetos": [
+    "Columna_2"
+   ],
+   "pieza_id": "columna_2",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_copon__Copon",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_copon__Copon",
+   "uv": "Horneado",
+   "objetos": [
+    "Copon"
+   ],
+   "pieza_id": "copon",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_corporal__Corporal",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_corporal__Corporal",
+   "uv": "Horneado",
+   "objetos": [
+    "Corporal"
+   ],
+   "pieza_id": "corporal",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_crisol__Crisol",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_crisol__Crisol",
+   "uv": "Horneado",
+   "objetos": [
+    "Crisol"
+   ],
+   "pieza_id": "crisol",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_crucifijo__Crucifijo",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_crucifijo__Crucifijo",
+   "uv": "Horneado",
+   "objetos": [
+    "Crucifijo"
+   ],
+   "pieza_id": "crucifijo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cuadro_crucifixion__Cuadro_Crucifixion",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_cuadro_crucifixion__Cuadro_Crucifixion",
+   "uv": "Horneado",
+   "objetos": [
+    "Cuadro_Crucifixion"
+   ],
+   "pieza_id": "cuadro_crucifixion",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cuenco_efigie_policromo__Cuenco_Efigie_Policromo",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_cuenco_efigie_policromo__Cuenco_Efigie_Policromo",
+   "uv": "Horneado",
+   "objetos": [
+    "Cuenco_Efigie_Policromo"
+   ],
+   "pieza_id": "cuenco_efigie_policromo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cuenco_naranja_bulboso__Cuenco_Naranja_Bulboso",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_cuenco_naranja_bulboso__Cuenco_Naranja_Bulboso",
+   "uv": "Horneado",
+   "objetos": [
+    "Cuenco_Naranja_Bulboso"
+   ],
+   "pieza_id": "cuenco_naranja_bulboso",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cuenco_oscuro_lazos__Cuenco_Oscuro_Lazos",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_cuenco_oscuro_lazos__Cuenco_Oscuro_Lazos",
+   "uv": "Horneado",
+   "objetos": [
+    "Cuenco_Oscuro_Lazos"
+   ],
+   "pieza_id": "cuenco_oscuro_lazos",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_cuenco_tripode_zoomorfo__Cuenco_Tripode_Zoomorfo",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_cuenco_tripode_zoomorfo__Cuenco_Tripode_Zoomorfo",
+   "uv": "Horneado",
+   "objetos": [
+    "Cuenco_Tripode_Zoomorfo"
+   ],
+   "pieza_id": "cuenco_tripode_zoomorfo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_efigie_vasija__Efigie_Vasija",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_efigie_vasija__Efigie_Vasija",
+   "uv": "Horneado",
+   "objetos": [
+    "Efigie_Vasija"
+   ],
+   "pieza_id": "efigie_vasija",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_figurilla_turbante__Figurilla_Turbante",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_figurilla_turbante__Figurilla_Turbante",
+   "uv": "Horneado",
+   "objetos": [
+    "Figurilla_Turbante"
+   ],
+   "pieza_id": "figurilla_turbante",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_incensario_piedra_ave__Incensario_Piedra_Ave",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_incensario_piedra_ave__Incensario_Piedra_Ave",
+   "uv": "Horneado",
+   "objetos": [
+    "Incensario_Piedra_Ave"
+   ],
+   "pieza_id": "incensario_piedra_ave",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_lampara_carburo__Lampara_Carburo",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_lampara_carburo__Lampara_Carburo",
+   "uv": "Horneado",
+   "objetos": [
+    "Lampara_Carburo"
+   ],
+   "pieza_id": "lampara_carburo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_leon_coronado__Leon_Base",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_leon_coronado__Leon_Base",
+   "uv": "Horneado",
+   "objetos": [
+    "Leon_Base"
+   ],
+   "pieza_id": "leon_coronado",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_leon_coronado__Leon_Corona",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_leon_coronado__Leon_Corona",
+   "uv": "Horneado",
+   "objetos": [
+    "Leon_Corona"
+   ],
+   "pieza_id": "leon_coronado",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_leon_coronado__Leon_Coronado",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_leon_coronado__Leon_Coronado",
+   "uv": "Horneado",
+   "objetos": [
+    "Leon_Coronado"
+   ],
+   "pieza_id": "leon_coronado",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_libro_canon_missae__Libro_Canon_Missae",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_libro_canon_missae__Libro_Canon_Missae",
+   "uv": "Horneado",
+   "objetos": [
+    "Libro_Canon_Missae"
+   ],
+   "pieza_id": "libro_canon_missae",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_libro_missale_romanum__Libro_Missale_Laton",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_libro_missale_romanum__Libro_Missale_Laton",
+   "uv": "Horneado",
+   "objetos": [
+    "Libro_Missale_Laton"
+   ],
+   "pieza_id": "libro_missale_romanum",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_libro_missale_romanum__Libro_Missale_Romanum",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_libro_missale_romanum__Libro_Missale_Romanum",
+   "uv": "Horneado",
+   "objetos": [
+    "Libro_Missale_Romanum"
+   ],
+   "pieza_id": "libro_missale_romanum",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_libro_pontificale_romanum__Libro_Pontificale_Romanum",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_libro_pontificale_romanum__Libro_Pontificale_Romanum",
+   "uv": "Horneado",
+   "objetos": [
+    "Libro_Pontificale_Romanum"
+   ],
+   "pieza_id": "libro_pontificale_romanum",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_libro_rojo__Libro_Rojo",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_libro_rojo__Libro_Rojo",
+   "uv": "Horneado",
+   "objetos": [
+    "Libro_Rojo"
+   ],
+   "pieza_id": "libro_rojo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_mantel_altar__Mantel_Altar",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_mantel_altar__Mantel_Altar",
+   "uv": "Horneado",
+   "objetos": [
+    "Mantel_Altar"
+   ],
+   "pieza_id": "mantel_altar",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    },
+    {
+     "nombre": "alfa",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "alfa_a_color",
+     "nota": "Transparencia: el Alpha se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_mitra_solideo__Infula_Der",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_mitra_solideo__Infula_Der",
+   "uv": "Horneado",
+   "objetos": [
+    "Infula_Der"
+   ],
+   "pieza_id": "mitra_solideo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_mitra_solideo__Infula_Izq",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_mitra_solideo__Infula_Izq",
+   "uv": "Horneado",
+   "objetos": [
+    "Infula_Izq"
+   ],
+   "pieza_id": "mitra_solideo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_mitra_solideo__Mitra",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_mitra_solideo__Mitra",
+   "uv": "Horneado",
+   "objetos": [
+    "Mitra"
+   ],
+   "pieza_id": "mitra_solideo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_mitra_solideo__Solideo",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_mitra_solideo__Solideo",
+   "uv": "Horneado",
+   "objetos": [
+    "Solideo"
+   ],
+   "pieza_id": "mitra_solideo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_naveta__Crismera",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_naveta__Crismera",
+   "uv": "Horneado",
+   "objetos": [
+    "Crismera"
+   ],
+   "pieza_id": "naveta",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_olla_asas_pintada__Olla_Asas_Pintada",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_olla_asas_pintada__Olla_Asas_Pintada",
+   "uv": "Horneado",
+   "objetos": [
+    "Olla_Asas_Pintada"
+   ],
+   "pieza_id": "olla_asas_pintada",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_olla_incisa__Olla_Incisa",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_olla_incisa__Olla_Incisa",
+   "uv": "Horneado",
+   "objetos": [
+    "Olla_Incisa"
+   ],
+   "pieza_id": "olla_incisa",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_pixide__Pixide",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_pixide__Pixide",
+   "uv": "Horneado",
+   "objetos": [
+    "Pixide"
+   ],
+   "pieza_id": "pixide",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_plato_tripode_grande__Plato_Tripode_Grande",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_plato_tripode_grande__Plato_Tripode_Grande",
+   "uv": "Horneado",
+   "objetos": [
+    "Plato_Tripode_Grande"
+   ],
+   "pieza_id": "plato_tripode_grande",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_porta_lampara__Porta_Lampara",
+   "tipo": "pieza",
+   "resolucion": 1024,
+   "imagen": "HORNEADO_pieza_porta_lampara__Porta_Lampara",
+   "uv": "Horneado",
+   "objetos": [
+    "Porta_Lampara"
+   ],
+   "pieza_id": "porta_lampara",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_vasija_estribo__Vasija_Estribo",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_vasija_estribo__Vasija_Estribo",
+   "uv": "Horneado",
+   "objetos": [
+    "Vasija_Estribo"
+   ],
+   "pieza_id": "vasija_estribo",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    },
+    {
+     "nombre": "normal",
+     "tipo": "NORMAL",
+     "espacio": "TANGENT",
+     "nota": "Relieve (nodo Bump) -> normal map en espacio tangente (convención OpenGL, la de glTF)."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_vaso_cintura__Vaso_Cintura",
+   "tipo": "pieza",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_pieza_vaso_cintura__Vaso_Cintura",
+   "uv": "Horneado",
+   "objetos": [
+    "Vaso_Cintura"
+   ],
+   "pieza_id": "vaso_cintura",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_vestido_crema__Vestido_Crema",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_vestido_crema__Vestido_Crema",
+   "uv": "Horneado",
+   "objetos": [
+    "Vestido_Crema"
+   ],
+   "pieza_id": "vestido_crema",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "pieza_vestido_morado__Vestido_Morado",
+   "tipo": "pieza",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_pieza_vestido_morado__Vestido_Morado",
+   "uv": "Horneado",
+   "objetos": [
+    "Vestido_Morado"
+   ],
+   "pieza_id": "vestido_morado",
+   "pasadas": [
+    {
+     "nombre": "color",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_cero",
+     "nota": "Color difuso con Metallic=0 en todos los Principled: da el color real también en metales (con Metallic=1 el color difuso sale negro)."
+    },
+    {
+     "nombre": "rugosidad",
+     "tipo": "ROUGHNESS"
+    },
+    {
+     "nombre": "metalico",
+     "tipo": "DIFFUSE",
+     "filtro": [
+      "COLOR"
+     ],
+     "truco": "metalico_a_color",
+     "nota": "El valor de Metallic se pasa al Base Color y se hornea como color difuso."
+    }
+   ]
+  },
+  {
+   "atlas": "piso",
+   "tipo": "sala",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_piso",
+   "uv": "Horneado",
+   "objetos": [
+    "Piso"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz, SIN reflejos (ver SIN_REFLEJOS en etapa3_config_horneado.py)."
+    }
+   ]
+  },
+  {
+   "atlas": "poster",
+   "tipo": "sala",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_poster",
+   "uv": "Horneado",
+   "objetos": [
+    "Poster_PopolVuh"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "techo",
+   "tipo": "sala",
+   "resolucion": 2048,
+   "imagen": "HORNEADO_techo",
+   "uv": "Horneado",
+   "objetos": [
+    "Techo",
+    "Techo_Faldon",
+    "Techo_Sala"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  },
+  {
+   "atlas": "vitrinas",
+   "tipo": "sala",
+   "resolucion": 4096,
+   "imagen": "HORNEADO_vitrinas",
+   "uv": "Horneado",
+   "objetos": [
+    "Plato_Atril",
+    "Soporte_Cabeza",
+    "V_Der_1_Atras.001",
+    "V_Der_1_Atras.002",
+    "V_Der_1_Pedestal",
+    "V_Der_1_Pedestal.001",
+    "V_Der_1_Pedestal.002",
+    "V_Der_1_Pedestal.003",
+    "V_Der_2_Base",
+    "V_Der_2_Base.001",
+    "V_Der_2_Base.002",
+    "V_Der_2_Base.003",
+    "V_Der_2_Base.004",
+    "V_Der_2_Base.005",
+    "V_Der_2_Base.006",
+    "V_Der_2_Cornisa",
+    "V_Der_2_Cornisa.001",
+    "V_Der_2_Luz",
+    "V_Der_2_Luz.001",
+    "V_Der_2_Luz.002",
+    "V_Der_2_Luz.003",
+    "V_Der_3_Base",
+    "V_Der_3_Cornisa",
+    "V_Der_3_Luz",
+    "V_Glifos_1_Base",
+    "V_Glifos_1_Cornisa",
+    "V_Glifos_1_Luz",
+    "V_Glifos_2_Base",
+    "V_Glifos_2_Cornisa",
+    "V_Glifos_2_Luz",
+    "V_Izq_1_Base",
+    "V_Izq_1_Base.001",
+    "V_Izq_1_Base.002",
+    "V_Izq_1_Cornisa",
+    "V_Izq_1_Cornisa.001",
+    "V_Izq_1_Cornisa.002",
+    "V_Izq_1_Luz",
+    "V_Izq_1_Luz.001",
+    "V_Izq_1_Luz.002",
+    "V_Izq_2_Base",
+    "V_Izq_2_Base.001",
+    "V_Izq_2_Cornisa",
+    "V_Izq_2_Cornisa.001",
+    "V_Izq_2_Luz",
+    "V_Izq_2_Luz.001",
+    "V_Izq_3_Base",
+    "V_Izq_3_Cornisa",
+    "V_Izq_3_Luz",
+    "V_Izq_Leon_Luz",
+    "V_Izq_Leon_Marco_DF",
+    "V_Izq_Leon_Marco_IF",
+    "V_Izq_Leon_Marco_InfF",
+    "V_Izq_Leon_Marco_SupF",
+    "V_Izq_Leon_Mueble",
+    "V_Izq_Leon_Peana_Cofre",
+    "V_Izq_Leon_Peana_Leon",
+    "V_Izq_Leon_Techo",
+    "V_Izq_Leon_Zocalo"
+   ],
+   "pieza_id": null,
+   "pasadas": [
+    {
+     "nombre": "color_luz",
+     "tipo": "COMBINED",
+     "filtro": [
+      "DIRECT",
+      "INDIRECT",
+      "DIFFUSE",
+      "GLOSSY",
+      "TRANSMISSION",
+      "EMIT"
+     ],
+     "nota": "Color + luz + reflejos. Prueba con los murales (reportes/comparar_murales*.txt): sin GLOSSY el horneado salía 29 % más oscuro que el render (razón 0.71); con GLOSSY, razón 1.05 y diferencia media 0.031. Los reflejos quedan 'congelados' (no cambian al moverse)."
+    }
+   ]
+  }
+ ]
+}

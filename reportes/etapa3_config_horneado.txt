@@ -1,0 +1,13 @@
+== 1. Render ==
+  motor=CYCLES dispositivo=GPU muestras sala=1024 piezas=16 margen=16px
+  OptiX/CUDA es una preferencia del usuario, no del .blend: el script de horneado la activa al empezar.
+  transformación de color de la escena: Standard / look=None / exposición=-0.30000001192092896 / gamma=1.0
+  -> Para que se vea 1:1, al guardar cada textura de la sala se aplica esta misma transformación (image.save_render), y en three.js se usa toneMapping = NoToneMapping.
+== 2–3. Imágenes y nodos BAKE_TARGET ==
+  62 atlas (8 de sala, 54 de piezas); 124 nodos BAKE_TARGET en 124 materiales
+  memoria GPU aprox. de las texturas finales (sin comprimir): 1,984 MB; con KTX2 ~496 MB
+== 5. Avisos ==
+  Mantel_Altar [pieza] material P_MantelFrente: tiene transparencia (se pierde al hornear; ver PROGRESO.md)
+  Plato_Atril [sala] material P_Acrilico: tiene transparencia (se pierde al hornear; ver PROGRESO.md)
+  Durante el horneado de la sala: el vidrio (rol=vidrio) se oculta del render; las piezas quedan visibles para que proyecten su sombra en repisas y pedestales.
+  escrito C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\datos\horneado.json

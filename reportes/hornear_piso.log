@@ -1,0 +1,12 @@
+00:04.828  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+GPU: OPTIX -> NVIDIA GeForce RTX 5070 Ti Laptop GPU
+Ocultos del render durante el horneado: 109 objetos (vidrio + excluidos)
+[piso] 1 objetos, 4096px, 1024 muestras, pasada COMBINED ['DIRECT', 'INDIRECT', 'DIFFUSE', 'TRANSMISSION', 'EMIT']
+Info: Baking map saved to internal image, save it externally or pack it
+  brillo x1.12 (ver BRILLO al inicio del script)
+  horneado 35 s + denoise 4 s -> C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\horneado\piso.png
+Tiempo total: 41 s
+Reporte: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\horneado.txt
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

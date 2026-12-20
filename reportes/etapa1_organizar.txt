@@ -1,0 +1,38 @@
+== 1. Roles ==
+  pieza    :  54 objetos, 395,284 triángulos
+  sala     : 140 objetos, 2,868 triángulos
+  vidrio   :  65 objetos, 780 triángulos
+  excluido :  44 objetos, 518 triángulos
+  piezas seleccionables: 44
+== 2. Excluidos ==
+  Lado_Derecho, Paneles_Info_XR, Quitado_Nicho_Pantalla
+== 3. Materiales de vidrio ==
+  24 ranuras reasignadas; quedan: V_Leon_Vidrio (3 usos), Vidrio (66 usos)
+== 4. Mural ==
+  Mural_Fondo -> Fondo_PopolVuh
+== 5. Modificadores ==
+  Vestido_Crema: aplicado ['Grosor'] -> 4,892 tris
+  Vestido_Morado: aplicado ['Grosor'] -> 4,892 tris
+== 6. Escala ==
+  escala aplicada en 148 objetos (0 mallas compartidas copiadas)
+  desplazamiento máximo en el mundo tras aplicar: 0.000000 m (V_Izq_Leon_Mueble)
+  mallas con escala distinta de 1 restantes: ninguna
+== 7. ¿Qué hay detrás de cada *_Fondo? ==
+  Camara_Fondo: no encontré Camara_VF
+  Luz_Fondo: no encontré Luz_VF
+  Mural_Fondo: no encontré Mural_VF
+  V_Der_2_Fondo: detrás -> V_Der_2_Estante a 0.010 m, Muro_Der a 0.310 m
+  V_Der_2_Fondo.001: detrás -> Muro_Der a 0.084 m
+  V_Der_3_Fondo: detrás -> V_Der_3_Estante a 0.010 m, Muro_Der a 0.310 m
+  V_Glifos_1_Fondo: detrás -> Pared_Glifos a 0.010 m
+  V_Glifos_2_Fondo: detrás -> V_Glifos_2_Estante a 0.010 m, Pared_Glifos a 0.310 m
+  V_Izq_1_Fondo: detrás -> V_Izq_1_Estante a 0.010 m, Muro_Izq_A a 0.310 m
+  V_Izq_1_Fondo.001: detrás -> V_Izq_1_Estante.001 a 0.010 m, Muro_Izq_A a 0.310 m
+  V_Izq_1_Fondo.002: detrás -> V_Izq_1_Estante.002 a 0.010 m, Muro_Izq_A a 0.310 m
+  V_Izq_2_Fondo: detrás -> V_Izq_2_Estante a 0.010 m, Muro_Izq_B a 0.300 m
+  V_Izq_2_Fondo.001: detrás -> V_Izq_2_Estante.001 a 0.010 m, Muro_Izq_B a 0.306 m
+  V_Izq_3_Fondo: detrás -> Muro_Izq_B a 0.246 m
+== 8. Normales de planos ==
+  volteados: ['Glifos_Dintel', 'Mural_Glifos', 'Mural_Serpiente']
+== 9. Texturas corregidas ==
+  reemplazadas: ['cuadro.png (700x1000)', 'glifos_pared.png (1000x1500)', 'infula_der.png (160x480)', 'infula_izq.png (160x480)', 'mitra.png (500x700)', 'serpiente.png (560x1050)', 'vasija_cara.png (370x260)']

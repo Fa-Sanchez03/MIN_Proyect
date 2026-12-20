@@ -1,0 +1,104 @@
+44 materiales en piezas
+- P_BaseGrisLeon: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.06, 0.08, 0.08, 1.00 | metal valor 0.00 | rug valor 0.60 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Bronce: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 1.00 | rug valor 0.35 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_CantoMadera: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.18, 0.12, 0.07, 1.00 | metal valor 0.00 | rug valor 0.80 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_CapitelDoradoGris: superficie = MixShader
+    Principled 'Principled BSDF': color valor 0.80, 0.58, 0.22, 1.00 | metal valor 1.00 | rug valor 0.35 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+    Principled 'Principled BSDF.001': color valor 0.68, 0.68, 0.64, 1.00 | metal valor 0.00 | rug valor 0.75 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+    otros nodos: {'MixShader': 1}
+- P_CaraVasija: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.35 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Cera: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.86, 0.83, 0.72, 1.00 | metal valor 0.00 | rug valor 0.55 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Ceramica: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- VertexColor 'Color Attribute' | metal valor 0.00 | rug valor 0.82 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_CeramicaNegra: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.00 | rug valor 0.32 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_CoronaMadera: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.21, 0.12, 0.06, 1.00 | metal valor 0.00 | rug valor 0.35 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Cuadro: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.70 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_CueroCofre: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.55 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_FlecoRosa: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.85, 0.40, 0.38, 1.00 | metal valor 0.00 | rug valor 0.80 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_ForroRojo: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.45, 0.01, 0.06, 1.00 | metal valor 0.00 | rug valor 0.60 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_GalonOro: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.60 | rug valor 0.45 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_Hierro: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.60 | rug valor 0.75 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_HierroOxidado: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.40 | rug valor 0.85 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_InfulaDer: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.60 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_InfulaIzq: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.60 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_LatonLibro: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.59, 0.36, 0.08, 1.00 | metal valor 1.00 | rug valor 0.35 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_LatonViejo: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 1.00 | rug valor 0.42 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_LeonMadera: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- VertexColor 'Color Attribute' | metal valor 0.00 | rug valor 0.30 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Canon_Missae_Lomo: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.55 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Canon_Missae_Tapa: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.55 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Missale_Romanum_Lomo: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.45 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Missale_Romanum_Tapa: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.45 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Pontificale_Romanum_Lomo: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.40 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Libro_Pontificale_Romanum_Tapa: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.40 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_MaderaColumna: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.85 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_MaderaOscura: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.00 | rug valor 0.90 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_MantelFrente: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.70 | normal valor 0.00, 0.00, 0.00 | alfa <- TexImage 'Image Texture'
+- P_Mitra: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.60 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Oro: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 1.00 | rug valor 0.30 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_Paginas: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.80 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_PielRoja: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 0.00 | rug valor 0.50 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_Plata: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 1.00 | rug valor 0.28 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_PlataOscura: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- ValToRGB 'Color Ramp' | metal valor 1.00 | rug valor 0.38 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_RemateColumna: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.85 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Tachuela: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.19, 0.12, 0.05, 1.00 | metal valor 0.90 | rug valor 0.45 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_TelaBlanca: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.90, 0.90, 0.86, 1.00 | metal valor 0.00 | rug valor 0.80 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_TelaCrema: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.70 | normal <- Bump 'Bump' | alfa valor 1.00
+    otros nodos: {'Bump': 1}
+- P_TelaRosa: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.62, 0.07, 0.32, 1.00 | metal valor 0.00 | rug valor 0.80 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_TelaVino: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color valor 0.30, 0.02, 0.03, 1.00 | metal valor 0.00 | rug valor 0.70 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Vestido_Crema: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.45 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+- P_Vestido_Morado: superficie = BsdfPrincipled
+    Principled 'Principled BSDF': color <- TexImage 'Image Texture' | metal valor 0.00 | rug valor 0.45 | normal valor 0.00, 0.00, 0.00 | alfa valor 1.00
+Resumen de shaders conectados a la salida: {'ShaderNodeBsdfPrincipled': 43, 'ShaderNodeMixShader': 1}

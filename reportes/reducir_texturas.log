@@ -1,0 +1,65 @@
+00:04.172  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+atlas                                                horneado  alta  baja  imágenes  valores fijos
+pieza_botella_hierro_1__Botella_Hierro_1                 2048  2048   512  color+normal           rugosidad=0.851, metalico=0.4
+pieza_botella_hierro_2__Botella_Hierro_2                 2048  2048   512  color+normal           rugosidad=0.851, metalico=0.4
+pieza_cabeza_piedra_felino__Cabeza_Piedra_Felino         4096  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_caliz_oro__Caliz_Oro                               2048  2048   512  color+orm+normal       -
+pieza_caliz_plata__Caliz_Plata                           2048  2048   512  color+normal           rugosidad=0.38, metalico=1.0
+pieza_candelero_1__Candelero_1                           2048  2048   512  color+orm+normal       -
+pieza_candelero_2__Candelero_2                           2048  2048   512  color+orm+normal       -
+pieza_capitel_abajo__Capitel_Abajo                       4096  2048   512  color+orm+normal       -
+pieza_capitel_arriba__Capitel_Arriba                     4096  2048   512  color+orm              -
+pieza_casco_minero_1__Casco_Minero_1                     2048  2048   512  color+normal           rugosidad=0.749, metalico=0.6
+pieza_casco_minero_2__Casco_Minero_2                     2048  2048   512  color+normal           rugosidad=0.851, metalico=0.4
+pieza_cofre__Cofre_Asas                                  1024  1024   256  color+normal           rugosidad=0.749, metalico=0.6
+pieza_cofre__Cofre_Cuero                                 4096  2048   512  color                  rugosidad=0.549, metalico=0.0
+pieza_cofre__Cofre_Escudo                                1024  1024   256  color+normal           rugosidad=0.42, metalico=1.0
+pieza_cofre__Cofre_Herrajes                              1024  1024   256  color+normal           rugosidad=0.749, metalico=0.6
+pieza_cofre__Cofre_Tachuelas                             2048  2048   512  color                  rugosidad=0.451, metalico=0.898
+pieza_columna_1__Columna_1                               4096  2048   512  color                  rugosidad=0.851, metalico=0.0
+pieza_columna_2__Columna_2                               4096  2048   512  color                  rugosidad=0.851, metalico=0.0
+pieza_copon__Copon                                       2048  2048   512  color+orm+normal       -
+pieza_corporal__Corporal                                 2048  2048   512  color+orm              -
+pieza_crisol__Crisol                                     2048  2048   512  color+normal           rugosidad=0.749, metalico=0.6
+pieza_crucifijo__Crucifijo                               1024  1024   256  color+orm+normal       -
+pieza_cuadro_crucifixion__Cuadro_Crucifixion             4096  2048   512  color+orm              -
+pieza_cuenco_efigie_policromo__Cuenco_Efigie_Policromo     2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_cuenco_naranja_bulboso__Cuenco_Naranja_Bulboso     2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_cuenco_oscuro_lazos__Cuenco_Oscuro_Lazos           2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_cuenco_tripode_zoomorfo__Cuenco_Tripode_Zoomorfo     2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_efigie_vasija__Efigie_Vasija                       2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_figurilla_turbante__Figurilla_Turbante             2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_incensario_piedra_ave__Incensario_Piedra_Ave       4096  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_lampara_carburo__Lampara_Carburo                   2048  2048   512  color+orm+normal       -
+pieza_leon_coronado__Leon_Base                           4096  2048   512  color                  rugosidad=0.6, metalico=0.0
+pieza_leon_coronado__Leon_Corona                         2048  2048   512  color                  rugosidad=0.349, metalico=0.0
+pieza_leon_coronado__Leon_Coronado                       4096  2048   512  color                  rugosidad=0.302, metalico=0.0
+pieza_libro_canon_missae__Libro_Canon_Missae             2048  2048   512  color+orm              -
+pieza_libro_missale_romanum__Libro_Missale_Laton         1024  1024   256  color                  rugosidad=0.349, metalico=1.0
+pieza_libro_missale_romanum__Libro_Missale_Romanum       4096  2048   512  color+orm              -
+pieza_libro_pontificale_romanum__Libro_Pontificale_Romanum     2048  2048   512  color+orm              -
+pieza_libro_rojo__Libro_Rojo                             2048  2048   512  color+normal           rugosidad=0.451, metalico=0.6
+pieza_mantel_altar__Mantel_Altar                         4096  2048   512  color+orm+normal       -
+pieza_mitra_solideo__Infula_Der                          1024  1024   256  color                  rugosidad=0.6, metalico=0.0
+pieza_mitra_solideo__Infula_Izq                          1024  1024   256  color                  rugosidad=0.6, metalico=0.0
+pieza_mitra_solideo__Mitra                               4096  2048   512  color                  rugosidad=0.6, metalico=0.0
+pieza_mitra_solideo__Solideo                             2048  2048   512  color                  rugosidad=0.8, metalico=0.0
+pieza_naveta__Crismera                                   1024  1024   256  color+orm+normal       -
+pieza_olla_asas_pintada__Olla_Asas_Pintada               2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_olla_incisa__Olla_Incisa                           2048  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_pixide__Pixide                                     2048  2048   512  color+orm+normal       -
+pieza_plato_tripode_grande__Plato_Tripode_Grande         4096  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_porta_lampara__Porta_Lampara                       1024  1024   256  color+normal           rugosidad=0.749, metalico=0.6
+pieza_vasija_estribo__Vasija_Estribo                     4096  2048   512  color+orm+normal       -
+pieza_vaso_cintura__Vaso_Cintura                         4096  2048   512  color                  rugosidad=0.82, metalico=0.0
+pieza_vestido_crema__Vestido_Crema                       2048  2048   512  color                  rugosidad=0.451, metalico=0.0
+pieza_vestido_morado__Vestido_Morado                     2048  2048   512  color                  rugosidad=0.451, metalico=0.0
+
+Memoria de texturas de PIEZAS (sin comprimir; con KTX2 queda ~4 veces menos):
+  antes (todo lo horneado):                    5,306 MB
+  en la sala (todas las piezas, 'baja'):          84 MB
+  visor aparte (la pieza más pesada, 'alta'):     50 MB
+Reporte: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\reducir_texturas.txt
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

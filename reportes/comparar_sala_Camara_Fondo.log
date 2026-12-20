@@ -1,0 +1,13 @@
+00:04.250  blend            | Read blend: "C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\museo_parte16.blend"
+00:15.562  render           | Saved: 'C:\Users\fasan\AppData\Local\Temp\blender_a21620\a.png'
+C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\scripts\comparar_horneado.py:65: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:21.437  render           | Saved: 'C:\Users\fasan\AppData\Local\Temp\blender_a21620\b.png'
+Píxeles del atlas en pantalla: 87.7%
+Diferencia media en esos píxeles: 0.0371 (0–1)  |  percentil 95: 0.0824
+Brillo medio original: 0.2540  horneado: 0.2742  (razón 1.080)
+Imagen: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\comparar_sala_Camara_Fondo.png
+Reporte: C:\Users\fasan\OneDrive\Desktop\UNITEC\2026-Q4\Emergentes\Vinculacion\reportes\comparar_sala_Camara_Fondo.txt
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit
